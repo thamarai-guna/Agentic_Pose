@@ -1,0 +1,1421 @@
+sequence_id,frame_number,person_type,body_type,view_type,movement_type,knee_angle,hip_angle,spine_angle,shoulder_angle,elbow_angle,movement_stage,incorrect_posture,correct_posture,error_type,angle_reliability
+squat_0,0,older,slim,front,correct,116.26,151.28,148.95,32.65,122.33,up,0,1,back_bent,0.4
+squat_0,1,young,medium,side,incorrect,111.39,131.39,152.94,60.7,136.23,up,0,1,shallow_squat,1.0
+squat_0,2,young,heavy,front,shallow_squat,96.33,95.09,173.03,68.88,164.32,hold,0,1,none,0.4
+squat_0,3,young,medium,angled,correct,63.62,73.99,163.09,53.7,162.03,down,1,0,back_bent,0.7
+squat_0,4,adult,medium,side,correct,82.59,71.33,177.0,60.38,152.55,down,0,1,shallow_squat,1.0
+squat_0,5,older,heavy,front,back_bent,75.02,72.9,140.27,47.54,160.1,down,0,1,none,0.4
+squat_0,6,young,heavy,side,shallow_squat,87.93,90.22,141.36,71.9,155.25,hold,0,1,shallow_squat,1.0
+squat_0,7,adult,slim,angled,shallow_squat,86.09,99.19,154.54,78.67,164.96,down,0,1,shallow_squat,0.7
+squat_0,8,young,slim,angled,shallow_squat,138.89,117.52,163.14,50.68,138.03,up,0,1,back_bent,0.7
+squat_0,9,young,heavy,angled,shallow_squat,158.39,140.45,171.51,54.59,140.19,up,0,1,none,0.7
+squat_0,10,adult,heavy,front,shallow_squat,156.1,137.79,176.54,54.06,134.99,up,0,1,none,0.4
+squat_0,11,older,heavy,side,correct,98.82,100.93,141.31,63.37,145.79,hold,0,1,shallow_squat,1.0
+squat_0,12,young,slim,side,back_bent,90.96,95.19,142.36,59.79,156.71,hold,0,1,back_bent,1.0
+squat_0,13,adult,medium,front,incorrect,146.33,122.24,176.59,37.26,133.62,up,0,1,shallow_squat,0.4
+squat_0,14,older,heavy,angled,shallow_squat,116.72,146.39,179.22,31.21,135.03,up,0,1,back_bent,0.7
+squat_0,15,older,medium,side,back_bent,66.96,82.19,169.57,76.94,162.54,down,1,0,none,1.0
+squat_0,16,older,slim,angled,correct,159.91,134.67,170.9,30.2,150.89,up,0,1,none,0.7
+squat_0,17,older,heavy,angled,back_bent,130.2,128.62,145.52,58.42,167.13,up,0,1,shallow_squat,0.7
+squat_0,18,older,slim,front,back_bent,81.27,86.96,150.42,57.66,129.73,hold,0,1,none,0.4
+squat_0,19,older,heavy,front,correct,97.76,85.27,152.08,47.67,132.32,hold,0,1,shallow_squat,0.4
+squat_0,20,young,slim,front,correct,91.8,104.73,156.26,36.61,144.25,hold,0,1,none,0.4
+squat_0,21,young,slim,side,shallow_squat,65.0,89.15,148.18,72.3,149.14,down,1,0,knees_forward,1.0
+squat_0,22,adult,medium,side,incorrect,92.74,109.96,159.49,55.06,142.36,hold,0,1,back_bent,1.0
+squat_0,23,older,medium,angled,incorrect,121.62,133.22,144.22,41.51,155.04,up,0,1,knees_forward,0.7
+squat_0,24,young,medium,angled,back_bent,94.1,93.42,161.73,55.01,120.15,hold,0,1,shallow_squat,0.7
+squat_0,25,young,heavy,side,correct,157.78,141.54,151.03,52.93,138.93,up,0,1,back_bent,1.0
+squat_0,26,older,medium,side,incorrect,153.83,123.12,159.92,65.91,143.35,up,0,1,back_bent,1.0
+squat_0,27,older,heavy,side,shallow_squat,77.63,83.7,166.84,57.28,140.94,down,0,1,back_bent,1.0
+squat_0,28,young,slim,front,shallow_squat,69.51,94.1,156.56,31.95,129.31,down,1,0,shallow_squat,0.4
+squat_0,29,adult,heavy,side,back_bent,64.14,77.5,145.14,77.36,142.47,down,1,0,back_bent,1.0
+squat_0,30,older,medium,side,correct,107.99,122.38,158.78,30.03,142.99,up,0,1,shallow_squat,1.0
+squat_0,31,adult,medium,front,incorrect,92.64,100.32,163.2,40.03,145.97,hold,0,1,knees_forward,0.4
+squat_0,32,adult,heavy,front,correct,80.75,83.3,160.56,79.47,159.83,down,0,1,back_bent,0.4
+squat_0,33,adult,heavy,side,back_bent,89.87,106.74,177.62,77.82,134.11,hold,0,1,none,1.0
+squat_0,34,young,slim,side,shallow_squat,67.76,82.42,142.67,40.33,152.21,down,1,0,back_bent,1.0
+squat_0,35,older,slim,front,correct,62.31,86.73,144.45,53.26,125.47,down,1,0,shallow_squat,0.4
+squat_0,36,adult,medium,front,back_bent,138.1,116.27,167.41,30.89,124.26,up,0,1,knees_forward,0.4
+squat_0,37,young,slim,angled,back_bent,79.11,89.7,161.5,66.06,157.11,down,0,1,knees_forward,0.7
+squat_0,38,older,slim,angled,back_bent,69.21,87.37,140.86,61.49,161.84,down,1,0,shallow_squat,0.7
+squat_0,39,young,slim,front,incorrect,64.33,76.71,154.9,33.48,120.44,down,1,0,none,0.4
+squat_0,40,adult,medium,front,shallow_squat,82.2,108.87,167.7,61.3,154.29,hold,0,1,knees_forward,0.4
+squat_0,41,older,slim,angled,shallow_squat,84.49,74.12,152.17,34.25,151.62,down,0,1,none,0.7
+squat_0,42,young,slim,front,incorrect,122.03,134.46,167.52,33.7,167.19,up,0,1,back_bent,0.4
+squat_0,43,adult,medium,angled,incorrect,83.2,71.44,164.22,70.28,147.95,down,0,1,back_bent,0.7
+squat_0,44,adult,medium,front,correct,156.44,152.3,175.35,59.8,156.91,up,0,1,knees_forward,0.4
+squat_0,45,adult,medium,angled,incorrect,120.24,147.24,173.69,50.9,121.35,up,0,1,back_bent,0.7
+squat_0,46,older,medium,front,shallow_squat,98.97,92.02,145.92,72.18,149.19,hold,0,1,none,0.4
+squat_0,47,older,slim,angled,correct,84.1,96.55,175.76,36.51,159.96,hold,0,1,knees_forward,0.7
+squat_0,48,young,medium,side,incorrect,67.69,71.91,155.13,67.79,164.72,down,1,0,back_bent,1.0
+squat_0,49,older,heavy,side,back_bent,97.8,85.87,174.89,67.16,134.67,hold,0,1,knees_forward,1.0
+squat_1,50,young,heavy,angled,correct,68.17,81.94,144.48,56.28,147.87,down,1,0,back_bent,0.7
+squat_1,51,older,heavy,front,back_bent,136.54,126.33,149.21,58.05,132.98,up,0,1,knees_forward,0.4
+squat_1,52,older,slim,front,incorrect,85.48,100.63,174.13,77.61,142.26,hold,0,1,back_bent,0.4
+squat_1,53,older,medium,front,correct,62.78,80.4,141.79,45.14,140.28,down,1,0,shallow_squat,0.4
+squat_1,54,young,heavy,angled,correct,61.78,78.49,155.94,42.75,141.37,down,1,0,back_bent,0.7
+squat_1,55,young,slim,angled,incorrect,91.35,101.81,141.97,68.61,122.61,hold,0,1,shallow_squat,0.7
+squat_1,56,young,medium,side,back_bent,95.23,107.27,148.45,55.76,144.87,hold,0,1,back_bent,1.0
+squat_1,57,older,medium,front,shallow_squat,120.83,145.06,143.88,56.73,167.16,up,0,1,shallow_squat,0.4
+squat_1,58,young,heavy,front,correct,80.97,104.23,140.76,74.05,151.41,hold,0,1,knees_forward,0.4
+squat_1,59,young,heavy,side,back_bent,78.39,90.88,158.74,49.76,128.89,down,0,1,none,1.0
+squat_1,60,adult,heavy,front,back_bent,60.22,86.35,166.31,62.05,130.28,down,1,0,knees_forward,0.4
+squat_1,61,adult,slim,front,back_bent,121.57,138.15,140.75,57.36,160.97,up,0,1,none,0.4
+squat_1,62,older,medium,side,back_bent,86.7,95.17,144.38,64.47,168.82,down,0,1,knees_forward,1.0
+squat_1,63,older,medium,side,back_bent,89.59,107.72,166.56,50.07,157.36,hold,0,1,back_bent,1.0
+squat_1,64,young,heavy,front,incorrect,88.15,85.66,146.35,45.32,168.21,hold,0,1,knees_forward,0.4
+squat_1,65,young,medium,side,back_bent,88.94,85.3,169.62,45.88,127.79,hold,0,1,none,1.0
+squat_1,66,adult,medium,side,correct,93.84,96.59,143.72,49.78,148.17,hold,0,1,back_bent,1.0
+squat_1,67,adult,slim,side,shallow_squat,91.41,102.97,177.92,40.2,133.59,hold,0,1,shallow_squat,1.0
+squat_1,68,older,medium,front,incorrect,73.72,74.41,175.93,63.58,151.74,down,0,1,back_bent,0.4
+squat_1,69,older,slim,angled,incorrect,89.99,105.34,169.03,66.19,158.1,hold,0,1,back_bent,0.7
+squat_1,70,young,slim,side,back_bent,111.43,150.97,158.46,56.32,137.1,up,0,1,shallow_squat,1.0
+squat_1,71,older,medium,front,back_bent,97.66,105.04,142.31,51.5,141.91,hold,0,1,shallow_squat,0.4
+squat_1,72,young,medium,angled,back_bent,131.31,139.38,165.19,75.68,125.52,up,0,1,back_bent,0.7
+squat_1,73,older,medium,angled,back_bent,81.56,105.77,142.33,65.06,128.12,hold,0,1,shallow_squat,0.7
+squat_1,74,older,slim,front,back_bent,64.39,76.2,163.92,40.15,131.71,down,1,0,back_bent,0.4
+squat_1,75,young,medium,angled,incorrect,81.47,101.92,177.43,69.79,129.32,hold,0,1,back_bent,0.7
+squat_1,76,older,heavy,front,correct,67.56,83.42,157.0,43.31,130.89,down,1,0,knees_forward,0.4
+squat_1,77,older,slim,front,correct,114.43,112.73,153.3,47.13,129.29,up,0,1,knees_forward,0.4
+squat_1,78,adult,slim,side,back_bent,94.94,108.01,176.82,41.04,140.39,hold,0,1,knees_forward,1.0
+squat_1,79,young,medium,side,correct,115.4,140.19,145.58,42.61,142.76,up,0,1,knees_forward,1.0
+squat_1,80,young,medium,angled,shallow_squat,83.83,108.14,173.36,72.78,167.98,hold,0,1,none,0.7
+squat_1,81,older,heavy,side,shallow_squat,91.94,98.77,155.76,57.42,144.97,hold,0,1,knees_forward,1.0
+squat_1,82,older,medium,front,correct,80.0,99.23,146.43,77.71,143.11,hold,0,1,knees_forward,0.4
+squat_1,83,older,slim,front,correct,148.27,121.99,142.61,32.84,147.08,up,0,1,back_bent,0.4
+squat_1,84,adult,slim,side,correct,94.73,104.46,152.84,78.39,158.34,hold,0,1,back_bent,1.0
+squat_1,85,young,heavy,angled,correct,77.49,87.84,161.61,79.69,120.12,down,0,1,back_bent,0.7
+squat_1,86,adult,heavy,side,back_bent,84.42,75.47,140.42,62.66,164.34,down,0,1,knees_forward,1.0
+squat_1,87,young,heavy,front,shallow_squat,78.04,93.82,175.15,35.45,135.63,down,0,1,knees_forward,0.4
+squat_1,88,young,slim,front,back_bent,131.01,129.77,163.67,32.53,147.28,up,0,1,shallow_squat,0.4
+squat_1,89,young,slim,angled,incorrect,82.25,93.18,163.59,33.06,157.47,hold,0,1,knees_forward,0.7
+squat_1,90,young,medium,angled,incorrect,152.19,137.51,158.73,50.43,162.06,up,0,1,knees_forward,0.7
+squat_1,91,older,heavy,angled,correct,105.36,130.25,174.72,74.32,127.3,up,0,1,none,0.7
+squat_1,92,young,heavy,side,back_bent,140.23,155.05,173.3,74.16,138.43,up,0,1,back_bent,1.0
+squat_1,93,adult,slim,angled,shallow_squat,79.1,78.72,176.18,61.06,137.81,down,0,1,back_bent,0.7
+squat_1,94,young,slim,angled,back_bent,64.04,86.71,162.65,63.06,150.96,down,1,0,back_bent,0.7
+squat_1,95,young,slim,front,back_bent,78.71,86.78,165.42,65.97,156.65,down,0,1,knees_forward,0.4
+squat_1,96,young,medium,angled,correct,96.74,107.57,151.14,47.07,144.01,hold,0,1,back_bent,0.7
+squat_1,97,young,slim,side,shallow_squat,87.58,83.73,169.33,41.54,153.5,down,0,1,none,1.0
+squat_1,98,young,slim,front,correct,111.09,130.41,167.92,53.21,122.61,up,0,1,back_bent,0.4
+squat_1,99,adult,medium,angled,shallow_squat,95.76,90.19,162.15,44.67,131.72,hold,0,1,knees_forward,0.7
+squat_2,100,young,medium,side,correct,95.78,88.36,171.11,40.67,134.47,hold,0,1,shallow_squat,1.0
+squat_2,101,adult,medium,front,shallow_squat,156.44,112.13,160.15,53.61,145.97,up,0,1,back_bent,0.4
+squat_2,102,older,heavy,side,shallow_squat,76.15,70.09,165.5,62.28,163.44,down,0,1,shallow_squat,1.0
+squat_2,103,adult,medium,front,incorrect,151.82,110.06,149.75,76.18,122.65,up,0,1,none,0.4
+squat_2,104,older,slim,angled,back_bent,98.6,100.6,167.21,43.3,129.88,hold,0,1,shallow_squat,0.7
+squat_2,105,adult,heavy,angled,shallow_squat,64.94,71.72,151.14,68.67,150.13,down,1,0,none,0.7
+squat_2,106,older,medium,front,shallow_squat,67.09,93.88,167.44,51.24,165.07,down,1,0,none,0.4
+squat_2,107,older,medium,angled,correct,125.83,115.82,161.3,44.0,145.53,up,0,1,back_bent,0.7
+squat_2,108,adult,medium,side,back_bent,60.0,83.9,158.64,77.26,141.29,down,1,0,back_bent,1.0
+squat_2,109,older,slim,side,correct,133.69,157.8,157.54,61.65,131.39,up,0,1,back_bent,1.0
+squat_2,110,older,heavy,angled,back_bent,88.44,99.37,143.6,55.81,159.68,down,0,1,none,0.7
+squat_2,111,young,heavy,angled,shallow_squat,84.07,102.02,159.7,35.7,121.24,hold,0,1,none,0.7
+squat_2,112,adult,medium,angled,correct,93.15,99.75,150.46,78.09,164.58,hold,0,1,back_bent,0.7
+squat_2,113,older,medium,angled,incorrect,85.34,98.05,142.59,42.92,160.79,hold,0,1,shallow_squat,0.7
+squat_2,114,adult,medium,front,back_bent,131.32,130.76,162.91,41.19,131.97,up,0,1,shallow_squat,0.4
+squat_2,115,young,heavy,side,shallow_squat,62.4,77.84,142.48,53.49,161.2,down,1,0,knees_forward,1.0
+squat_2,116,older,slim,angled,incorrect,116.36,119.65,151.38,65.17,165.67,up,0,1,knees_forward,0.7
+squat_2,117,older,heavy,front,back_bent,126.61,145.55,179.64,59.65,134.74,up,0,1,none,0.4
+squat_2,118,young,heavy,front,back_bent,60.27,82.9,167.59,62.89,150.44,down,1,0,shallow_squat,0.4
+squat_2,119,older,slim,front,back_bent,83.41,90.9,179.29,56.54,128.89,hold,0,1,back_bent,0.4
+squat_2,120,older,medium,angled,back_bent,89.55,83.14,150.8,41.0,158.16,down,0,1,shallow_squat,0.7
+squat_2,121,older,slim,side,correct,87.78,87.09,176.7,42.0,130.48,hold,0,1,back_bent,1.0
+squat_2,122,adult,medium,front,incorrect,71.7,70.65,142.6,30.65,137.84,down,0,1,none,0.4
+squat_2,123,older,slim,side,correct,97.93,99.11,166.19,51.8,123.04,hold,0,1,back_bent,1.0
+squat_2,124,young,medium,angled,back_bent,72.08,75.77,145.82,43.69,138.41,down,0,1,knees_forward,0.7
+squat_2,125,young,heavy,side,back_bent,61.04,81.76,159.44,70.56,136.6,down,1,0,none,1.0
+squat_2,126,older,slim,side,shallow_squat,71.94,98.67,142.56,76.2,156.17,down,0,1,none,1.0
+squat_2,127,adult,heavy,side,incorrect,136.5,159.51,151.66,35.45,122.94,up,0,1,shallow_squat,1.0
+squat_2,128,young,slim,angled,incorrect,87.54,92.63,144.35,68.03,151.56,hold,0,1,shallow_squat,0.7
+squat_2,129,adult,medium,front,incorrect,105.07,129.02,145.43,33.19,159.41,up,0,1,back_bent,0.4
+squat_2,130,adult,slim,side,correct,147.26,139.51,169.22,54.19,132.31,up,0,1,none,1.0
+squat_2,131,young,medium,angled,incorrect,93.67,102.5,148.17,76.39,153.7,hold,0,1,knees_forward,0.7
+squat_2,132,adult,slim,side,incorrect,84.29,95.69,179.17,57.74,146.52,hold,0,1,shallow_squat,1.0
+squat_2,133,young,heavy,side,shallow_squat,87.56,72.6,161.03,34.74,165.91,down,0,1,knees_forward,1.0
+squat_2,134,older,heavy,angled,correct,68.34,82.99,152.35,37.51,131.15,down,1,0,knees_forward,0.7
+squat_2,135,adult,slim,angled,correct,156.17,135.19,161.72,43.97,139.45,up,0,1,knees_forward,0.7
+squat_2,136,young,heavy,side,back_bent,70.63,94.26,168.56,66.82,154.03,down,0,1,none,1.0
+squat_2,137,adult,medium,side,shallow_squat,86.44,100.41,155.61,39.03,135.55,hold,0,1,none,1.0
+squat_2,138,adult,slim,side,incorrect,109.61,139.73,174.31,63.34,143.05,up,0,1,back_bent,1.0
+squat_2,139,older,heavy,side,shallow_squat,101.77,154.78,156.09,62.04,157.65,up,0,1,shallow_squat,1.0
+squat_2,140,adult,slim,front,shallow_squat,149.39,159.47,177.55,37.73,153.63,up,0,1,shallow_squat,0.4
+squat_2,141,older,medium,front,shallow_squat,145.8,142.69,171.61,76.95,142.48,up,0,1,none,0.4
+squat_2,142,young,slim,angled,back_bent,93.13,94.46,145.79,53.4,132.45,hold,0,1,knees_forward,0.7
+squat_2,143,young,medium,side,shallow_squat,118.26,118.07,142.59,59.32,124.55,up,0,1,shallow_squat,1.0
+squat_2,144,adult,medium,front,back_bent,65.31,79.81,154.9,78.17,152.58,down,1,0,knees_forward,0.4
+squat_2,145,older,slim,side,back_bent,86.04,100.68,170.74,31.61,122.13,hold,0,1,knees_forward,1.0
+squat_2,146,adult,heavy,front,correct,97.67,88.3,155.61,50.66,161.61,hold,0,1,knees_forward,0.4
+squat_2,147,young,slim,front,back_bent,101.66,158.23,166.93,31.92,151.3,up,0,1,none,0.4
+squat_2,148,older,medium,side,shallow_squat,92.35,108.67,161.38,47.64,130.55,hold,0,1,knees_forward,1.0
+squat_2,149,older,heavy,front,shallow_squat,87.85,85.88,171.09,34.1,159.19,hold,0,1,knees_forward,0.4
+pushup_0,0,older,heavy,angled,pushup,179.06,167.56,172.75,37.13,149.91,up,0,1,none,0.7
+pushup_0,1,older,heavy,side,pushup,178.33,169.44,177.51,53.62,165.04,up,0,1,none,1.0
+pushup_0,2,older,slim,front,pushup,172.45,162.93,174.48,125.41,94.52,hold,0,1,elbows_out,0.4
+pushup_0,3,adult,slim,side,pushup,171.77,179.98,178.79,114.41,88.62,hold,0,1,sagging_hips,1.0
+pushup_0,4,young,slim,front,pushup,176.54,171.1,171.28,128.41,86.35,hold,0,1,incomplete,0.4
+pushup_0,5,older,heavy,side,pushup,178.88,177.28,177.69,39.8,167.83,up,0,1,sagging_hips,1.0
+pushup_0,6,adult,medium,front,pushup,172.67,169.28,176.15,113.71,87.63,hold,0,1,none,0.4
+pushup_0,7,older,medium,front,pushup,175.24,166.9,177.07,93.14,66.64,down,0,1,incomplete,0.4
+pushup_0,8,young,heavy,side,pushup,170.05,164.22,179.06,46.68,143.09,up,0,1,none,1.0
+pushup_0,9,young,heavy,angled,pushup,171.66,170.73,170.12,120.27,93.53,hold,0,1,elbows_out,0.7
+pushup_0,10,adult,slim,side,pushup,175.67,169.01,173.45,57.09,157.42,up,0,1,sagging_hips,1.0
+pushup_0,11,young,slim,side,pushup,175.68,164.42,172.72,83.09,82.56,down,0,1,incomplete,1.0
+pushup_0,12,older,medium,angled,pushup,176.09,169.8,176.99,125.52,92.78,hold,0,1,incomplete,0.7
+pushup_0,13,young,heavy,front,pushup,176.01,175.51,173.18,96.77,64.76,down,0,1,elbows_out,0.4
+pushup_0,14,adult,medium,front,pushup,170.64,164.59,176.54,118.89,86.62,hold,0,1,sagging_hips,0.4
+pushup_0,15,older,medium,angled,pushup,170.75,171.76,175.39,45.66,141.91,up,0,1,none,0.7
+pushup_0,16,young,slim,angled,pushup,173.78,164.85,170.81,116.96,85.28,hold,0,1,sagging_hips,0.7
+pushup_0,17,older,slim,front,pushup,175.21,168.64,177.85,53.96,168.08,up,0,1,incomplete,0.4
+pushup_0,18,older,slim,front,pushup,176.35,174.81,175.51,36.59,155.86,up,0,1,elbows_out,0.4
+pushup_0,19,older,slim,front,pushup,174.71,163.53,178.5,50.86,156.4,up,0,1,incomplete,0.4
+pushup_0,20,young,medium,side,pushup,178.73,170.82,174.38,87.57,80.93,down,0,1,none,1.0
+pushup_0,21,young,slim,front,pushup,170.36,160.05,172.62,113.45,87.32,hold,0,1,none,0.4
+pushup_0,22,adult,slim,side,pushup,172.42,168.06,171.3,108.77,85.17,down,0,1,sagging_hips,1.0
+pushup_0,23,adult,medium,front,pushup,174.03,167.03,179.11,57.65,168.39,up,0,1,incomplete,0.4
+pushup_0,24,young,heavy,side,pushup,179.72,168.91,177.32,55.65,151.77,up,0,1,sagging_hips,1.0
+pushup_0,25,older,medium,front,pushup,177.44,173.7,175.0,81.38,73.15,down,0,1,incomplete,0.4
+pushup_0,26,adult,medium,front,pushup,171.58,173.05,175.6,114.21,94.41,hold,0,1,incomplete,0.4
+pushup_0,27,adult,heavy,front,pushup,171.66,175.04,179.34,32.98,155.84,up,0,1,elbows_out,0.4
+pushup_0,28,young,medium,angled,pushup,176.33,167.23,178.66,51.74,140.87,up,0,1,sagging_hips,0.7
+pushup_0,29,older,slim,angled,pushup,175.48,160.67,178.29,58.65,154.79,up,0,1,elbows_out,0.7
+pushup_0,30,older,slim,side,pushup,172.88,162.27,174.33,111.51,62.98,down,0,1,sagging_hips,1.0
+pushup_0,31,young,heavy,angled,pushup,172.91,176.31,179.99,111.53,92.5,hold,0,1,sagging_hips,0.7
+pushup_0,32,older,heavy,front,pushup,179.67,168.37,170.11,110.6,92.59,hold,0,1,none,0.4
+pushup_0,33,older,medium,side,pushup,176.25,170.18,174.69,115.48,92.9,hold,0,1,elbows_out,1.0
+pushup_0,34,young,slim,side,pushup,177.51,160.81,173.83,102.65,68.4,down,0,1,none,1.0
+pushup_0,35,young,heavy,angled,pushup,176.53,166.64,175.63,101.5,90.03,hold,0,1,incomplete,0.7
+pushup_0,36,older,slim,angled,pushup,178.27,165.29,175.42,113.82,89.21,hold,0,1,elbows_out,0.7
+pushup_0,37,adult,slim,front,pushup,176.66,177.15,179.13,53.28,158.49,up,0,1,none,0.4
+pushup_0,38,young,medium,angled,pushup,174.61,166.23,178.34,53.8,159.43,up,0,1,elbows_out,0.7
+pushup_0,39,young,heavy,side,pushup,174.35,177.02,179.84,34.72,162.78,up,0,1,elbows_out,1.0
+pushup_1,40,adult,heavy,front,pushup,170.97,167.18,175.43,112.18,83.67,down,0,1,none,0.4
+pushup_1,41,young,medium,front,pushup,177.09,160.35,170.26,49.62,143.92,up,0,1,none,0.4
+pushup_1,42,older,slim,side,pushup,177.4,175.31,171.41,95.58,61.87,down,0,1,none,1.0
+pushup_1,43,older,medium,angled,pushup,173.1,162.53,175.54,84.9,67.92,down,0,1,sagging_hips,0.7
+pushup_1,44,young,slim,angled,pushup,171.34,178.1,178.01,58.51,155.2,up,0,1,elbows_out,0.7
+pushup_1,45,young,slim,side,pushup,179.88,164.83,175.83,32.22,159.74,up,0,1,incomplete,1.0
+pushup_1,46,older,slim,angled,pushup,174.39,165.56,174.09,109.96,88.18,hold,0,1,elbows_out,0.7
+pushup_1,47,young,medium,front,pushup,179.49,174.66,175.07,105.9,92.72,hold,0,1,sagging_hips,0.4
+pushup_1,48,young,medium,front,pushup,174.38,179.66,174.67,51.65,156.64,up,0,1,elbows_out,0.4
+pushup_1,49,young,medium,angled,pushup,178.86,163.08,173.96,112.84,93.94,hold,0,1,sagging_hips,0.7
+pushup_1,50,young,heavy,front,pushup,179.84,160.21,177.7,107.2,86.61,hold,0,1,sagging_hips,0.4
+pushup_1,51,adult,heavy,side,pushup,178.99,171.5,174.27,107.6,89.84,hold,0,1,elbows_out,1.0
+pushup_1,52,young,slim,side,pushup,179.34,169.52,173.5,111.34,85.41,hold,0,1,elbows_out,1.0
+pushup_1,53,adult,heavy,front,pushup,171.88,163.42,170.23,39.77,160.65,up,0,1,incomplete,0.4
+pushup_1,54,older,medium,front,pushup,171.1,161.96,178.15,113.78,76.65,down,0,1,sagging_hips,0.4
+pushup_1,55,adult,heavy,front,pushup,175.26,161.25,179.82,116.59,89.16,down,0,1,elbows_out,0.4
+pushup_1,56,adult,medium,angled,pushup,176.61,167.56,170.99,47.33,160.72,up,0,1,elbows_out,0.7
+pushup_1,57,older,heavy,front,pushup,178.51,161.54,172.24,105.32,92.55,hold,0,1,elbows_out,0.4
+pushup_1,58,older,slim,front,pushup,172.13,168.85,173.71,88.6,84.72,down,0,1,elbows_out,0.4
+pushup_1,59,older,heavy,angled,pushup,174.39,164.53,174.91,117.38,87.32,hold,0,1,sagging_hips,0.7
+pushup_1,60,older,heavy,front,pushup,171.71,169.66,173.03,116.35,87.88,hold,0,1,elbows_out,0.4
+pushup_1,61,adult,slim,side,pushup,170.39,173.64,176.16,118.07,85.1,hold,0,1,none,1.0
+pushup_1,62,older,heavy,front,pushup,171.08,162.98,179.52,109.88,77.8,down,0,1,sagging_hips,0.4
+pushup_1,63,adult,slim,angled,pushup,179.77,174.28,170.32,46.2,155.5,up,0,1,incomplete,0.7
+pushup_1,64,older,heavy,side,pushup,174.07,177.69,171.57,102.58,92.62,hold,0,1,elbows_out,1.0
+pushup_1,65,adult,heavy,angled,pushup,172.92,170.29,172.0,112.16,94.97,hold,0,1,none,0.7
+pushup_1,66,young,heavy,front,pushup,172.59,174.97,172.51,128.43,93.8,hold,0,1,none,0.4
+pushup_1,67,young,medium,side,pushup,176.2,172.74,178.35,107.92,69.28,down,0,1,sagging_hips,1.0
+pushup_1,68,young,medium,front,pushup,177.49,170.72,176.9,33.65,140.32,up,0,1,none,0.4
+pushup_1,69,young,medium,front,pushup,175.54,164.61,174.86,108.36,80.8,down,0,1,none,0.4
+pushup_1,70,older,medium,front,pushup,179.22,176.78,178.88,34.25,165.92,up,0,1,sagging_hips,0.4
+pushup_1,71,adult,slim,side,pushup,172.48,161.51,178.88,109.49,91.37,hold,0,1,none,1.0
+pushup_1,72,older,heavy,angled,pushup,170.85,161.81,174.01,59.7,161.95,up,0,1,incomplete,0.7
+pushup_1,73,young,slim,front,pushup,174.68,174.83,173.07,87.55,62.83,down,0,1,sagging_hips,0.4
+pushup_1,74,adult,heavy,side,pushup,170.35,174.91,172.37,111.0,62.87,down,0,1,sagging_hips,1.0
+pushup_1,75,older,heavy,side,pushup,174.93,172.85,175.91,103.55,88.73,hold,0,1,incomplete,1.0
+pushup_1,76,older,medium,angled,pushup,175.49,165.0,177.45,99.93,80.16,down,0,1,elbows_out,0.7
+pushup_1,77,adult,heavy,side,pushup,179.63,177.73,175.01,93.57,89.89,down,0,1,sagging_hips,1.0
+pushup_1,78,young,medium,side,pushup,175.41,172.97,170.38,123.83,94.79,hold,0,1,none,1.0
+pushup_1,79,adult,heavy,side,pushup,174.83,171.64,176.19,118.83,94.42,hold,0,1,sagging_hips,1.0
+pushup_2,80,older,heavy,front,pushup,174.0,162.81,175.14,125.68,93.95,hold,0,1,incomplete,0.4
+pushup_2,81,older,heavy,side,pushup,179.51,162.41,173.61,96.09,61.65,down,0,1,none,1.0
+pushup_2,82,older,slim,front,pushup,179.95,171.31,177.15,54.34,161.33,up,0,1,sagging_hips,0.4
+pushup_2,83,adult,medium,side,pushup,178.97,167.93,178.89,126.14,86.34,hold,0,1,incomplete,1.0
+pushup_2,84,young,heavy,side,pushup,172.22,175.18,175.19,56.6,158.49,up,0,1,elbows_out,1.0
+pushup_2,85,older,heavy,angled,pushup,176.6,169.63,176.67,110.35,63.07,down,0,1,elbows_out,0.7
+pushup_2,86,adult,medium,angled,pushup,179.04,175.89,178.82,123.0,87.85,hold,0,1,sagging_hips,0.7
+pushup_2,87,young,slim,side,pushup,177.21,174.87,179.34,110.83,70.07,down,0,1,none,1.0
+pushup_2,88,young,medium,angled,pushup,175.8,162.63,177.22,121.05,87.11,hold,0,1,sagging_hips,0.7
+pushup_2,89,adult,slim,angled,pushup,177.35,164.55,173.21,104.48,94.41,hold,0,1,none,0.7
+pushup_2,90,young,heavy,side,pushup,176.32,165.08,175.34,80.72,65.35,down,0,1,incomplete,1.0
+pushup_2,91,young,medium,angled,pushup,174.59,179.09,179.74,88.13,84.09,down,0,1,sagging_hips,0.7
+pushup_2,92,older,slim,side,pushup,173.88,160.41,175.61,129.46,88.06,hold,0,1,sagging_hips,1.0
+pushup_2,93,adult,medium,front,pushup,179.9,171.96,171.33,93.57,85.82,down,0,1,sagging_hips,0.4
+pushup_2,94,older,slim,front,pushup,172.0,160.1,179.67,34.63,140.4,up,0,1,incomplete,0.4
+pushup_2,95,young,medium,side,pushup,178.92,164.0,178.99,80.22,82.88,down,0,1,none,1.0
+pushup_2,96,adult,heavy,front,pushup,170.22,168.84,173.35,52.78,144.17,up,0,1,sagging_hips,0.4
+pushup_2,97,older,medium,angled,pushup,178.8,167.77,173.02,37.31,151.1,up,0,1,none,0.7
+pushup_2,98,young,medium,side,pushup,171.11,164.36,176.83,51.9,165.63,up,0,1,incomplete,1.0
+pushup_2,99,adult,medium,front,pushup,170.98,168.53,176.97,106.18,67.87,down,0,1,none,0.4
+pushup_2,100,young,slim,side,pushup,177.11,175.31,176.33,32.44,151.82,up,0,1,incomplete,1.0
+pushup_2,101,young,heavy,front,pushup,175.4,165.09,171.65,32.84,147.39,up,0,1,none,0.4
+pushup_2,102,young,heavy,side,pushup,173.52,179.26,175.39,123.61,91.28,hold,0,1,elbows_out,1.0
+pushup_2,103,young,slim,front,pushup,173.89,173.21,170.31,42.41,150.21,up,0,1,elbows_out,0.4
+pushup_2,104,older,medium,side,pushup,179.89,171.82,179.26,117.93,74.29,down,0,1,incomplete,1.0
+pushup_2,105,older,medium,front,pushup,175.81,161.31,178.13,107.44,60.94,down,0,1,elbows_out,0.4
+pushup_2,106,young,medium,side,pushup,174.95,165.89,174.95,107.63,67.66,down,0,1,elbows_out,1.0
+pushup_2,107,older,heavy,angled,pushup,177.55,168.11,170.41,114.77,90.96,hold,0,1,incomplete,0.7
+pushup_2,108,adult,medium,side,pushup,171.24,161.17,172.57,99.69,76.77,down,0,1,sagging_hips,1.0
+pushup_2,109,young,slim,side,pushup,171.69,161.92,172.64,55.53,140.77,up,0,1,none,1.0
+pushup_2,110,young,medium,front,pushup,173.21,160.31,177.13,55.42,151.88,up,0,1,elbows_out,0.4
+pushup_2,111,young,slim,side,pushup,173.96,167.34,171.84,49.91,151.96,up,0,1,incomplete,1.0
+pushup_2,112,adult,slim,front,pushup,178.67,160.22,170.66,82.54,66.78,down,0,1,incomplete,0.4
+pushup_2,113,young,heavy,side,pushup,179.25,176.32,170.61,57.17,150.05,up,0,1,elbows_out,1.0
+pushup_2,114,young,heavy,front,pushup,179.21,170.81,176.29,52.46,146.8,up,0,1,incomplete,0.4
+pushup_2,115,older,medium,front,pushup,172.59,170.68,173.5,126.81,92.48,hold,0,1,sagging_hips,0.4
+pushup_2,116,adult,slim,front,pushup,179.9,170.63,171.39,122.94,91.39,hold,0,1,elbows_out,0.4
+pushup_2,117,adult,heavy,angled,pushup,170.26,174.65,171.28,100.59,93.73,hold,0,1,elbows_out,0.7
+pushup_2,118,young,heavy,angled,pushup,170.18,171.92,172.11,58.02,155.19,up,0,1,none,0.7
+pushup_2,119,older,medium,angled,pushup,179.31,160.81,172.94,55.67,155.65,up,0,1,incomplete,0.7
+yoga_posture_0,0,young,slim,side,Tadasana (Mountain Pose),177.77,177.27,179.48,40.16,179.93,entry,1,0,knees_bent,1.0
+yoga_posture_0,1,older,medium,angled,Tadasana (Mountain Pose),177.05,177.64,175.4,41.82,170.71,entry,0,1,none,0.7
+yoga_posture_0,2,adult,medium,front,Tadasana (Mountain Pose),179.05,176.87,179.9,44.77,173.13,entry,0,1,none,0.4
+yoga_posture_0,3,young,heavy,side,Tadasana (Mountain Pose),176.55,179.98,178.47,49.78,175.19,entry,0,1,none,1.0
+yoga_posture_0,4,young,heavy,angled,Tadasana (Mountain Pose),176.56,178.09,178.68,49.56,175.06,entry,1,0,knees_bent,0.7
+yoga_posture_0,5,older,heavy,front,Tadasana (Mountain Pose),175.51,175.42,175.84,43.44,176.88,entry,0,1,none,0.4
+yoga_posture_0,6,adult,medium,angled,Tadasana (Mountain Pose),176.95,177.68,175.17,47.91,179.73,entry,1,0,knees_bent,0.7
+yoga_posture_0,7,adult,medium,front,Tadasana (Mountain Pose),177.56,178.39,178.0,42.58,179.1,entry,0,1,none,0.4
+yoga_posture_0,8,adult,medium,angled,Tadasana (Mountain Pose),177.79,175.4,179.64,41.77,171.18,entry,1,0,knees_bent,0.7
+yoga_posture_0,9,older,heavy,side,Tadasana (Mountain Pose),175.47,175.06,176.74,49.25,174.32,entry,0,1,none,1.0
+yoga_posture_0,10,adult,slim,angled,Tadasana (Mountain Pose),178.11,176.59,175.32,46.96,174.72,entry,1,0,knees_bent,0.7
+yoga_posture_0,11,young,heavy,front,Tadasana (Mountain Pose),176.44,178.63,175.15,40.32,179.61,entry,1,0,knees_bent,0.4
+yoga_posture_0,12,older,slim,side,Tadasana (Mountain Pose),176.91,176.93,176.81,46.94,171.18,entry,0,1,none,1.0
+yoga_posture_0,13,older,medium,angled,Tadasana (Mountain Pose),176.35,177.54,176.01,42.08,175.71,entry,0,1,none,0.7
+yoga_posture_0,14,adult,medium,angled,Tadasana (Mountain Pose),178.84,177.26,179.22,42.95,176.55,entry,1,0,knees_bent,0.7
+yoga_posture_0,15,older,medium,angled,Tadasana (Mountain Pose),177.99,179.56,176.45,41.08,173.84,entry,1,0,knees_bent,0.7
+yoga_posture_0,16,adult,slim,angled,Tadasana (Mountain Pose),177.37,178.83,176.77,41.23,178.85,entry,0,1,none,0.7
+yoga_posture_0,17,older,heavy,angled,Tadasana (Mountain Pose),178.44,179.13,179.72,41.13,176.29,entry,0,1,none,0.7
+yoga_posture_0,18,adult,heavy,front,Tadasana (Mountain Pose),177.28,178.33,178.86,42.77,177.62,entry,0,1,none,0.4
+yoga_posture_0,19,young,heavy,front,Tadasana (Mountain Pose),177.69,178.39,179.43,44.43,178.24,entry,0,1,none,0.4
+yoga_posture_0,20,older,medium,front,Tadasana (Mountain Pose),179.27,176.4,176.09,42.31,172.9,hold,0,1,none,0.4
+yoga_posture_0,21,older,heavy,front,Tadasana (Mountain Pose),176.82,178.07,177.22,42.29,179.02,hold,0,1,none,0.4
+yoga_posture_0,22,older,heavy,front,Tadasana (Mountain Pose),175.14,178.28,176.28,49.8,175.73,hold,1,0,knees_bent,0.4
+yoga_posture_0,23,young,heavy,angled,Tadasana (Mountain Pose),179.76,178.68,175.45,42.51,170.06,hold,0,1,none,0.7
+yoga_posture_0,24,older,medium,angled,Tadasana (Mountain Pose),177.57,179.95,176.17,47.73,176.8,hold,0,1,none,0.7
+yoga_posture_0,25,adult,heavy,side,Tadasana (Mountain Pose),175.23,176.23,178.7,41.83,177.08,hold,1,0,knees_bent,1.0
+yoga_posture_0,26,older,heavy,front,Tadasana (Mountain Pose),176.68,175.57,176.58,42.3,175.45,hold,0,1,none,0.4
+yoga_posture_0,27,adult,heavy,angled,Tadasana (Mountain Pose),179.67,179.6,176.68,41.68,176.06,hold,1,0,knees_bent,0.7
+yoga_posture_0,28,young,heavy,side,Tadasana (Mountain Pose),179.84,176.2,176.6,46.79,173.37,hold,0,1,none,1.0
+yoga_posture_0,29,adult,slim,front,Tadasana (Mountain Pose),177.71,177.07,179.04,40.4,171.51,hold,0,1,none,0.4
+yoga_posture_0,30,older,medium,front,Tadasana (Mountain Pose),176.2,178.6,179.46,42.84,171.52,hold,0,1,none,0.4
+yoga_posture_0,31,adult,medium,front,Tadasana (Mountain Pose),178.72,177.31,177.33,41.53,171.73,hold,0,1,none,0.4
+yoga_posture_0,32,older,slim,side,Tadasana (Mountain Pose),177.03,178.44,179.59,46.32,172.07,hold,0,1,none,1.0
+yoga_posture_0,33,adult,heavy,side,Tadasana (Mountain Pose),176.05,179.49,176.8,44.14,172.36,hold,0,1,none,1.0
+yoga_posture_0,34,adult,slim,front,Tadasana (Mountain Pose),179.93,177.7,175.79,47.24,178.24,hold,0,1,none,0.4
+yoga_posture_0,35,adult,slim,front,Tadasana (Mountain Pose),176.43,177.87,176.58,47.97,176.47,hold,0,1,none,0.4
+yoga_posture_0,36,young,heavy,side,Tadasana (Mountain Pose),179.41,177.21,178.82,41.84,172.58,hold,0,1,none,1.0
+yoga_posture_0,37,young,medium,angled,Tadasana (Mountain Pose),178.53,178.37,177.85,48.3,177.55,hold,1,0,knees_bent,0.7
+yoga_posture_0,38,adult,medium,front,Tadasana (Mountain Pose),175.39,175.17,179.68,40.41,178.9,hold,0,1,none,0.4
+yoga_posture_0,39,adult,medium,side,Tadasana (Mountain Pose),179.38,179.33,177.07,47.71,173.89,hold,0,1,none,1.0
+yoga_posture_0,40,older,medium,angled,Tadasana (Mountain Pose),176.51,179.51,178.88,40.31,177.37,exit,0,1,none,0.7
+yoga_posture_0,41,adult,heavy,side,Tadasana (Mountain Pose),178.62,179.52,175.9,43.78,173.25,exit,0,1,none,1.0
+yoga_posture_0,42,older,heavy,angled,Tadasana (Mountain Pose),176.36,178.38,177.23,48.17,178.33,exit,0,1,none,0.7
+yoga_posture_0,43,young,slim,angled,Tadasana (Mountain Pose),177.04,179.75,177.78,45.62,170.85,exit,0,1,none,0.7
+yoga_posture_0,44,older,heavy,side,Tadasana (Mountain Pose),175.16,179.66,176.84,49.59,172.78,exit,0,1,none,1.0
+yoga_posture_0,45,older,slim,side,Tadasana (Mountain Pose),175.18,176.98,175.32,45.46,177.8,exit,0,1,none,1.0
+yoga_posture_0,46,older,slim,angled,Tadasana (Mountain Pose),178.05,176.97,179.08,42.21,171.95,exit,0,1,none,0.7
+yoga_posture_0,47,older,slim,angled,Tadasana (Mountain Pose),179.86,179.53,178.51,43.34,173.76,exit,1,0,knees_bent,0.7
+yoga_posture_0,48,young,slim,angled,Tadasana (Mountain Pose),175.82,177.51,178.81,42.66,173.83,exit,0,1,none,0.7
+yoga_posture_0,49,adult,heavy,front,Tadasana (Mountain Pose),179.51,178.91,177.26,49.6,175.91,exit,1,0,knees_bent,0.4
+yoga_posture_0,50,older,heavy,angled,Tadasana (Mountain Pose),176.96,175.27,177.73,48.93,175.98,exit,1,0,knees_bent,0.7
+yoga_posture_0,51,young,medium,side,Tadasana (Mountain Pose),177.88,176.85,177.19,42.09,172.94,exit,0,1,none,1.0
+yoga_posture_0,52,older,medium,side,Tadasana (Mountain Pose),178.88,179.6,176.49,47.0,172.45,exit,0,1,none,1.0
+yoga_posture_0,53,adult,medium,side,Tadasana (Mountain Pose),177.94,179.34,178.14,49.03,170.15,exit,1,0,knees_bent,1.0
+yoga_posture_0,54,young,slim,angled,Tadasana (Mountain Pose),178.11,177.76,177.06,45.21,177.77,exit,0,1,none,0.7
+yoga_posture_0,55,adult,medium,side,Tadasana (Mountain Pose),177.99,177.93,179.05,44.06,172.3,exit,1,0,knees_bent,1.0
+yoga_posture_0,56,older,heavy,front,Tadasana (Mountain Pose),178.5,178.82,178.51,40.94,178.2,exit,0,1,none,0.4
+yoga_posture_0,57,adult,slim,angled,Tadasana (Mountain Pose),176.24,179.49,175.03,48.06,176.79,exit,1,0,knees_bent,0.7
+yoga_posture_0,58,young,heavy,front,Tadasana (Mountain Pose),178.57,179.42,178.51,41.93,176.87,exit,1,0,knees_bent,0.4
+yoga_posture_0,59,adult,slim,side,Tadasana (Mountain Pose),175.32,178.02,178.01,43.94,178.46,exit,0,1,none,1.0
+yoga_posture_1,60,adult,slim,angled,Adho Mukha Svanasana (Downward Dog),163.73,80.71,113.04,154.64,168.37,entry,0,1,none,0.7
+yoga_posture_1,61,older,heavy,front,Adho Mukha Svanasana (Downward Dog),174.38,86.78,117.51,145.76,175.91,entry,1,0,shoulders_not_engaged,0.4
+yoga_posture_1,62,older,heavy,side,Adho Mukha Svanasana (Downward Dog),164.33,97.17,119.96,142.89,172.14,entry,1,0,shoulders_not_engaged,1.0
+yoga_posture_1,63,adult,medium,side,Adho Mukha Svanasana (Downward Dog),160.01,95.26,105.13,145.86,173.56,entry,0,1,none,1.0
+yoga_posture_1,64,young,heavy,side,Adho Mukha Svanasana (Downward Dog),168.77,89.11,101.37,144.51,174.2,entry,0,1,none,1.0
+yoga_posture_1,65,adult,heavy,angled,Adho Mukha Svanasana (Downward Dog),165.88,86.58,106.55,147.73,178.65,entry,0,1,none,0.7
+yoga_posture_1,66,older,slim,front,Adho Mukha Svanasana (Downward Dog),167.85,94.08,108.54,141.1,179.3,entry,0,1,none,0.4
+yoga_posture_1,67,older,slim,side,Adho Mukha Svanasana (Downward Dog),163.94,81.58,118.48,149.93,174.51,entry,0,1,none,1.0
+yoga_posture_1,68,adult,slim,side,Adho Mukha Svanasana (Downward Dog),167.23,93.12,108.59,144.83,171.51,entry,0,1,none,1.0
+yoga_posture_1,69,adult,heavy,side,Adho Mukha Svanasana (Downward Dog),170.08,96.06,107.83,157.65,166.0,entry,0,1,none,1.0
+yoga_posture_1,70,adult,slim,front,Adho Mukha Svanasana (Downward Dog),167.17,89.13,111.85,156.07,165.13,entry,0,1,none,0.4
+yoga_posture_1,71,adult,heavy,side,Adho Mukha Svanasana (Downward Dog),167.74,81.38,117.29,159.23,177.58,entry,0,1,none,1.0
+yoga_posture_1,72,young,medium,side,Adho Mukha Svanasana (Downward Dog),161.0,95.14,108.88,158.9,167.92,entry,1,0,shoulders_not_engaged,1.0
+yoga_posture_1,73,older,slim,front,Adho Mukha Svanasana (Downward Dog),161.13,92.5,113.09,146.35,175.58,entry,0,1,none,0.4
+yoga_posture_1,74,young,medium,front,Adho Mukha Svanasana (Downward Dog),167.34,89.73,105.85,148.55,173.36,entry,0,1,none,0.4
+yoga_posture_1,75,adult,heavy,front,Adho Mukha Svanasana (Downward Dog),165.51,83.68,116.05,149.53,166.51,entry,1,0,shoulders_not_engaged,0.4
+yoga_posture_1,76,young,medium,front,Adho Mukha Svanasana (Downward Dog),174.81,80.01,101.95,152.63,169.92,entry,0,1,none,0.4
+yoga_posture_1,77,older,heavy,front,Adho Mukha Svanasana (Downward Dog),172.98,85.66,119.54,151.82,178.72,entry,1,0,shoulders_not_engaged,0.4
+yoga_posture_1,78,adult,medium,side,Adho Mukha Svanasana (Downward Dog),162.56,86.93,114.49,148.62,165.29,entry,0,1,none,1.0
+yoga_posture_1,79,older,medium,front,Adho Mukha Svanasana (Downward Dog),166.23,90.07,102.98,146.54,170.45,entry,1,0,shoulders_not_engaged,0.4
+yoga_posture_1,80,older,slim,front,Adho Mukha Svanasana (Downward Dog),172.05,84.9,107.83,149.2,169.99,hold,0,1,none,0.4
+yoga_posture_1,81,older,medium,side,Adho Mukha Svanasana (Downward Dog),165.73,90.31,103.08,154.79,174.44,hold,0,1,none,1.0
+yoga_posture_1,82,older,medium,front,Adho Mukha Svanasana (Downward Dog),172.39,82.81,116.58,157.11,178.85,hold,1,0,shoulders_not_engaged,0.4
+yoga_posture_1,83,adult,heavy,side,Adho Mukha Svanasana (Downward Dog),163.55,83.64,112.37,142.57,178.69,hold,1,0,shoulders_not_engaged,1.0
+yoga_posture_1,84,young,heavy,front,Adho Mukha Svanasana (Downward Dog),173.11,86.11,108.41,147.26,177.61,hold,0,1,none,0.4
+yoga_posture_1,85,older,slim,angled,Adho Mukha Svanasana (Downward Dog),165.96,87.36,112.54,157.34,169.56,hold,0,1,none,0.7
+yoga_posture_1,86,young,heavy,side,Adho Mukha Svanasana (Downward Dog),162.77,85.53,112.97,146.39,178.07,hold,0,1,none,1.0
+yoga_posture_1,87,older,heavy,side,Adho Mukha Svanasana (Downward Dog),169.52,87.52,111.37,145.25,179.45,hold,0,1,none,1.0
+yoga_posture_1,88,older,slim,front,Adho Mukha Svanasana (Downward Dog),168.63,96.3,107.77,158.84,177.02,hold,0,1,none,0.4
+yoga_posture_1,89,young,heavy,side,Adho Mukha Svanasana (Downward Dog),168.07,98.34,108.61,156.93,178.02,hold,1,0,shoulders_not_engaged,1.0
+yoga_posture_1,90,adult,medium,side,Adho Mukha Svanasana (Downward Dog),166.23,91.58,100.13,157.51,175.54,hold,0,1,none,1.0
+yoga_posture_1,91,older,medium,front,Adho Mukha Svanasana (Downward Dog),170.99,92.03,108.16,153.53,171.17,hold,0,1,none,0.4
+yoga_posture_1,92,young,slim,front,Adho Mukha Svanasana (Downward Dog),166.28,81.91,102.06,148.82,167.98,hold,0,1,none,0.4
+yoga_posture_1,93,young,slim,angled,Adho Mukha Svanasana (Downward Dog),164.41,98.76,112.4,147.74,174.52,hold,0,1,none,0.7
+yoga_posture_1,94,young,heavy,front,Adho Mukha Svanasana (Downward Dog),160.59,87.49,117.73,154.43,172.08,hold,0,1,none,0.4
+yoga_posture_1,95,young,medium,front,Adho Mukha Svanasana (Downward Dog),166.16,93.32,119.67,144.45,173.21,hold,0,1,none,0.4
+yoga_posture_1,96,older,slim,front,Adho Mukha Svanasana (Downward Dog),170.46,86.67,113.13,151.24,173.85,hold,0,1,none,0.4
+yoga_posture_1,97,older,medium,angled,Adho Mukha Svanasana (Downward Dog),162.21,99.27,103.74,158.51,176.77,hold,1,0,shoulders_not_engaged,0.7
+yoga_posture_1,98,older,medium,side,Adho Mukha Svanasana (Downward Dog),166.87,80.15,119.51,143.41,168.82,hold,0,1,none,1.0
+yoga_posture_1,99,older,heavy,side,Adho Mukha Svanasana (Downward Dog),170.17,86.75,112.35,149.91,167.01,hold,0,1,none,1.0
+yoga_posture_1,100,older,medium,side,Adho Mukha Svanasana (Downward Dog),161.86,95.37,101.81,142.4,176.31,exit,1,0,shoulders_not_engaged,1.0
+yoga_posture_1,101,adult,heavy,angled,Adho Mukha Svanasana (Downward Dog),163.52,84.88,105.72,149.2,172.27,exit,1,0,shoulders_not_engaged,0.7
+yoga_posture_1,102,adult,slim,front,Adho Mukha Svanasana (Downward Dog),160.92,88.27,106.98,140.26,165.79,exit,0,1,none,0.4
+yoga_posture_1,103,adult,heavy,side,Adho Mukha Svanasana (Downward Dog),166.16,89.46,103.95,153.74,170.54,exit,0,1,none,1.0
+yoga_posture_1,104,adult,slim,front,Adho Mukha Svanasana (Downward Dog),171.16,89.38,119.55,144.4,170.46,exit,1,0,shoulders_not_engaged,0.4
+yoga_posture_1,105,older,slim,front,Adho Mukha Svanasana (Downward Dog),167.09,85.2,112.44,149.63,171.27,exit,1,0,shoulders_not_engaged,0.4
+yoga_posture_1,106,older,slim,side,Adho Mukha Svanasana (Downward Dog),164.85,85.78,112.3,156.77,172.9,exit,1,0,shoulders_not_engaged,1.0
+yoga_posture_1,107,adult,medium,side,Adho Mukha Svanasana (Downward Dog),165.04,89.77,114.65,142.29,178.12,exit,1,0,shoulders_not_engaged,1.0
+yoga_posture_1,108,young,medium,side,Adho Mukha Svanasana (Downward Dog),163.67,87.9,118.7,150.98,172.71,exit,1,0,shoulders_not_engaged,1.0
+yoga_posture_1,109,older,heavy,front,Adho Mukha Svanasana (Downward Dog),173.64,85.72,118.76,141.95,174.77,exit,1,0,shoulders_not_engaged,0.4
+yoga_posture_1,110,adult,heavy,front,Adho Mukha Svanasana (Downward Dog),174.59,92.77,110.07,152.17,170.95,exit,1,0,shoulders_not_engaged,0.4
+yoga_posture_1,111,adult,medium,side,Adho Mukha Svanasana (Downward Dog),166.88,92.7,118.1,145.96,166.55,exit,1,0,shoulders_not_engaged,1.0
+yoga_posture_1,112,young,medium,side,Adho Mukha Svanasana (Downward Dog),167.65,86.95,106.21,142.45,174.11,exit,0,1,none,1.0
+yoga_posture_1,113,adult,slim,side,Adho Mukha Svanasana (Downward Dog),167.76,80.76,101.61,151.17,172.58,exit,0,1,none,1.0
+yoga_posture_1,114,young,slim,side,Adho Mukha Svanasana (Downward Dog),166.74,85.99,117.4,158.83,177.39,exit,1,0,shoulders_not_engaged,1.0
+yoga_posture_1,115,older,slim,side,Adho Mukha Svanasana (Downward Dog),168.42,82.2,114.71,157.69,167.3,exit,0,1,none,1.0
+yoga_posture_1,116,adult,slim,side,Adho Mukha Svanasana (Downward Dog),168.25,81.57,113.43,157.75,168.24,exit,0,1,none,1.0
+yoga_posture_1,117,older,medium,angled,Adho Mukha Svanasana (Downward Dog),171.96,94.22,113.97,155.16,179.48,exit,0,1,none,0.7
+yoga_posture_1,118,young,slim,angled,Adho Mukha Svanasana (Downward Dog),161.01,95.33,108.43,141.36,175.44,exit,0,1,none,0.7
+yoga_posture_1,119,older,medium,side,Adho Mukha Svanasana (Downward Dog),166.33,88.35,114.73,142.51,171.02,exit,0,1,none,1.0
+yoga_posture_2,120,older,slim,angled,Balasana (Child's Pose),69.73,42.85,86.51,177.05,161.8,entry,0,1,none,0.7
+yoga_posture_2,121,older,medium,front,Balasana (Child's Pose),64.24,45.8,81.47,169.58,171.82,entry,1,0,neck_strain,0.4
+yoga_posture_2,122,adult,slim,side,Balasana (Child's Pose),79.9,46.62,88.56,161.96,174.2,entry,0,1,none,1.0
+yoga_posture_2,123,older,medium,front,Balasana (Child's Pose),68.44,56.92,68.6,163.55,166.06,entry,0,1,none,0.4
+yoga_posture_2,124,adult,slim,side,Balasana (Child's Pose),63.65,45.42,88.62,178.46,171.16,entry,1,0,neck_strain,1.0
+yoga_posture_2,125,adult,heavy,angled,Balasana (Child's Pose),76.21,50.8,61.14,163.08,167.96,entry,0,1,none,0.7
+yoga_posture_2,126,adult,slim,side,Balasana (Child's Pose),74.93,50.71,73.41,169.04,167.07,entry,0,1,none,1.0
+yoga_posture_2,127,young,heavy,side,Balasana (Child's Pose),73.95,58.93,73.67,170.0,168.6,entry,0,1,none,1.0
+yoga_posture_2,128,young,slim,front,Balasana (Child's Pose),64.11,52.7,61.95,165.07,164.09,entry,0,1,none,0.4
+yoga_posture_2,129,older,heavy,front,Balasana (Child's Pose),78.37,42.76,64.6,175.01,165.25,entry,1,0,neck_strain,0.4
+yoga_posture_2,130,young,heavy,front,Balasana (Child's Pose),61.25,53.71,82.83,160.4,166.77,entry,1,0,neck_strain,0.4
+yoga_posture_2,131,young,heavy,side,Balasana (Child's Pose),76.51,53.95,85.04,163.8,170.3,entry,1,0,neck_strain,1.0
+yoga_posture_2,132,adult,slim,front,Balasana (Child's Pose),65.58,53.03,81.55,176.62,174.53,entry,0,1,none,0.4
+yoga_posture_2,133,adult,heavy,angled,Balasana (Child's Pose),62.02,47.68,82.33,169.82,172.43,entry,0,1,none,0.7
+yoga_posture_2,134,young,heavy,angled,Balasana (Child's Pose),77.11,47.12,68.77,160.99,161.81,entry,0,1,none,0.7
+yoga_posture_2,135,older,slim,front,Balasana (Child's Pose),63.21,49.23,81.14,165.38,160.98,entry,1,0,neck_strain,0.4
+yoga_posture_2,136,adult,heavy,front,Balasana (Child's Pose),78.94,51.49,68.64,166.79,167.77,entry,0,1,none,0.4
+yoga_posture_2,137,adult,medium,front,Balasana (Child's Pose),77.34,45.42,69.49,177.01,170.31,entry,0,1,none,0.4
+yoga_posture_2,138,adult,slim,front,Balasana (Child's Pose),65.77,42.99,61.54,172.65,169.87,entry,0,1,none,0.4
+yoga_posture_2,139,young,medium,front,Balasana (Child's Pose),61.62,48.65,66.82,163.17,166.69,entry,1,0,neck_strain,0.4
+yoga_posture_2,140,older,heavy,angled,Balasana (Child's Pose),78.12,54.02,69.69,179.02,173.25,hold,0,1,none,0.7
+yoga_posture_2,141,older,slim,front,Balasana (Child's Pose),69.55,50.26,87.31,165.25,164.79,hold,0,1,none,0.4
+yoga_posture_2,142,older,heavy,angled,Balasana (Child's Pose),75.69,42.51,63.04,172.07,165.73,hold,0,1,none,0.7
+yoga_posture_2,143,young,heavy,front,Balasana (Child's Pose),70.26,54.49,87.25,174.35,161.22,hold,0,1,none,0.4
+yoga_posture_2,144,adult,medium,angled,Balasana (Child's Pose),66.0,59.63,88.55,175.99,167.3,hold,0,1,none,0.7
+yoga_posture_2,145,older,slim,side,Balasana (Child's Pose),68.89,42.11,87.41,165.66,171.35,hold,0,1,none,1.0
+yoga_posture_2,146,adult,heavy,side,Balasana (Child's Pose),74.84,40.86,81.82,164.76,163.75,hold,0,1,none,1.0
+yoga_posture_2,147,young,slim,front,Balasana (Child's Pose),69.22,45.83,89.88,176.84,172.06,hold,0,1,none,0.4
+yoga_posture_2,148,adult,heavy,front,Balasana (Child's Pose),68.48,53.44,77.84,161.74,172.17,hold,1,0,neck_strain,0.4
+yoga_posture_2,149,adult,medium,angled,Balasana (Child's Pose),69.2,42.01,82.22,171.47,167.59,hold,0,1,none,0.7
+yoga_posture_2,150,adult,medium,side,Balasana (Child's Pose),75.87,44.75,80.06,166.12,171.5,hold,0,1,none,1.0
+yoga_posture_2,151,adult,heavy,angled,Balasana (Child's Pose),69.6,55.45,83.61,170.16,164.79,hold,0,1,none,0.7
+yoga_posture_2,152,young,medium,angled,Balasana (Child's Pose),66.4,44.32,80.59,178.65,167.32,hold,0,1,none,0.7
+yoga_posture_2,153,young,heavy,side,Balasana (Child's Pose),79.11,52.99,75.61,172.58,173.01,hold,1,0,neck_strain,1.0
+yoga_posture_2,154,older,heavy,angled,Balasana (Child's Pose),66.46,45.22,81.07,177.34,165.01,hold,1,0,neck_strain,0.7
+yoga_posture_2,155,adult,heavy,side,Balasana (Child's Pose),63.25,59.37,76.92,173.91,168.7,hold,0,1,none,1.0
+yoga_posture_2,156,young,medium,front,Balasana (Child's Pose),79.74,43.35,74.85,168.34,163.3,hold,0,1,none,0.4
+yoga_posture_2,157,young,heavy,angled,Balasana (Child's Pose),61.25,53.24,69.36,166.56,161.13,hold,0,1,none,0.7
+yoga_posture_2,158,young,slim,front,Balasana (Child's Pose),65.27,56.44,71.8,162.75,166.59,hold,1,0,neck_strain,0.4
+yoga_posture_2,159,young,slim,angled,Balasana (Child's Pose),70.66,60.0,70.23,174.78,167.32,hold,0,1,none,0.7
+yoga_posture_2,160,older,heavy,angled,Balasana (Child's Pose),67.67,52.02,88.1,168.11,170.37,exit,0,1,none,0.7
+yoga_posture_2,161,young,heavy,angled,Balasana (Child's Pose),63.13,59.46,77.38,165.11,171.68,exit,0,1,none,0.7
+yoga_posture_2,162,adult,medium,front,Balasana (Child's Pose),63.34,57.36,83.91,174.37,165.01,exit,1,0,neck_strain,0.4
+yoga_posture_2,163,adult,heavy,side,Balasana (Child's Pose),63.55,45.25,72.58,164.23,161.34,exit,1,0,neck_strain,1.0
+yoga_posture_2,164,older,medium,side,Balasana (Child's Pose),79.14,53.4,79.45,167.14,161.64,exit,0,1,none,1.0
+yoga_posture_2,165,older,medium,front,Balasana (Child's Pose),67.31,54.61,71.82,171.57,171.09,exit,0,1,none,0.4
+yoga_posture_2,166,older,slim,angled,Balasana (Child's Pose),64.01,54.7,80.26,178.53,171.24,exit,0,1,none,0.7
+yoga_posture_2,167,young,slim,front,Balasana (Child's Pose),72.41,42.84,62.44,166.73,165.36,exit,1,0,neck_strain,0.4
+yoga_posture_2,168,young,heavy,front,Balasana (Child's Pose),64.73,45.81,85.05,164.97,171.34,exit,1,0,neck_strain,0.4
+yoga_posture_2,169,adult,medium,front,Balasana (Child's Pose),65.77,41.82,66.96,166.02,164.62,exit,0,1,none,0.4
+yoga_posture_2,170,adult,medium,side,Balasana (Child's Pose),68.05,45.93,82.32,169.29,164.25,exit,1,0,neck_strain,1.0
+yoga_posture_2,171,young,heavy,side,Balasana (Child's Pose),61.46,52.31,65.8,170.68,167.46,exit,0,1,none,1.0
+yoga_posture_2,172,older,slim,front,Balasana (Child's Pose),63.95,45.1,72.2,166.2,166.95,exit,0,1,none,0.4
+yoga_posture_2,173,older,slim,side,Balasana (Child's Pose),77.91,46.1,82.32,168.46,162.35,exit,1,0,neck_strain,1.0
+yoga_posture_2,174,young,slim,front,Balasana (Child's Pose),78.24,58.02,82.82,172.07,160.8,exit,0,1,none,0.4
+yoga_posture_2,175,young,medium,side,Balasana (Child's Pose),64.66,54.64,80.22,178.82,170.01,exit,1,0,neck_strain,1.0
+yoga_posture_2,176,young,medium,angled,Balasana (Child's Pose),75.08,59.41,85.89,179.1,174.06,exit,1,0,neck_strain,0.7
+yoga_posture_2,177,young,heavy,angled,Balasana (Child's Pose),78.44,44.38,66.8,169.29,160.85,exit,0,1,none,0.7
+yoga_posture_2,178,older,heavy,front,Balasana (Child's Pose),60.64,55.02,78.04,171.84,174.0,exit,1,0,neck_strain,0.4
+yoga_posture_2,179,adult,slim,side,Balasana (Child's Pose),69.75,56.36,79.99,173.37,162.39,exit,0,1,none,1.0
+exercise_0,0,older,medium,side,Dumbbell Bicep Curl,171.35,170.87,172.89,92.83,116.72,eccentric,1,0,improper_grip,1.0
+exercise_0,1,older,slim,front,Dumbbell Bicep Curl,173.02,172.5,178.49,87.1,142.32,eccentric,1,0,shoulder_shrug,0.4
+exercise_0,2,older,medium,front,Dumbbell Bicep Curl,177.04,171.0,178.61,92.54,85.41,eccentric,0,1,none,0.4
+exercise_0,3,older,slim,front,Dumbbell Bicep Curl,176.34,175.63,170.29,80.93,86.1,eccentric,1,0,shoulder_shrug,0.4
+exercise_0,4,young,slim,side,Dumbbell Bicep Curl,179.64,170.91,178.55,86.39,46.77,eccentric,1,0,improper_grip,1.0
+exercise_0,5,adult,medium,side,Dumbbell Bicep Curl,172.77,178.26,177.25,84.15,117.72,eccentric,1,0,incomplete_range,1.0
+exercise_0,6,young,heavy,front,Dumbbell Bicep Curl,178.4,171.37,172.3,83.15,129.12,eccentric,1,0,improper_grip,0.4
+exercise_0,7,young,medium,side,Dumbbell Bicep Curl,179.58,172.49,173.11,89.18,107.5,eccentric,1,0,jerking_motion,1.0
+exercise_0,8,young,slim,side,Dumbbell Bicep Curl,170.41,178.32,174.54,81.07,83.26,eccentric,0,1,none,1.0
+exercise_0,9,adult,slim,front,Dumbbell Bicep Curl,176.52,179.11,173.78,81.13,90.63,eccentric,1,0,shoulder_shrug,0.4
+exercise_0,10,young,heavy,side,Dumbbell Bicep Curl,171.26,175.68,173.15,87.67,30.63,bottom,1,0,back_arch,1.0
+exercise_0,11,older,heavy,side,Dumbbell Bicep Curl,170.6,170.36,179.46,93.09,32.6,bottom,0,1,none,1.0
+exercise_0,12,adult,slim,side,Dumbbell Bicep Curl,178.04,178.1,178.21,81.37,31.93,bottom,1,0,shoulder_shrug,1.0
+exercise_0,13,adult,medium,side,Dumbbell Bicep Curl,173.9,175.08,173.78,90.47,31.88,bottom,1,0,incomplete_range,1.0
+exercise_0,14,adult,medium,side,Dumbbell Bicep Curl,179.57,178.24,177.76,87.22,32.87,bottom,1,0,jerking_motion,1.0
+exercise_0,15,adult,heavy,side,Dumbbell Bicep Curl,171.11,170.22,177.62,88.81,106.35,concentric,1,0,back_arch,1.0
+exercise_0,16,older,medium,front,Dumbbell Bicep Curl,174.48,179.55,178.04,92.31,118.28,concentric,1,0,jerking_motion,0.4
+exercise_0,17,older,slim,side,Dumbbell Bicep Curl,174.94,176.52,178.84,81.88,123.59,concentric,1,0,jerking_motion,1.0
+exercise_0,18,older,heavy,angled,Dumbbell Bicep Curl,172.93,179.68,176.65,80.5,136.53,concentric,1,0,shoulder_shrug,0.7
+exercise_0,19,adult,heavy,front,Dumbbell Bicep Curl,179.08,170.14,179.88,83.93,136.12,concentric,1,0,incomplete_range,0.4
+exercise_0,20,older,medium,angled,Dumbbell Bicep Curl,174.26,179.17,172.19,96.22,142.97,concentric,1,0,incomplete_range,0.7
+exercise_0,21,adult,medium,angled,Dumbbell Bicep Curl,173.44,174.8,179.7,84.02,99.15,concentric,1,0,incomplete_range,0.7
+exercise_0,22,young,medium,angled,Dumbbell Bicep Curl,170.44,173.59,172.14,92.32,134.86,concentric,1,0,jerking_motion,0.7
+exercise_0,23,young,slim,angled,Dumbbell Bicep Curl,178.15,175.23,178.45,83.11,92.07,concentric,1,0,improper_grip,0.7
+exercise_0,24,young,slim,angled,Dumbbell Bicep Curl,179.18,178.65,171.28,80.59,145.66,concentric,1,0,shoulder_shrug,0.7
+exercise_1,25,older,heavy,side,Dumbbell Shoulder Press,175.84,179.61,167.07,52.66,90.79,eccentric,1,0,incomplete_range,1.0
+exercise_1,26,young,heavy,angled,Dumbbell Shoulder Press,171.4,171.43,171.06,101.45,78.2,eccentric,1,0,jerking_motion,0.7
+exercise_1,27,young,slim,front,Dumbbell Shoulder Press,172.61,170.51,166.52,128.26,81.9,eccentric,1,0,jerking_motion,0.4
+exercise_1,28,older,slim,side,Dumbbell Shoulder Press,174.27,176.68,166.04,117.37,79.45,eccentric,1,0,back_arch,1.0
+exercise_1,29,young,heavy,front,Dumbbell Shoulder Press,175.61,174.67,176.2,165.78,153.56,eccentric,1,0,jerking_motion,0.4
+exercise_1,30,young,medium,angled,Dumbbell Shoulder Press,177.07,173.51,172.02,73.07,119.73,eccentric,0,1,none,0.7
+exercise_1,31,young,slim,angled,Dumbbell Shoulder Press,174.53,170.8,175.9,138.22,150.69,eccentric,0,1,none,0.7
+exercise_1,32,adult,medium,front,Dumbbell Shoulder Press,176.01,173.17,179.27,88.72,122.65,eccentric,1,0,incomplete_range,0.4
+exercise_1,33,older,slim,side,Dumbbell Shoulder Press,173.11,177.35,177.08,158.87,90.18,eccentric,1,0,back_arch,1.0
+exercise_1,34,young,heavy,front,Dumbbell Shoulder Press,177.04,176.62,175.11,105.73,126.61,eccentric,1,0,improper_grip,0.4
+exercise_1,35,young,slim,angled,Dumbbell Shoulder Press,175.92,170.43,171.02,44.89,101.11,bottom,1,0,shoulder_shrug,0.7
+exercise_1,36,young,slim,side,Dumbbell Shoulder Press,178.34,179.39,176.88,49.13,145.83,bottom,1,0,shoulder_shrug,1.0
+exercise_1,37,adult,slim,front,Dumbbell Shoulder Press,178.29,177.43,168.78,41.19,158.58,bottom,1,0,incomplete_range,0.4
+exercise_1,38,young,medium,angled,Dumbbell Shoulder Press,173.31,175.55,177.18,47.41,117.15,bottom,1,0,back_arch,0.7
+exercise_1,39,young,heavy,front,Dumbbell Shoulder Press,177.99,173.93,176.45,45.62,142.3,bottom,1,0,shoulder_shrug,0.4
+exercise_1,40,older,heavy,side,Dumbbell Shoulder Press,171.62,171.06,172.22,153.06,121.32,concentric,1,0,incomplete_range,1.0
+exercise_1,41,young,heavy,side,Dumbbell Shoulder Press,170.19,174.44,169.63,155.87,79.8,concentric,1,0,incomplete_range,1.0
+exercise_1,42,young,heavy,angled,Dumbbell Shoulder Press,175.31,172.14,179.47,131.18,113.21,concentric,0,1,none,0.7
+exercise_1,43,young,heavy,angled,Dumbbell Shoulder Press,177.27,173.54,165.87,149.68,124.58,concentric,1,0,shoulder_shrug,0.7
+exercise_1,44,adult,heavy,side,Dumbbell Shoulder Press,171.52,178.34,174.73,139.39,143.9,concentric,0,1,none,1.0
+exercise_1,45,older,medium,angled,Dumbbell Shoulder Press,175.32,173.18,170.27,128.03,90.8,concentric,1,0,incomplete_range,0.7
+exercise_1,46,adult,medium,side,Dumbbell Shoulder Press,179.35,171.51,172.99,147.3,157.11,concentric,0,1,none,1.0
+exercise_1,47,older,slim,front,Dumbbell Shoulder Press,173.59,171.52,167.25,133.78,151.94,concentric,1,0,incomplete_range,0.4
+exercise_1,48,young,slim,side,Dumbbell Shoulder Press,170.22,175.19,178.44,121.56,124.09,concentric,1,0,back_arch,1.0
+exercise_1,49,young,medium,side,Dumbbell Shoulder Press,176.61,173.84,165.63,124.75,156.62,concentric,1,0,shoulder_shrug,1.0
+exercise_2,50,older,heavy,front,Dumbbell Rows,165.05,162.0,159.35,89.49,95.86,eccentric,1,0,shoulder_shrug,0.4
+exercise_2,51,older,slim,angled,Dumbbell Rows,178.79,155.81,171.52,116.64,115.61,eccentric,0,1,none,0.7
+exercise_2,52,adult,medium,front,Dumbbell Rows,177.39,167.66,160.75,86.2,92.08,eccentric,1,0,back_arch,0.4
+exercise_2,53,adult,heavy,angled,Dumbbell Rows,171.43,154.45,164.25,89.32,54.55,eccentric,1,0,back_arch,0.7
+exercise_2,54,adult,slim,angled,Dumbbell Rows,172.14,162.29,171.84,88.46,118.76,eccentric,0,1,none,0.7
+exercise_2,55,older,medium,side,Dumbbell Rows,176.2,164.06,164.57,132.4,78.69,eccentric,1,0,improper_grip,1.0
+exercise_2,56,young,heavy,front,Dumbbell Rows,168.52,162.57,158.91,107.76,116.65,eccentric,1,0,jerking_motion,0.4
+exercise_2,57,older,slim,angled,Dumbbell Rows,173.41,165.41,167.92,124.93,99.65,eccentric,1,0,improper_grip,0.7
+exercise_2,58,young,medium,front,Dumbbell Rows,165.94,157.31,159.08,103.11,51.74,eccentric,1,0,incomplete_range,0.4
+exercise_2,59,older,heavy,angled,Dumbbell Rows,174.73,161.36,159.42,81.66,87.83,eccentric,1,0,jerking_motion,0.7
+exercise_2,60,young,slim,angled,Dumbbell Rows,167.69,167.58,170.94,109.74,140.67,bottom,1,0,back_arch,0.7
+exercise_2,61,older,heavy,angled,Dumbbell Rows,165.66,158.24,160.6,102.88,144.81,bottom,1,0,jerking_motion,0.7
+exercise_2,62,adult,slim,angled,Dumbbell Rows,174.55,155.89,167.69,131.95,158.71,bottom,1,0,back_arch,0.7
+exercise_2,63,older,slim,side,Dumbbell Rows,179.22,151.1,159.59,131.2,151.34,bottom,1,0,shoulder_shrug,1.0
+exercise_2,64,older,medium,front,Dumbbell Rows,169.3,157.84,165.09,83.03,141.11,bottom,1,0,jerking_motion,0.4
+exercise_2,65,adult,medium,front,Dumbbell Rows,171.83,161.34,157.09,91.23,115.69,concentric,1,0,jerking_motion,0.4
+exercise_2,66,young,medium,front,Dumbbell Rows,167.74,161.28,155.07,137.41,77.45,concentric,1,0,incomplete_range,0.4
+exercise_2,67,adult,slim,side,Dumbbell Rows,178.7,156.18,171.73,107.03,99.51,concentric,1,0,back_arch,1.0
+exercise_2,68,adult,slim,angled,Dumbbell Rows,166.12,166.37,169.28,118.67,76.06,concentric,1,0,incomplete_range,0.7
+exercise_2,69,older,heavy,angled,Dumbbell Rows,170.36,155.96,157.83,115.68,103.23,concentric,1,0,improper_grip,0.7
+exercise_2,70,older,heavy,side,Dumbbell Rows,170.03,164.37,160.98,84.11,105.79,concentric,1,0,jerking_motion,1.0
+exercise_2,71,older,heavy,angled,Dumbbell Rows,173.08,150.8,170.12,89.94,108.31,concentric,1,0,back_arch,0.7
+exercise_2,72,adult,slim,side,Dumbbell Rows,174.46,167.11,172.14,124.43,95.33,concentric,1,0,jerking_motion,1.0
+exercise_2,73,adult,heavy,side,Dumbbell Rows,166.23,169.9,158.05,94.07,116.07,concentric,1,0,improper_grip,1.0
+exercise_2,74,adult,heavy,angled,Dumbbell Rows,170.36,158.02,155.51,94.86,68.73,concentric,1,0,incomplete_range,0.7
+exercise_3,75,older,slim,front,Dumbbell Lateral Raises,176.53,175.43,176.35,37.62,175.4,eccentric,1,0,improper_grip,0.4
+exercise_3,76,older,slim,angled,Dumbbell Lateral Raises,179.64,178.55,175.37,98.08,161.32,eccentric,1,0,jerking_motion,0.7
+exercise_3,77,adult,heavy,front,Dumbbell Lateral Raises,171.29,171.82,174.4,85.0,174.91,eccentric,1,0,back_arch,0.4
+exercise_3,78,adult,medium,front,Dumbbell Lateral Raises,176.24,179.98,170.93,85.36,175.51,eccentric,1,0,jerking_motion,0.4
+exercise_3,79,adult,slim,side,Dumbbell Lateral Raises,177.72,171.96,171.93,84.43,169.02,eccentric,1,0,improper_grip,1.0
+exercise_3,80,older,medium,side,Dumbbell Lateral Raises,174.53,178.17,178.38,39.87,170.44,eccentric,1,0,improper_grip,1.0
+exercise_3,81,adult,slim,front,Dumbbell Lateral Raises,176.4,173.22,177.34,31.78,169.94,eccentric,0,1,none,0.4
+exercise_3,82,young,slim,side,Dumbbell Lateral Raises,176.99,174.15,173.24,91.1,166.2,eccentric,0,1,none,1.0
+exercise_3,83,older,slim,front,Dumbbell Lateral Raises,176.39,173.63,170.99,116.44,163.1,eccentric,1,0,back_arch,0.4
+exercise_3,84,young,medium,side,Dumbbell Lateral Raises,176.54,174.34,171.22,72.7,168.04,eccentric,1,0,incomplete_range,1.0
+exercise_3,85,adult,slim,angled,Dumbbell Lateral Raises,175.12,174.67,175.56,129.21,167.23,bottom,1,0,shoulder_shrug,0.7
+exercise_3,86,young,medium,front,Dumbbell Lateral Raises,171.44,170.38,177.81,125.17,161.34,bottom,0,1,none,0.4
+exercise_3,87,young,slim,angled,Dumbbell Lateral Raises,170.97,179.84,175.96,122.34,172.92,bottom,1,0,improper_grip,0.7
+exercise_3,88,older,slim,front,Dumbbell Lateral Raises,176.46,171.52,171.95,123.94,178.9,bottom,0,1,none,0.4
+exercise_3,89,young,slim,angled,Dumbbell Lateral Raises,175.78,179.45,177.39,123.41,177.8,bottom,1,0,improper_grip,0.7
+exercise_3,90,adult,medium,side,Dumbbell Lateral Raises,171.4,172.17,175.64,109.04,175.83,concentric,1,0,incomplete_range,1.0
+exercise_3,91,young,heavy,angled,Dumbbell Lateral Raises,172.99,171.2,179.08,109.09,160.85,concentric,0,1,none,0.7
+exercise_3,92,young,slim,angled,Dumbbell Lateral Raises,176.84,176.24,176.59,64.41,177.73,concentric,1,0,improper_grip,0.7
+exercise_3,93,adult,heavy,side,Dumbbell Lateral Raises,177.95,173.64,174.48,90.65,160.57,concentric,1,0,jerking_motion,1.0
+exercise_3,94,adult,heavy,side,Dumbbell Lateral Raises,173.46,176.67,176.08,105.16,178.75,concentric,1,0,improper_grip,1.0
+exercise_3,95,young,heavy,angled,Dumbbell Lateral Raises,171.65,173.9,174.17,61.83,173.64,concentric,0,1,none,0.7
+exercise_3,96,young,slim,front,Dumbbell Lateral Raises,172.09,176.0,170.36,65.59,174.1,concentric,1,0,back_arch,0.4
+exercise_3,97,young,slim,angled,Dumbbell Lateral Raises,173.7,176.12,175.56,64.64,173.93,concentric,0,1,none,0.7
+exercise_3,98,adult,heavy,side,Dumbbell Lateral Raises,179.46,174.71,177.23,92.18,167.97,concentric,1,0,jerking_motion,1.0
+exercise_3,99,adult,medium,angled,Dumbbell Lateral Raises,176.97,170.52,173.17,60.23,179.39,concentric,0,1,none,0.7
+exercise_4,100,adult,slim,side,Dumbbell Flyes,122.21,114.39,162.04,49.1,86.42,eccentric,1,0,incomplete_range,1.0
+exercise_4,101,young,medium,angled,Dumbbell Flyes,88.25,128.59,147.6,59.48,142.88,eccentric,0,1,none,0.7
+exercise_4,102,young,heavy,angled,Dumbbell Flyes,109.83,155.07,165.71,58.04,89.65,eccentric,1,0,back_arch,0.7
+exercise_4,103,young,heavy,angled,Dumbbell Flyes,136.53,141.78,170.79,59.68,113.53,eccentric,1,0,shoulder_shrug,0.7
+exercise_4,104,older,heavy,front,Dumbbell Flyes,141.63,148.28,178.88,74.41,142.64,eccentric,1,0,shoulder_shrug,0.4
+exercise_4,105,adult,heavy,side,Dumbbell Flyes,114.28,115.23,151.72,88.13,122.53,eccentric,0,1,none,1.0
+exercise_4,106,adult,medium,front,Dumbbell Flyes,101.35,151.22,157.6,79.84,131.65,eccentric,0,1,none,0.4
+exercise_4,107,young,slim,side,Dumbbell Flyes,149.83,163.76,155.62,55.26,95.01,eccentric,1,0,shoulder_shrug,1.0
+exercise_4,108,adult,slim,side,Dumbbell Flyes,104.53,143.98,170.29,80.73,108.26,eccentric,1,0,back_arch,1.0
+exercise_4,109,adult,slim,side,Dumbbell Flyes,156.29,125.4,163.05,45.86,139.89,eccentric,1,0,improper_grip,1.0
+exercise_4,110,adult,medium,front,Dumbbell Flyes,118.3,151.13,159.78,102.49,136.73,bottom,1,0,jerking_motion,0.4
+exercise_4,111,young,heavy,front,Dumbbell Flyes,158.65,151.66,165.3,69.51,101.82,bottom,1,0,incomplete_range,0.4
+exercise_4,112,older,heavy,front,Dumbbell Flyes,97.19,141.73,161.06,67.91,132.61,bottom,1,0,shoulder_shrug,0.4
+exercise_4,113,older,heavy,side,Dumbbell Flyes,121.08,128.71,148.01,106.18,129.57,bottom,0,1,none,1.0
+exercise_4,114,adult,heavy,front,Dumbbell Flyes,87.31,136.73,155.01,72.88,104.8,bottom,1,0,shoulder_shrug,0.4
+exercise_4,115,adult,medium,front,Dumbbell Flyes,165.89,151.93,161.16,41.86,121.96,concentric,1,0,incomplete_range,0.4
+exercise_4,116,young,medium,angled,Dumbbell Flyes,101.21,119.4,154.24,102.35,116.42,concentric,1,0,shoulder_shrug,0.7
+exercise_4,117,adult,medium,angled,Dumbbell Flyes,142.39,108.31,162.86,76.55,86.0,concentric,1,0,incomplete_range,0.7
+exercise_4,118,older,heavy,front,Dumbbell Flyes,112.13,126.5,145.25,91.74,81.02,concentric,1,0,improper_grip,0.4
+exercise_4,119,young,slim,side,Dumbbell Flyes,101.75,138.58,154.89,94.29,113.41,concentric,1,0,back_arch,1.0
+exercise_4,120,young,slim,side,Dumbbell Flyes,107.47,129.44,156.56,40.93,155.76,concentric,1,0,back_arch,1.0
+exercise_4,121,adult,slim,front,Dumbbell Flyes,87.32,149.05,141.71,47.37,95.95,concentric,1,0,improper_grip,0.4
+exercise_4,122,older,heavy,side,Dumbbell Flyes,145.82,117.13,156.55,101.79,122.01,concentric,0,1,none,1.0
+exercise_4,123,young,heavy,front,Dumbbell Flyes,140.51,166.67,156.2,115.75,115.92,concentric,1,0,jerking_motion,0.4
+exercise_4,124,young,medium,front,Dumbbell Flyes,164.45,118.85,156.15,57.58,95.7,concentric,1,0,improper_grip,0.4
+exercise_5,125,young,heavy,side,Dumbbell Goblet Squat,145.0,95.45,176.75,37.76,128.98,eccentric,1,0,improper_grip,1.0
+exercise_5,126,adult,slim,side,Dumbbell Goblet Squat,88.66,132.4,160.98,53.66,149.63,eccentric,1,0,shoulder_shrug,1.0
+exercise_5,127,young,heavy,angled,Dumbbell Goblet Squat,118.84,152.38,141.95,38.35,124.18,eccentric,1,0,incomplete_range,0.7
+exercise_5,128,older,slim,angled,Dumbbell Goblet Squat,147.66,151.65,145.15,47.43,142.9,eccentric,1,0,improper_grip,0.7
+exercise_5,129,adult,heavy,angled,Dumbbell Goblet Squat,152.43,117.56,163.2,46.61,132.4,eccentric,1,0,improper_grip,0.7
+exercise_5,130,young,medium,side,Dumbbell Goblet Squat,91.77,164.77,159.84,31.77,144.49,eccentric,0,1,none,1.0
+exercise_5,131,young,heavy,angled,Dumbbell Goblet Squat,65.04,90.28,177.08,37.41,138.17,eccentric,1,0,incomplete_range,0.7
+exercise_5,132,adult,slim,front,Dumbbell Goblet Squat,165.14,145.56,163.71,48.39,146.81,eccentric,0,1,none,0.4
+exercise_5,133,young,slim,side,Dumbbell Goblet Squat,115.22,166.91,148.77,56.83,123.2,eccentric,0,1,none,1.0
+exercise_5,134,older,medium,side,Dumbbell Goblet Squat,141.68,115.47,179.14,55.64,147.52,eccentric,1,0,incomplete_range,1.0
+exercise_5,135,adult,slim,side,Dumbbell Goblet Squat,63.48,119.76,152.31,39.9,134.38,bottom,1,0,improper_grip,1.0
+exercise_5,136,young,medium,front,Dumbbell Goblet Squat,64.36,127.93,149.7,37.32,129.72,bottom,1,0,incomplete_range,0.4
+exercise_5,137,adult,slim,angled,Dumbbell Goblet Squat,70.99,146.46,161.93,42.71,123.33,bottom,1,0,jerking_motion,0.7
+exercise_5,138,young,slim,front,Dumbbell Goblet Squat,70.64,126.69,179.55,33.54,149.01,bottom,0,1,none,0.4
+exercise_5,139,older,heavy,side,Dumbbell Goblet Squat,61.58,78.93,147.49,37.29,149.53,bottom,1,0,shoulder_shrug,1.0
+exercise_5,140,adult,medium,angled,Dumbbell Goblet Squat,125.34,100.22,162.28,43.4,145.78,concentric,0,1,none,0.7
+exercise_5,141,adult,heavy,side,Dumbbell Goblet Squat,139.09,113.0,152.17,46.98,123.1,concentric,1,0,jerking_motion,1.0
+exercise_5,142,adult,heavy,angled,Dumbbell Goblet Squat,136.28,145.49,148.01,48.12,148.08,concentric,0,1,none,0.7
+exercise_5,143,adult,medium,angled,Dumbbell Goblet Squat,158.97,131.72,174.24,58.77,138.48,concentric,1,0,back_arch,0.7
+exercise_5,144,older,heavy,side,Dumbbell Goblet Squat,137.86,128.83,151.87,58.05,135.03,concentric,1,0,improper_grip,1.0
+exercise_5,145,adult,slim,angled,Dumbbell Goblet Squat,127.33,132.95,160.5,51.1,145.42,concentric,1,0,back_arch,0.7
+exercise_5,146,adult,medium,side,Dumbbell Goblet Squat,124.66,138.15,157.35,49.57,141.96,concentric,1,0,incomplete_range,1.0
+exercise_5,147,older,heavy,side,Dumbbell Goblet Squat,148.45,117.79,140.25,52.79,133.48,concentric,1,0,incomplete_range,1.0
+exercise_5,148,adult,slim,front,Dumbbell Goblet Squat,132.93,116.0,168.29,37.73,143.71,concentric,1,0,incomplete_range,0.4
+exercise_5,149,older,medium,front,Dumbbell Goblet Squat,126.64,64.27,140.66,52.52,136.51,concentric,1,0,jerking_motion,0.4
+exercise_6,150,young,slim,side,Dumbbell Deadlift,127.11,115.87,176.41,41.02,136.42,eccentric,0,1,none,1.0
+exercise_6,151,young,heavy,angled,Dumbbell Deadlift,98.48,158.99,179.01,62.6,140.91,eccentric,1,0,improper_grip,0.7
+exercise_6,152,older,slim,side,Dumbbell Deadlift,145.75,104.27,151.53,69.07,157.51,eccentric,1,0,jerking_motion,1.0
+exercise_6,153,young,medium,front,Dumbbell Deadlift,96.64,133.92,170.03,82.42,84.81,eccentric,1,0,back_arch,0.4
+exercise_6,154,adult,slim,side,Dumbbell Deadlift,138.26,106.51,169.99,92.52,121.54,eccentric,1,0,jerking_motion,1.0
+exercise_6,155,older,slim,front,Dumbbell Deadlift,144.83,149.57,178.47,69.85,150.82,eccentric,1,0,shoulder_shrug,0.4
+exercise_6,156,adult,slim,angled,Dumbbell Deadlift,85.48,142.86,156.36,115.98,112.85,eccentric,1,0,incomplete_range,0.7
+exercise_6,157,older,medium,front,Dumbbell Deadlift,89.07,112.79,166.97,87.81,95.63,eccentric,1,0,improper_grip,0.4
+exercise_6,158,young,slim,front,Dumbbell Deadlift,106.51,159.16,149.81,63.52,149.11,eccentric,0,1,none,0.4
+exercise_6,159,young,slim,front,Dumbbell Deadlift,94.61,159.53,169.49,83.1,146.63,eccentric,0,1,none,0.4
+exercise_6,160,older,heavy,angled,Dumbbell Deadlift,165.75,117.31,165.83,71.61,132.66,bottom,1,0,incomplete_range,0.7
+exercise_6,161,young,heavy,front,Dumbbell Deadlift,133.31,145.04,178.63,48.72,118.49,bottom,1,0,back_arch,0.4
+exercise_6,162,adult,slim,angled,Dumbbell Deadlift,90.12,158.94,174.73,112.93,99.87,bottom,1,0,jerking_motion,0.7
+exercise_6,163,young,medium,front,Dumbbell Deadlift,101.18,148.84,166.72,41.73,120.96,bottom,0,1,none,0.4
+exercise_6,164,older,medium,side,Dumbbell Deadlift,108.34,147.53,148.22,69.81,158.86,bottom,1,0,improper_grip,1.0
+exercise_6,165,adult,slim,angled,Dumbbell Deadlift,159.95,126.74,155.02,95.19,140.23,concentric,1,0,shoulder_shrug,0.7
+exercise_6,166,young,slim,side,Dumbbell Deadlift,103.29,108.83,168.56,118.12,86.61,concentric,1,0,shoulder_shrug,1.0
+exercise_6,167,adult,slim,angled,Dumbbell Deadlift,119.87,148.34,172.6,103.8,127.95,concentric,1,0,back_arch,0.7
+exercise_6,168,adult,slim,side,Dumbbell Deadlift,169.29,158.39,142.28,96.16,114.95,concentric,1,0,back_arch,1.0
+exercise_6,169,young,heavy,angled,Dumbbell Deadlift,127.55,110.55,142.91,71.49,144.79,concentric,1,0,back_arch,0.7
+exercise_6,170,older,medium,side,Dumbbell Deadlift,141.94,135.67,141.31,58.49,93.6,concentric,0,1,none,1.0
+exercise_6,171,older,slim,front,Dumbbell Deadlift,135.1,103.46,162.05,104.49,129.05,concentric,1,0,back_arch,0.4
+exercise_6,172,young,heavy,side,Dumbbell Deadlift,128.55,154.98,166.83,89.58,85.18,concentric,1,0,jerking_motion,1.0
+exercise_6,173,adult,medium,front,Dumbbell Deadlift,126.35,165.02,145.51,58.57,83.95,concentric,1,0,incomplete_range,0.4
+exercise_6,174,adult,slim,front,Dumbbell Deadlift,130.58,152.51,166.3,95.37,118.79,concentric,1,0,jerking_motion,0.4
+exercise_7,175,young,heavy,side,Dumbbell Lunges,159.12,159.75,154.33,57.65,117.99,eccentric,1,0,back_arch,1.0
+exercise_7,176,adult,slim,angled,Dumbbell Lunges,130.07,104.72,174.32,71.0,128.23,eccentric,1,0,incomplete_range,0.7
+exercise_7,177,adult,heavy,front,Dumbbell Lunges,118.89,102.21,149.35,49.52,112.82,eccentric,1,0,back_arch,0.4
+exercise_7,178,older,slim,front,Dumbbell Lunges,121.48,114.91,162.03,77.35,146.04,eccentric,1,0,improper_grip,0.4
+exercise_7,179,adult,medium,angled,Dumbbell Lunges,131.04,159.02,174.36,103.2,113.74,eccentric,0,1,none,0.7
+exercise_7,180,adult,slim,angled,Dumbbell Lunges,112.62,165.15,173.2,108.38,136.0,eccentric,1,0,improper_grip,0.7
+exercise_7,181,adult,heavy,side,Dumbbell Lunges,152.84,146.42,146.35,75.73,146.39,eccentric,1,0,jerking_motion,1.0
+exercise_7,182,adult,medium,front,Dumbbell Lunges,135.26,130.98,154.42,95.84,157.39,eccentric,1,0,back_arch,0.4
+exercise_7,183,adult,heavy,angled,Dumbbell Lunges,131.63,127.39,144.65,73.09,109.14,eccentric,1,0,jerking_motion,0.7
+exercise_7,184,older,medium,side,Dumbbell Lunges,127.98,104.73,159.95,45.19,101.9,eccentric,1,0,jerking_motion,1.0
+exercise_7,185,young,heavy,side,Dumbbell Lunges,150.91,153.46,152.84,57.16,128.76,bottom,1,0,back_arch,1.0
+exercise_7,186,older,medium,front,Dumbbell Lunges,152.43,152.22,175.38,83.8,86.14,bottom,1,0,improper_grip,0.4
+exercise_7,187,young,medium,angled,Dumbbell Lunges,106.3,112.18,158.07,107.59,80.42,bottom,1,0,shoulder_shrug,0.7
+exercise_7,188,young,slim,front,Dumbbell Lunges,168.78,160.88,147.88,66.89,127.8,bottom,1,0,improper_grip,0.4
+exercise_7,189,older,heavy,front,Dumbbell Lunges,98.42,115.07,155.97,49.03,107.53,bottom,1,0,improper_grip,0.4
+exercise_7,190,young,medium,angled,Dumbbell Lunges,114.87,159.41,164.97,43.72,150.5,concentric,1,0,improper_grip,0.7
+exercise_7,191,older,slim,front,Dumbbell Lunges,99.68,131.42,164.62,52.6,133.71,concentric,1,0,shoulder_shrug,0.4
+exercise_7,192,older,medium,side,Dumbbell Lunges,143.98,135.13,157.78,99.85,103.74,concentric,0,1,none,1.0
+exercise_7,193,young,slim,side,Dumbbell Lunges,119.77,155.98,161.98,84.28,134.76,concentric,0,1,none,1.0
+exercise_7,194,older,heavy,front,Dumbbell Lunges,93.26,103.38,145.74,56.27,92.88,concentric,0,1,none,0.4
+exercise_7,195,adult,medium,side,Dumbbell Lunges,163.6,166.41,163.19,65.4,80.82,concentric,1,0,jerking_motion,1.0
+exercise_7,196,adult,medium,front,Dumbbell Lunges,125.99,138.49,144.01,59.1,111.02,concentric,1,0,back_arch,0.4
+exercise_7,197,young,heavy,angled,Dumbbell Lunges,166.75,139.0,158.07,112.77,127.37,concentric,1,0,shoulder_shrug,0.7
+exercise_7,198,adult,heavy,angled,Dumbbell Lunges,122.39,102.02,171.09,52.33,151.28,concentric,1,0,back_arch,0.7
+exercise_7,199,young,medium,front,Dumbbell Lunges,153.06,145.82,151.36,59.9,104.27,concentric,1,0,incomplete_range,0.4
+fitness_0,0,older,medium,angled,Burpees,79.64,64.24,86.07,112.71,109.55,acceleration,1,0,loss_of_balance,0.7
+fitness_0,1,older,heavy,side,Burpees,75.69,115.26,86.26,135.29,148.61,acceleration,1,0,loss_of_balance,1.0
+fitness_0,2,young,slim,angled,Burpees,129.99,135.09,133.84,62.83,152.25,acceleration,1,0,improper_landing,0.7
+fitness_0,3,young,slim,side,Burpees,35.87,51.47,144.43,127.51,121.57,acceleration,1,0,poor_timing,1.0
+fitness_0,4,older,medium,side,Burpees,50.78,95.67,136.32,78.76,104.91,acceleration,1,0,excess_strain,1.0
+fitness_0,5,adult,slim,front,Burpees,128.57,137.68,86.32,105.92,152.55,acceleration,1,0,insufficient_height,0.4
+fitness_0,6,older,slim,side,Burpees,109.61,126.92,146.25,89.61,103.79,acceleration,0,1,none,1.0
+fitness_0,7,adult,slim,angled,Burpees,101.15,55.23,155.97,159.46,168.07,acceleration,1,0,improper_landing,0.7
+fitness_0,8,young,heavy,angled,Burpees,39.03,169.88,98.27,151.68,118.51,peak,0,1,none,0.7
+fitness_0,9,young,slim,front,Burpees,31.54,147.72,150.7,139.57,143.03,peak,1,0,improper_landing,0.4
+fitness_0,10,adult,slim,front,Burpees,39.29,32.04,159.47,104.16,107.21,peak,1,0,loss_of_balance,0.4
+fitness_0,11,older,slim,angled,Burpees,37.47,149.22,123.41,96.2,89.93,peak,1,0,loss_of_balance,0.7
+fitness_0,12,young,medium,front,Burpees,36.42,98.8,159.73,103.29,119.66,peak,1,0,improper_landing,0.4
+fitness_0,13,young,heavy,angled,Burpees,46.29,119.17,88.94,131.61,114.11,peak,0,1,none,0.7
+fitness_0,14,older,medium,side,Burpees,41.26,57.98,123.47,108.75,168.11,peak,1,0,loss_of_balance,1.0
+fitness_0,15,young,heavy,front,Burpees,36.73,91.09,98.56,63.64,115.4,peak,1,0,insufficient_height,0.4
+fitness_0,16,adult,heavy,side,Burpees,48.95,94.36,126.07,142.24,154.71,peak,1,0,loss_of_balance,1.0
+fitness_0,17,older,medium,angled,Burpees,43.41,102.22,101.93,83.16,159.92,peak,1,0,poor_timing,0.7
+fitness_0,18,older,slim,front,Burpees,146.38,95.41,121.12,123.27,142.51,recovery,1,0,improper_landing,0.4
+fitness_0,19,young,medium,front,Burpees,113.0,40.15,119.61,159.59,158.41,recovery,1,0,excess_strain,0.4
+fitness_0,20,adult,heavy,front,Burpees,159.58,84.43,107.16,136.23,107.37,recovery,1,0,poor_timing,0.4
+fitness_0,21,young,medium,front,Burpees,156.93,60.12,140.94,70.65,138.2,recovery,1,0,excess_strain,0.4
+fitness_0,22,older,heavy,front,Burpees,133.88,68.32,143.32,64.97,120.01,recovery,1,0,loss_of_balance,0.4
+fitness_0,23,young,medium,side,Burpees,99.73,144.23,153.38,154.34,90.66,recovery,1,0,insufficient_height,1.0
+fitness_0,24,adult,heavy,side,Burpees,127.78,61.89,93.74,85.43,110.53,recovery,1,0,insufficient_height,1.0
+fitness_1,25,older,medium,front,High Knees,137.92,114.76,171.56,74.58,88.7,acceleration,0,1,none,0.4
+fitness_1,26,adult,slim,front,High Knees,163.27,116.99,172.75,119.01,82.46,acceleration,1,0,insufficient_height,0.4
+fitness_1,27,young,medium,front,High Knees,155.65,81.96,179.6,101.84,109.34,acceleration,1,0,poor_timing,0.4
+fitness_1,28,older,slim,side,High Knees,153.81,146.3,176.52,97.1,96.2,acceleration,1,0,improper_landing,1.0
+fitness_1,29,adult,heavy,angled,High Knees,136.06,80.26,170.05,110.71,124.28,acceleration,1,0,poor_timing,0.7
+fitness_1,30,young,heavy,front,High Knees,93.62,157.68,179.41,92.43,139.87,acceleration,1,0,excess_strain,0.4
+fitness_1,31,adult,heavy,side,High Knees,127.56,141.94,176.14,110.8,105.78,acceleration,0,1,none,1.0
+fitness_1,32,older,heavy,side,High Knees,133.74,163.55,175.3,112.26,80.67,acceleration,1,0,insufficient_height,1.0
+fitness_1,33,adult,medium,side,High Knees,124.24,167.77,172.16,92.79,105.53,peak,1,0,improper_landing,1.0
+fitness_1,34,older,medium,side,High Knees,146.65,94.11,176.18,82.16,125.01,peak,1,0,insufficient_height,1.0
+fitness_1,35,older,slim,front,High Knees,120.79,102.15,174.74,110.49,109.81,peak,1,0,insufficient_height,0.4
+fitness_1,36,young,slim,front,High Knees,136.21,136.36,173.12,97.5,109.75,peak,0,1,none,0.4
+fitness_1,37,young,heavy,front,High Knees,122.49,114.6,174.3,89.14,138.99,peak,1,0,improper_landing,0.4
+fitness_1,38,older,slim,side,High Knees,134.75,88.12,177.76,96.63,129.15,peak,1,0,improper_landing,1.0
+fitness_1,39,young,heavy,side,High Knees,168.12,141.36,172.86,87.27,104.09,peak,0,1,none,1.0
+fitness_1,40,adult,medium,side,High Knees,136.63,164.99,175.23,78.25,109.95,peak,1,0,insufficient_height,1.0
+fitness_1,41,older,slim,angled,High Knees,145.49,164.13,179.25,77.49,97.48,peak,1,0,loss_of_balance,0.7
+fitness_1,42,young,heavy,angled,High Knees,138.65,108.82,179.19,94.01,87.95,peak,1,0,excess_strain,0.7
+fitness_1,43,young,heavy,front,High Knees,157.41,108.29,172.19,104.81,134.27,recovery,1,0,poor_timing,0.4
+fitness_1,44,young,medium,side,High Knees,175.21,82.13,174.41,117.18,110.4,recovery,0,1,none,1.0
+fitness_1,45,older,medium,angled,High Knees,159.66,144.91,176.78,70.6,130.5,recovery,0,1,none,0.7
+fitness_1,46,adult,heavy,front,High Knees,165.0,89.2,172.64,118.78,81.94,recovery,1,0,improper_landing,0.4
+fitness_1,47,adult,slim,angled,High Knees,163.07,89.49,179.62,73.6,127.01,recovery,1,0,excess_strain,0.7
+fitness_1,48,adult,slim,angled,High Knees,153.62,136.32,176.43,91.14,86.52,recovery,1,0,loss_of_balance,0.7
+fitness_1,49,older,slim,angled,High Knees,156.63,112.64,172.04,78.0,137.81,recovery,1,0,excess_strain,0.7
+fitness_2,50,older,heavy,front,Jump Squats,131.63,54.29,163.38,43.03,136.45,acceleration,0,1,none,0.4
+fitness_2,51,young,slim,side,Jump Squats,143.62,75.65,172.7,43.52,90.06,acceleration,1,0,improper_landing,1.0
+fitness_2,52,adult,heavy,side,Jump Squats,124.09,132.88,171.95,87.42,119.63,acceleration,1,0,loss_of_balance,1.0
+fitness_2,53,adult,slim,front,Jump Squats,152.45,119.93,173.94,42.12,98.2,acceleration,1,0,insufficient_height,0.4
+fitness_2,54,older,heavy,side,Jump Squats,147.63,133.17,173.8,31.37,100.79,acceleration,0,1,none,1.0
+fitness_2,55,young,medium,angled,Jump Squats,131.08,67.27,163.83,67.95,150.8,acceleration,1,0,poor_timing,0.7
+fitness_2,56,adult,heavy,front,Jump Squats,168.39,113.85,167.62,57.8,144.4,acceleration,1,0,poor_timing,0.4
+fitness_2,57,adult,heavy,side,Jump Squats,125.0,102.99,178.66,75.61,127.14,acceleration,1,0,excess_strain,1.0
+fitness_2,58,older,medium,front,Jump Squats,41.55,105.58,166.19,86.04,118.1,peak,1,0,excess_strain,0.4
+fitness_2,59,young,medium,side,Jump Squats,32.64,150.66,164.12,59.84,97.35,peak,1,0,poor_timing,1.0
+fitness_2,60,older,heavy,side,Jump Squats,54.76,54.08,164.61,75.74,145.48,peak,1,0,improper_landing,1.0
+fitness_2,61,young,slim,angled,Jump Squats,44.01,79.89,160.52,43.33,110.5,peak,1,0,insufficient_height,0.7
+fitness_2,62,adult,heavy,side,Jump Squats,54.72,89.61,176.49,67.66,145.0,peak,1,0,insufficient_height,1.0
+fitness_2,63,adult,heavy,side,Jump Squats,38.19,96.37,174.85,82.35,139.38,peak,1,0,loss_of_balance,1.0
+fitness_2,64,older,medium,angled,Jump Squats,37.62,112.34,165.01,33.51,113.1,peak,1,0,improper_landing,0.7
+fitness_2,65,adult,slim,front,Jump Squats,40.06,168.46,161.44,37.62,159.55,peak,1,0,improper_landing,0.4
+fitness_2,66,young,heavy,angled,Jump Squats,39.78,54.28,179.36,40.5,117.17,peak,1,0,insufficient_height,0.7
+fitness_2,67,older,medium,side,Jump Squats,49.85,40.74,171.09,37.47,103.4,peak,0,1,none,1.0
+fitness_2,68,adult,medium,front,Jump Squats,168.36,124.96,175.92,51.65,156.82,recovery,1,0,poor_timing,0.4
+fitness_2,69,young,slim,side,Jump Squats,154.12,112.37,178.74,54.51,93.3,recovery,0,1,none,1.0
+fitness_2,70,young,heavy,side,Jump Squats,174.45,160.48,170.21,60.68,152.8,recovery,1,0,improper_landing,1.0
+fitness_2,71,young,slim,front,Jump Squats,172.07,99.58,161.76,71.22,124.46,recovery,1,0,improper_landing,0.4
+fitness_2,72,older,slim,side,Jump Squats,179.12,158.93,162.84,39.4,93.82,recovery,1,0,loss_of_balance,1.0
+fitness_2,73,older,medium,angled,Jump Squats,171.69,102.08,178.98,82.74,158.01,recovery,1,0,excess_strain,0.7
+fitness_2,74,adult,medium,front,Jump Squats,177.35,152.41,175.32,38.81,93.56,recovery,1,0,loss_of_balance,0.4
+fitness_3,75,adult,medium,side,Mountain Climbers,123.76,97.68,92.41,139.96,163.86,acceleration,0,1,none,1.0
+fitness_3,76,adult,heavy,angled,Mountain Climbers,122.46,121.82,81.52,132.44,176.31,acceleration,1,0,improper_landing,0.7
+fitness_3,77,older,medium,side,Mountain Climbers,143.33,93.35,71.11,139.47,171.21,acceleration,1,0,poor_timing,1.0
+fitness_3,78,older,heavy,front,Mountain Climbers,143.69,136.09,78.22,133.71,161.71,acceleration,1,0,insufficient_height,0.4
+fitness_3,79,older,slim,side,Mountain Climbers,129.31,113.15,71.14,114.04,176.64,acceleration,1,0,insufficient_height,1.0
+fitness_3,80,adult,heavy,angled,Mountain Climbers,60.25,104.42,71.22,100.64,163.61,acceleration,1,0,insufficient_height,0.7
+fitness_3,81,older,medium,front,Mountain Climbers,142.81,77.37,98.68,113.95,170.77,acceleration,1,0,poor_timing,0.4
+fitness_3,82,adult,slim,front,Mountain Climbers,92.6,109.44,92.67,131.9,175.02,acceleration,1,0,excess_strain,0.4
+fitness_3,83,older,medium,side,Mountain Climbers,78.25,133.86,98.87,112.58,169.72,peak,0,1,none,1.0
+fitness_3,84,older,slim,front,Mountain Climbers,65.27,62.21,70.31,127.7,169.19,peak,1,0,loss_of_balance,0.4
+fitness_3,85,adult,slim,front,Mountain Climbers,113.14,121.59,72.0,95.25,177.78,peak,0,1,none,0.4
+fitness_3,86,young,heavy,front,Mountain Climbers,77.51,135.92,96.43,120.93,174.32,peak,1,0,excess_strain,0.4
+fitness_3,87,young,slim,side,Mountain Climbers,90.25,75.32,99.3,118.14,164.14,peak,0,1,none,1.0
+fitness_3,88,adult,heavy,front,Mountain Climbers,155.28,107.84,85.61,136.55,167.57,peak,1,0,poor_timing,0.4
+fitness_3,89,young,medium,angled,Mountain Climbers,60.48,122.03,91.82,109.63,177.73,peak,1,0,poor_timing,0.7
+fitness_3,90,adult,medium,angled,Mountain Climbers,112.05,114.62,89.62,106.3,168.04,peak,0,1,none,0.7
+fitness_3,91,young,slim,angled,Mountain Climbers,105.28,112.16,87.75,109.68,174.3,peak,1,0,loss_of_balance,0.7
+fitness_3,92,older,slim,front,Mountain Climbers,84.7,98.22,71.19,87.55,167.29,peak,1,0,improper_landing,0.4
+fitness_3,93,older,slim,side,Mountain Climbers,63.02,71.43,72.57,90.19,161.5,recovery,1,0,poor_timing,1.0
+fitness_3,94,older,slim,front,Mountain Climbers,94.2,69.93,95.24,89.94,171.12,recovery,1,0,poor_timing,0.4
+fitness_3,95,young,medium,side,Mountain Climbers,94.18,105.29,95.43,92.14,175.52,recovery,1,0,improper_landing,1.0
+fitness_3,96,young,slim,side,Mountain Climbers,122.6,99.58,85.21,113.43,176.3,recovery,1,0,poor_timing,1.0
+fitness_3,97,adult,medium,side,Mountain Climbers,82.24,112.03,74.63,104.61,172.03,recovery,1,0,poor_timing,1.0
+fitness_3,98,older,medium,side,Mountain Climbers,85.12,136.05,91.53,112.71,165.38,recovery,1,0,insufficient_height,1.0
+fitness_3,99,older,heavy,front,Mountain Climbers,75.49,108.43,98.16,98.89,161.73,recovery,1,0,insufficient_height,0.4
+fitness_4,100,older,heavy,side,Jumping Jacks,163.78,163.63,175.39,92.06,168.28,acceleration,1,0,improper_landing,1.0
+fitness_4,101,adult,slim,angled,Jumping Jacks,178.26,174.1,172.24,121.42,143.93,acceleration,1,0,excess_strain,0.7
+fitness_4,102,adult,heavy,side,Jumping Jacks,163.53,170.52,173.75,138.08,162.02,acceleration,0,1,none,1.0
+fitness_4,103,older,heavy,front,Jumping Jacks,166.68,160.74,179.11,148.39,167.66,acceleration,0,1,none,0.4
+fitness_4,104,adult,slim,front,Jumping Jacks,165.84,172.22,174.29,155.06,143.44,acceleration,0,1,none,0.4
+fitness_4,105,young,medium,angled,Jumping Jacks,176.47,161.26,174.05,133.06,154.45,acceleration,1,0,improper_landing,0.7
+fitness_4,106,older,slim,front,Jumping Jacks,177.17,162.01,177.69,135.77,152.92,acceleration,0,1,none,0.4
+fitness_4,107,young,medium,front,Jumping Jacks,166.71,165.66,179.71,134.44,162.41,acceleration,1,0,improper_landing,0.4
+fitness_4,108,adult,medium,front,Jumping Jacks,144.02,172.56,170.7,137.25,164.97,peak,1,0,insufficient_height,0.4
+fitness_4,109,older,medium,angled,Jumping Jacks,148.51,170.66,179.67,77.79,168.74,peak,1,0,poor_timing,0.7
+fitness_4,110,older,heavy,front,Jumping Jacks,140.82,167.97,174.34,105.51,151.8,peak,0,1,none,0.4
+fitness_4,111,young,medium,angled,Jumping Jacks,155.27,160.51,171.45,137.71,161.02,peak,1,0,poor_timing,0.7
+fitness_4,112,older,heavy,angled,Jumping Jacks,160.91,165.95,174.63,112.74,166.26,peak,1,0,excess_strain,0.7
+fitness_4,113,young,medium,side,Jumping Jacks,157.29,165.8,177.63,133.2,149.92,peak,0,1,none,1.0
+fitness_4,114,older,medium,angled,Jumping Jacks,174.2,172.02,171.14,80.59,174.06,peak,1,0,poor_timing,0.7
+fitness_4,115,adult,heavy,side,Jumping Jacks,150.79,172.37,170.98,80.11,155.61,peak,1,0,improper_landing,1.0
+fitness_4,116,young,slim,front,Jumping Jacks,161.15,179.59,172.42,119.03,163.31,peak,1,0,excess_strain,0.4
+fitness_4,117,adult,medium,front,Jumping Jacks,156.83,168.3,173.83,92.22,140.1,peak,1,0,insufficient_height,0.4
+fitness_4,118,young,heavy,front,Jumping Jacks,175.63,160.64,179.45,126.84,161.64,recovery,1,0,improper_landing,0.4
+fitness_4,119,young,medium,side,Jumping Jacks,163.85,163.52,172.79,91.43,159.24,recovery,1,0,insufficient_height,1.0
+fitness_4,120,older,heavy,angled,Jumping Jacks,161.4,167.68,172.07,96.34,163.82,recovery,0,1,none,0.7
+fitness_4,121,young,medium,front,Jumping Jacks,168.91,162.93,170.7,105.24,142.47,recovery,1,0,improper_landing,0.4
+fitness_4,122,adult,medium,angled,Jumping Jacks,166.06,166.73,170.37,150.98,170.11,recovery,1,0,loss_of_balance,0.7
+fitness_4,123,older,medium,angled,Jumping Jacks,173.86,179.15,172.53,63.42,148.8,recovery,1,0,poor_timing,0.7
+fitness_4,124,adult,heavy,front,Jumping Jacks,168.5,172.23,179.82,127.83,148.76,recovery,0,1,none,0.4
+fitness_5,125,adult,medium,front,Box Jumps,117.13,155.07,176.5,70.18,143.48,acceleration,1,0,improper_landing,0.4
+fitness_5,126,adult,heavy,side,Box Jumps,104.15,66.63,170.55,76.14,111.7,acceleration,1,0,loss_of_balance,1.0
+fitness_5,127,adult,medium,angled,Box Jumps,60.33,82.4,163.45,50.52,137.14,acceleration,1,0,loss_of_balance,0.7
+fitness_5,128,young,slim,angled,Box Jumps,87.65,69.18,160.97,42.5,110.73,acceleration,0,1,none,0.7
+fitness_5,129,adult,slim,side,Box Jumps,120.43,64.09,171.54,62.2,141.44,acceleration,1,0,poor_timing,1.0
+fitness_5,130,older,medium,side,Box Jumps,50.55,123.31,179.01,92.04,149.53,acceleration,1,0,insufficient_height,1.0
+fitness_5,131,older,heavy,front,Box Jumps,62.02,97.03,164.61,60.36,108.81,acceleration,1,0,poor_timing,0.4
+fitness_5,132,young,medium,front,Box Jumps,111.96,114.36,162.64,59.52,147.66,acceleration,1,0,excess_strain,0.4
+fitness_5,133,older,medium,angled,Box Jumps,92.2,136.93,165.07,87.22,155.09,peak,1,0,improper_landing,0.7
+fitness_5,134,older,slim,side,Box Jumps,118.12,82.86,176.59,49.47,129.3,peak,1,0,improper_landing,1.0
+fitness_5,135,adult,medium,side,Box Jumps,107.06,69.52,173.42,75.69,150.39,peak,1,0,excess_strain,1.0
+fitness_5,136,older,medium,front,Box Jumps,96.36,140.47,160.53,83.06,122.44,peak,1,0,loss_of_balance,0.4
+fitness_5,137,adult,slim,side,Box Jumps,109.47,98.2,170.75,43.94,127.85,peak,1,0,improper_landing,1.0
+fitness_5,138,adult,slim,angled,Box Jumps,93.22,106.78,177.59,71.29,121.1,peak,1,0,excess_strain,0.7
+fitness_5,139,adult,heavy,front,Box Jumps,107.08,159.82,172.01,44.82,158.41,peak,0,1,none,0.4
+fitness_5,140,young,slim,side,Box Jumps,117.13,138.48,166.15,71.46,119.18,peak,1,0,improper_landing,1.0
+fitness_5,141,adult,medium,angled,Box Jumps,96.66,65.1,178.19,52.74,121.29,peak,1,0,excess_strain,0.7
+fitness_5,142,young,medium,angled,Box Jumps,112.28,154.33,177.5,77.07,155.1,peak,1,0,poor_timing,0.7
+fitness_5,143,young,medium,side,Box Jumps,165.69,87.8,169.23,51.42,147.97,recovery,1,0,improper_landing,1.0
+fitness_5,144,older,heavy,front,Box Jumps,162.59,79.92,165.01,69.17,125.22,recovery,1,0,poor_timing,0.4
+fitness_5,145,young,heavy,side,Box Jumps,179.62,148.42,175.26,87.84,101.11,recovery,1,0,loss_of_balance,1.0
+fitness_5,146,older,heavy,angled,Box Jumps,161.92,115.88,174.6,74.51,117.04,recovery,1,0,insufficient_height,0.7
+fitness_5,147,young,slim,side,Box Jumps,175.37,119.53,165.13,87.24,128.46,recovery,1,0,loss_of_balance,1.0
+fitness_5,148,young,medium,front,Box Jumps,171.39,74.81,177.89,54.65,101.25,recovery,1,0,insufficient_height,0.4
+fitness_5,149,older,slim,front,Box Jumps,177.98,116.76,174.64,85.05,95.99,recovery,1,0,excess_strain,0.4
+fitness_6,150,adult,medium,angled,Skipping Rope,158.3,162.53,171.55,99.49,121.69,acceleration,1,0,excess_strain,0.7
+fitness_6,151,young,heavy,side,Skipping Rope,159.17,157.91,179.4,117.21,116.89,acceleration,1,0,insufficient_height,1.0
+fitness_6,152,older,slim,angled,Skipping Rope,124.23,160.45,170.91,119.84,101.23,acceleration,0,1,none,0.7
+fitness_6,153,young,slim,angled,Skipping Rope,138.66,161.71,178.96,118.46,101.29,acceleration,1,0,insufficient_height,0.7
+fitness_6,154,young,heavy,side,Skipping Rope,103.91,140.55,175.95,93.12,122.61,acceleration,1,0,insufficient_height,1.0
+fitness_6,155,older,medium,front,Skipping Rope,127.99,140.13,172.86,83.34,103.92,acceleration,1,0,excess_strain,0.4
+fitness_6,156,young,medium,side,Skipping Rope,137.7,160.6,176.1,83.69,121.76,acceleration,1,0,loss_of_balance,1.0
+fitness_6,157,adult,medium,side,Skipping Rope,155.93,166.79,172.2,119.2,117.28,acceleration,1,0,excess_strain,1.0
+fitness_6,158,adult,slim,front,Skipping Rope,157.27,165.6,171.27,104.54,138.36,peak,1,0,improper_landing,0.4
+fitness_6,159,adult,heavy,front,Skipping Rope,155.4,143.33,175.01,75.59,104.73,peak,1,0,poor_timing,0.4
+fitness_6,160,older,medium,front,Skipping Rope,150.27,160.96,179.77,95.55,136.27,peak,0,1,none,0.4
+fitness_6,161,young,medium,angled,Skipping Rope,133.44,164.56,174.03,76.18,103.65,peak,0,1,none,0.7
+fitness_6,162,adult,slim,side,Skipping Rope,144.88,155.98,172.48,78.72,108.05,peak,1,0,insufficient_height,1.0
+fitness_6,163,adult,slim,front,Skipping Rope,148.83,154.36,171.63,86.04,119.5,peak,1,0,insufficient_height,0.4
+fitness_6,164,young,heavy,front,Skipping Rope,100.67,146.19,171.89,86.75,115.98,peak,1,0,loss_of_balance,0.4
+fitness_6,165,older,heavy,front,Skipping Rope,113.95,158.73,176.29,114.37,123.86,peak,1,0,loss_of_balance,0.4
+fitness_6,166,young,heavy,side,Skipping Rope,130.1,140.7,179.32,80.18,137.45,peak,1,0,poor_timing,1.0
+fitness_6,167,young,medium,angled,Skipping Rope,137.42,164.01,177.93,89.87,126.86,peak,0,1,none,0.7
+fitness_6,168,adult,medium,angled,Skipping Rope,148.4,147.07,178.4,113.49,111.43,recovery,1,0,poor_timing,0.7
+fitness_6,169,young,slim,side,Skipping Rope,137.67,166.42,174.83,114.5,109.76,recovery,1,0,insufficient_height,1.0
+fitness_6,170,older,slim,front,Skipping Rope,144.39,156.57,170.6,104.0,126.33,recovery,0,1,none,0.4
+fitness_6,171,adult,heavy,side,Skipping Rope,122.56,163.8,172.26,73.04,109.4,recovery,1,0,insufficient_height,1.0
+fitness_6,172,older,heavy,angled,Skipping Rope,130.09,152.65,178.47,108.75,138.15,recovery,1,0,poor_timing,0.7
+fitness_6,173,adult,medium,side,Skipping Rope,100.76,169.8,170.17,111.41,120.42,recovery,1,0,improper_landing,1.0
+fitness_6,174,adult,slim,angled,Skipping Rope,122.8,151.47,173.53,118.18,125.32,recovery,1,0,poor_timing,0.7
+fitness_7,175,young,slim,front,Sprinting,80.87,121.12,166.53,75.16,105.45,acceleration,1,0,improper_landing,0.4
+fitness_7,176,older,slim,front,Sprinting,119.98,103.1,163.51,108.31,124.33,acceleration,0,1,none,0.4
+fitness_7,177,young,slim,side,Sprinting,106.48,140.73,162.16,95.88,95.23,acceleration,1,0,loss_of_balance,1.0
+fitness_7,178,young,heavy,front,Sprinting,136.37,121.01,161.96,80.74,108.93,acceleration,1,0,improper_landing,0.4
+fitness_7,179,young,slim,front,Sprinting,110.34,141.24,178.52,95.39,132.0,acceleration,1,0,loss_of_balance,0.4
+fitness_7,180,young,medium,front,Sprinting,88.82,133.85,167.42,76.92,95.41,acceleration,1,0,insufficient_height,0.4
+fitness_7,181,young,heavy,side,Sprinting,81.74,127.63,176.98,78.57,80.33,acceleration,1,0,poor_timing,1.0
+fitness_7,182,older,slim,side,Sprinting,151.41,148.83,174.66,94.29,111.0,acceleration,1,0,excess_strain,1.0
+fitness_7,183,young,heavy,side,Sprinting,144.66,114.54,175.81,81.66,81.36,peak,1,0,poor_timing,1.0
+fitness_7,184,adult,slim,side,Sprinting,138.45,118.81,171.5,64.37,84.31,peak,1,0,insufficient_height,1.0
+fitness_7,185,adult,slim,angled,Sprinting,131.08,101.81,164.15,97.57,86.67,peak,1,0,excess_strain,0.7
+fitness_7,186,adult,slim,side,Sprinting,151.89,127.09,178.82,98.07,92.17,peak,1,0,poor_timing,1.0
+fitness_7,187,older,medium,front,Sprinting,151.19,103.55,164.75,111.24,102.96,peak,1,0,excess_strain,0.4
+fitness_7,188,adult,medium,side,Sprinting,141.87,143.37,161.27,89.51,98.99,peak,1,0,loss_of_balance,1.0
+fitness_7,189,adult,slim,angled,Sprinting,112.93,120.92,176.33,82.84,126.31,peak,1,0,excess_strain,0.7
+fitness_7,190,young,heavy,front,Sprinting,120.73,129.56,162.15,102.41,91.8,peak,1,0,excess_strain,0.4
+fitness_7,191,young,medium,front,Sprinting,121.36,106.06,172.6,76.18,85.98,peak,1,0,insufficient_height,0.4
+fitness_7,192,adult,slim,side,Sprinting,112.96,138.76,162.13,68.8,102.36,peak,0,1,none,1.0
+fitness_7,193,adult,medium,angled,Sprinting,102.83,149.76,161.07,103.95,125.46,recovery,1,0,improper_landing,0.7
+fitness_7,194,young,heavy,side,Sprinting,93.82,106.44,165.04,62.28,95.16,recovery,1,0,improper_landing,1.0
+fitness_7,195,older,heavy,angled,Sprinting,117.47,119.58,169.71,108.63,127.51,recovery,1,0,excess_strain,0.7
+fitness_7,196,adult,heavy,side,Sprinting,105.78,143.57,160.53,79.05,127.44,recovery,1,0,excess_strain,1.0
+fitness_7,197,young,slim,side,Sprinting,138.18,145.62,161.99,68.78,110.43,recovery,1,0,excess_strain,1.0
+fitness_7,198,young,slim,side,Sprinting,85.04,122.12,160.54,118.05,108.96,recovery,1,0,insufficient_height,1.0
+fitness_7,199,young,heavy,side,Sprinting,141.55,122.82,177.69,99.56,81.55,recovery,1,0,loss_of_balance,1.0
+fitness_8,200,older,medium,angled,Battle Ropes,142.34,166.81,176.66,68.85,141.47,acceleration,0,1,none,0.7
+fitness_8,201,young,slim,side,Battle Ropes,155.28,160.26,167.6,119.42,109.52,acceleration,1,0,poor_timing,1.0
+fitness_8,202,young,slim,side,Battle Ropes,147.23,154.94,166.67,138.65,129.89,acceleration,0,1,none,1.0
+fitness_8,203,adult,medium,front,Battle Ropes,134.56,153.86,174.65,72.79,100.2,acceleration,1,0,excess_strain,0.4
+fitness_8,204,young,slim,side,Battle Ropes,136.35,166.62,174.1,62.09,133.78,acceleration,1,0,excess_strain,1.0
+fitness_8,205,older,heavy,angled,Battle Ropes,123.78,160.8,177.61,102.01,153.29,acceleration,0,1,none,0.7
+fitness_8,206,young,medium,angled,Battle Ropes,121.99,157.43,165.76,138.92,89.34,acceleration,1,0,improper_landing,0.7
+fitness_8,207,older,medium,front,Battle Ropes,148.77,157.51,175.23,79.59,148.57,acceleration,1,0,insufficient_height,0.4
+fitness_8,208,young,medium,side,Battle Ropes,153.56,142.76,172.15,88.34,137.03,peak,1,0,improper_landing,1.0
+fitness_8,209,older,heavy,front,Battle Ropes,134.05,141.52,163.86,101.65,128.83,peak,1,0,poor_timing,0.4
+fitness_8,210,young,slim,side,Battle Ropes,124.66,163.62,174.61,73.52,148.06,peak,1,0,excess_strain,1.0
+fitness_8,211,adult,heavy,side,Battle Ropes,153.22,140.53,167.21,107.27,122.25,peak,0,1,none,1.0
+fitness_8,212,young,medium,angled,Battle Ropes,138.73,152.28,177.72,66.06,134.48,peak,1,0,poor_timing,0.7
+fitness_8,213,adult,heavy,angled,Battle Ropes,150.9,165.4,179.98,124.29,89.31,peak,1,0,insufficient_height,0.7
+fitness_8,214,young,heavy,front,Battle Ropes,126.67,152.57,166.17,125.93,95.71,peak,0,1,none,0.4
+fitness_8,215,young,medium,front,Battle Ropes,129.36,160.26,160.64,128.94,144.83,peak,1,0,poor_timing,0.4
+fitness_8,216,adult,slim,angled,Battle Ropes,120.15,147.49,175.14,137.28,122.63,peak,1,0,poor_timing,0.7
+fitness_8,217,adult,heavy,angled,Battle Ropes,132.38,165.77,163.33,93.82,128.09,peak,1,0,improper_landing,0.7
+fitness_8,218,young,heavy,front,Battle Ropes,132.9,158.18,166.05,117.45,142.78,recovery,1,0,poor_timing,0.4
+fitness_8,219,adult,slim,angled,Battle Ropes,153.09,154.32,161.82,60.22,93.46,recovery,1,0,insufficient_height,0.7
+fitness_8,220,adult,heavy,front,Battle Ropes,122.84,169.84,164.74,93.36,93.93,recovery,1,0,insufficient_height,0.4
+fitness_8,221,older,heavy,front,Battle Ropes,127.04,169.18,175.37,107.91,134.06,recovery,1,0,poor_timing,0.4
+fitness_8,222,young,slim,front,Battle Ropes,122.39,158.79,177.92,63.26,103.52,recovery,0,1,none,0.4
+fitness_8,223,young,slim,front,Battle Ropes,152.97,165.54,178.78,123.77,82.01,recovery,1,0,loss_of_balance,0.4
+fitness_8,224,adult,slim,side,Battle Ropes,148.05,145.45,160.02,65.71,82.61,recovery,1,0,improper_landing,1.0
+fitness_9,225,adult,heavy,front,Kettle Bell Swings,126.08,105.58,157.11,154.51,137.89,acceleration,1,0,loss_of_balance,0.4
+fitness_9,226,young,slim,front,Kettle Bell Swings,110.17,113.96,163.74,96.19,144.9,acceleration,1,0,excess_strain,0.4
+fitness_9,227,older,slim,side,Kettle Bell Swings,112.07,98.74,174.37,145.18,160.51,acceleration,0,1,none,1.0
+fitness_9,228,older,medium,front,Kettle Bell Swings,101.68,138.39,141.75,85.34,126.98,acceleration,1,0,excess_strain,0.4
+fitness_9,229,young,heavy,angled,Kettle Bell Swings,134.34,141.16,145.61,158.55,145.89,acceleration,0,1,none,0.7
+fitness_9,230,adult,medium,side,Kettle Bell Swings,106.47,96.94,167.57,83.86,168.28,acceleration,1,0,insufficient_height,1.0
+fitness_9,231,adult,slim,front,Kettle Bell Swings,153.64,104.92,154.7,126.57,159.77,acceleration,1,0,excess_strain,0.4
+fitness_9,232,older,medium,side,Kettle Bell Swings,136.91,143.68,150.06,104.74,140.82,acceleration,0,1,none,1.0
+fitness_9,233,adult,medium,side,Kettle Bell Swings,139.53,147.78,152.81,100.07,135.52,peak,1,0,loss_of_balance,1.0
+fitness_9,234,older,medium,angled,Kettle Bell Swings,157.57,67.17,162.23,113.56,166.48,peak,1,0,improper_landing,0.7
+fitness_9,235,young,slim,side,Kettle Bell Swings,131.74,111.82,158.74,109.8,138.97,peak,1,0,excess_strain,1.0
+fitness_9,236,young,slim,angled,Kettle Bell Swings,119.99,110.58,161.88,88.33,146.09,peak,1,0,poor_timing,0.7
+fitness_9,237,adult,slim,side,Kettle Bell Swings,115.93,64.4,143.42,109.94,138.49,peak,1,0,insufficient_height,1.0
+fitness_9,238,young,slim,angled,Kettle Bell Swings,131.88,117.11,169.66,157.54,130.57,peak,1,0,excess_strain,0.7
+fitness_9,239,older,heavy,angled,Kettle Bell Swings,141.57,108.92,148.24,99.15,138.31,peak,1,0,loss_of_balance,0.7
+fitness_9,240,adult,medium,angled,Kettle Bell Swings,141.9,97.68,174.06,110.14,138.91,peak,1,0,poor_timing,0.7
+fitness_9,241,older,slim,side,Kettle Bell Swings,111.7,70.53,173.36,121.85,144.66,peak,1,0,improper_landing,1.0
+fitness_9,242,young,slim,side,Kettle Bell Swings,158.16,96.66,150.31,83.14,128.51,peak,1,0,loss_of_balance,1.0
+fitness_9,243,older,slim,side,Kettle Bell Swings,147.27,132.11,173.54,114.63,121.71,recovery,1,0,loss_of_balance,1.0
+fitness_9,244,adult,slim,front,Kettle Bell Swings,146.08,102.21,172.57,133.91,134.48,recovery,1,0,poor_timing,0.4
+fitness_9,245,adult,medium,front,Kettle Bell Swings,140.12,96.6,167.05,112.31,150.75,recovery,1,0,loss_of_balance,0.4
+fitness_9,246,adult,medium,angled,Kettle Bell Swings,141.76,90.66,170.66,83.26,122.66,recovery,1,0,loss_of_balance,0.7
+fitness_9,247,adult,slim,front,Kettle Bell Swings,100.43,123.44,143.1,87.8,130.15,recovery,1,0,improper_landing,0.4
+fitness_9,248,older,slim,side,Kettle Bell Swings,149.32,117.61,158.69,156.84,141.48,recovery,1,0,excess_strain,1.0
+fitness_9,249,adult,medium,side,Kettle Bell Swings,109.38,109.24,146.35,151.91,163.22,recovery,1,0,loss_of_balance,1.0
+training_0,0,older,slim,side,Hamstring Stretch,131.69,105.2,114.78,64.84,140.25,entry,1,0,improper_alignment,1.0
+training_0,1,young,medium,side,Hamstring Stretch,127.62,105.41,141.84,84.53,131.91,entry,1,0,overstretching,1.0
+training_0,2,adult,medium,front,Hamstring Stretch,128.87,123.7,129.15,72.25,135.2,entry,1,0,bouncing,0.4
+training_0,3,adult,slim,front,Hamstring Stretch,133.87,127.74,141.08,69.35,144.94,entry,1,0,bouncing,0.4
+training_0,4,adult,slim,angled,Hamstring Stretch,116.77,136.77,117.71,89.98,130.69,entry,0,1,none,0.7
+training_0,5,older,slim,side,Hamstring Stretch,116.49,125.62,149.23,73.55,143.69,entry,0,1,none,1.0
+training_0,6,young,medium,front,Hamstring Stretch,57.87,119.91,135.82,81.63,130.35,stretch,1,0,breath_holding,0.4
+training_0,7,older,medium,front,Hamstring Stretch,52.9,92.83,143.93,84.89,123.31,stretch,1,0,improper_alignment,0.4
+training_0,8,young,heavy,side,Hamstring Stretch,30.28,98.58,140.21,80.65,148.75,stretch,1,0,uneven_stretch,1.0
+training_0,9,adult,heavy,angled,Hamstring Stretch,34.35,92.11,116.68,93.05,141.79,stretch,1,0,bouncing,0.7
+training_0,10,adult,heavy,angled,Hamstring Stretch,55.96,97.58,127.06,61.26,140.24,stretch,1,0,overstretching,0.7
+training_0,11,young,slim,side,Hamstring Stretch,51.83,114.38,130.88,71.33,120.34,stretch,1,0,breath_holding,1.0
+training_0,12,young,medium,side,Hamstring Stretch,33.13,97.16,125.71,89.73,136.55,stretch,0,1,none,1.0
+training_0,13,young,medium,side,Hamstring Stretch,39.86,87.31,135.59,90.9,142.84,stretch,1,0,bouncing,1.0
+training_0,14,adult,medium,angled,Hamstring Stretch,42.2,115.22,136.77,61.57,132.46,stretch,1,0,improper_alignment,0.7
+training_0,15,young,slim,angled,Hamstring Stretch,58.02,96.42,119.02,90.77,126.43,stretch,1,0,breath_holding,0.7
+training_0,16,older,medium,angled,Hamstring Stretch,154.36,103.73,129.89,86.99,149.98,release,0,1,none,0.7
+training_0,17,adult,heavy,side,Hamstring Stretch,149.45,124.07,106.34,61.94,143.19,release,1,0,bouncing,1.0
+training_0,18,older,slim,front,Hamstring Stretch,134.4,122.09,134.71,66.32,142.84,release,1,0,improper_alignment,0.4
+training_0,19,young,heavy,front,Hamstring Stretch,104.92,122.72,149.93,83.96,142.16,release,1,0,improper_alignment,0.4
+training_1,20,young,slim,side,Quad Stretch,174.71,108.28,172.34,68.63,155.83,entry,1,0,improper_alignment,1.0
+training_1,21,older,heavy,front,Quad Stretch,160.21,115.0,179.56,39.34,120.98,entry,1,0,uneven_stretch,0.4
+training_1,22,young,slim,front,Quad Stretch,154.22,108.52,172.77,68.81,149.94,entry,1,0,uneven_stretch,0.4
+training_1,23,young,medium,angled,Quad Stretch,165.94,105.48,178.96,47.41,125.71,entry,1,0,improper_alignment,0.7
+training_1,24,adult,slim,side,Quad Stretch,171.96,104.19,176.58,44.01,158.18,entry,1,0,overstretching,1.0
+training_1,25,adult,heavy,angled,Quad Stretch,156.77,128.15,171.66,39.29,120.88,entry,1,0,breath_holding,0.7
+training_1,26,young,medium,front,Quad Stretch,83.24,126.31,174.9,57.18,137.4,stretch,1,0,uneven_stretch,0.4
+training_1,27,adult,medium,angled,Quad Stretch,118.06,124.91,175.12,64.55,140.2,stretch,1,0,bouncing,0.7
+training_1,28,older,heavy,side,Quad Stretch,98.77,123.2,173.04,59.21,146.02,stretch,0,1,none,1.0
+training_1,29,older,heavy,angled,Quad Stretch,117.32,106.95,178.62,50.17,138.15,stretch,1,0,overstretching,0.7
+training_1,30,young,slim,front,Quad Stretch,112.47,120.74,173.83,41.83,138.67,stretch,0,1,none,0.4
+training_1,31,young,slim,side,Quad Stretch,91.85,116.49,179.41,37.23,126.05,stretch,1,0,uneven_stretch,1.0
+training_1,32,older,medium,front,Quad Stretch,82.03,116.18,178.01,76.27,120.56,stretch,1,0,breath_holding,0.4
+training_1,33,older,slim,angled,Quad Stretch,107.82,105.86,173.47,34.09,120.57,stretch,1,0,overstretching,0.7
+training_1,34,older,medium,front,Quad Stretch,82.39,112.55,178.12,57.9,120.27,stretch,1,0,breath_holding,0.4
+training_1,35,adult,medium,angled,Quad Stretch,97.31,125.25,179.14,68.7,159.12,stretch,1,0,improper_alignment,0.7
+training_1,36,young,heavy,angled,Quad Stretch,151.29,109.81,176.19,43.65,139.51,release,1,0,overstretching,0.7
+training_1,37,older,heavy,front,Quad Stretch,161.53,129.45,178.47,55.46,151.88,release,0,1,none,0.4
+training_1,38,adult,medium,side,Quad Stretch,151.37,103.62,172.16,31.45,144.53,release,1,0,uneven_stretch,1.0
+training_1,39,older,medium,front,Quad Stretch,167.35,114.58,170.48,46.35,144.71,release,1,0,improper_alignment,0.4
+training_2,40,adult,heavy,side,Shoulder Stretch,179.75,177.55,173.67,92.53,128.63,entry,1,0,overstretching,1.0
+training_2,41,adult,medium,side,Shoulder Stretch,170.28,170.76,174.36,48.07,83.06,entry,1,0,overstretching,1.0
+training_2,42,older,slim,front,Shoulder Stretch,175.02,176.91,170.35,79.93,99.23,entry,1,0,overstretching,0.4
+training_2,43,adult,heavy,side,Shoulder Stretch,173.01,179.61,170.06,61.71,110.33,entry,1,0,improper_alignment,1.0
+training_2,44,adult,medium,side,Shoulder Stretch,173.64,174.4,179.01,94.68,88.31,entry,1,0,bouncing,1.0
+training_2,45,adult,slim,angled,Shoulder Stretch,171.11,176.27,175.07,47.02,108.29,entry,1,0,breath_holding,0.7
+training_2,46,older,medium,side,Shoulder Stretch,171.08,175.12,174.0,108.16,103.34,stretch,1,0,breath_holding,1.0
+training_2,47,older,medium,front,Shoulder Stretch,176.83,179.56,172.81,136.19,125.36,stretch,1,0,breath_holding,0.4
+training_2,48,young,medium,angled,Shoulder Stretch,172.1,178.11,172.59,130.66,103.12,stretch,1,0,improper_alignment,0.7
+training_2,49,young,heavy,side,Shoulder Stretch,179.26,174.25,178.3,133.66,118.75,stretch,1,0,uneven_stretch,1.0
+training_2,50,young,heavy,angled,Shoulder Stretch,177.73,175.65,173.9,104.1,134.92,stretch,1,0,breath_holding,0.7
+training_2,51,young,medium,side,Shoulder Stretch,177.82,179.91,173.17,104.68,99.1,stretch,1,0,bouncing,1.0
+training_2,52,older,slim,side,Shoulder Stretch,172.79,173.03,173.66,124.95,109.55,stretch,1,0,overstretching,1.0
+training_2,53,young,heavy,side,Shoulder Stretch,179.21,178.57,171.81,113.36,117.17,stretch,1,0,bouncing,1.0
+training_2,54,older,heavy,side,Shoulder Stretch,178.41,175.53,172.73,118.97,135.29,stretch,1,0,breath_holding,1.0
+training_2,55,adult,heavy,front,Shoulder Stretch,177.96,171.5,175.7,101.13,132.62,stretch,1,0,bouncing,0.4
+training_2,56,young,medium,front,Shoulder Stretch,171.17,171.09,172.94,47.18,133.39,release,1,0,bouncing,0.4
+training_2,57,young,slim,side,Shoulder Stretch,175.83,174.83,172.62,56.48,135.31,release,1,0,breath_holding,1.0
+training_2,58,older,heavy,side,Shoulder Stretch,170.72,170.99,170.93,64.24,91.75,release,1,0,improper_alignment,1.0
+training_2,59,older,slim,angled,Shoulder Stretch,175.75,170.72,179.61,55.35,109.34,release,1,0,improper_alignment,0.7
+training_3,60,older,heavy,side,Chest Stretch,170.92,175.34,177.39,58.76,120.52,entry,1,0,uneven_stretch,1.0
+training_3,61,young,slim,side,Chest Stretch,171.89,174.78,172.35,93.97,152.75,entry,0,1,none,1.0
+training_3,62,young,medium,side,Chest Stretch,170.08,174.58,163.56,49.95,130.53,entry,1,0,bouncing,1.0
+training_3,63,adult,medium,front,Chest Stretch,176.77,178.14,167.83,46.35,143.73,entry,0,1,none,0.4
+training_3,64,adult,heavy,angled,Chest Stretch,177.53,175.61,165.23,61.03,146.34,entry,0,1,none,0.7
+training_3,65,young,heavy,side,Chest Stretch,179.02,172.44,168.6,75.13,146.13,entry,1,0,breath_holding,1.0
+training_3,66,young,slim,angled,Chest Stretch,172.2,172.05,160.79,141.61,157.14,stretch,1,0,overstretching,0.7
+training_3,67,young,heavy,angled,Chest Stretch,170.95,177.73,176.9,146.09,134.61,stretch,1,0,uneven_stretch,0.7
+training_3,68,adult,heavy,side,Chest Stretch,179.92,172.66,164.42,134.6,120.12,stretch,1,0,overstretching,1.0
+training_3,69,older,heavy,side,Chest Stretch,174.59,178.14,168.02,135.38,128.78,stretch,1,0,improper_alignment,1.0
+training_3,70,adult,heavy,angled,Chest Stretch,173.43,171.39,168.82,140.13,122.02,stretch,0,1,none,0.7
+training_3,71,young,heavy,side,Chest Stretch,170.84,175.23,165.62,152.44,140.24,stretch,1,0,breath_holding,1.0
+training_3,72,young,heavy,side,Chest Stretch,173.1,177.26,161.41,131.8,141.38,stretch,0,1,none,1.0
+training_3,73,adult,slim,front,Chest Stretch,177.65,170.41,165.35,137.68,130.3,stretch,1,0,overstretching,0.4
+training_3,74,young,slim,front,Chest Stretch,171.09,171.53,177.94,142.1,136.65,stretch,1,0,breath_holding,0.4
+training_3,75,young,slim,side,Chest Stretch,171.88,173.71,171.47,143.9,155.87,stretch,0,1,none,1.0
+training_3,76,young,medium,front,Chest Stretch,172.98,173.42,163.68,47.08,149.05,release,1,0,overstretching,0.4
+training_3,77,older,heavy,angled,Chest Stretch,170.51,176.55,164.47,97.63,149.14,release,1,0,overstretching,0.7
+training_3,78,adult,slim,angled,Chest Stretch,174.98,176.06,169.39,69.63,134.37,release,1,0,improper_alignment,0.7
+training_3,79,adult,medium,side,Chest Stretch,176.46,176.4,166.57,89.01,133.05,release,1,0,breath_holding,1.0
+training_4,80,adult,medium,front,Back Extension,173.19,161.38,170.59,74.66,103.18,entry,1,0,uneven_stretch,0.4
+training_4,81,young,medium,angled,Back Extension,178.48,166.18,176.45,67.68,104.35,entry,1,0,uneven_stretch,0.7
+training_4,82,young,medium,side,Back Extension,176.99,168.19,167.38,66.97,130.89,entry,1,0,improper_alignment,1.0
+training_4,83,young,slim,side,Back Extension,174.16,177.65,166.29,81.17,122.41,entry,0,1,none,1.0
+training_4,84,older,medium,side,Back Extension,179.48,176.58,175.29,83.87,133.23,entry,1,0,bouncing,1.0
+training_4,85,adult,medium,angled,Back Extension,179.35,177.6,178.3,75.23,125.93,entry,1,0,breath_holding,0.7
+training_4,86,older,heavy,front,Back Extension,172.48,167.73,80.12,87.55,119.57,stretch,0,1,none,0.4
+training_4,87,older,heavy,front,Back Extension,175.66,164.44,106.29,91.18,104.44,stretch,1,0,breath_holding,0.4
+training_4,88,adult,heavy,angled,Back Extension,173.16,169.03,80.46,96.0,113.99,stretch,1,0,bouncing,0.7
+training_4,89,older,slim,front,Back Extension,173.87,174.55,80.66,72.07,125.57,stretch,1,0,uneven_stretch,0.4
+training_4,90,older,slim,side,Back Extension,172.74,170.35,111.13,79.76,132.25,stretch,0,1,none,1.0
+training_4,91,older,slim,front,Back Extension,179.95,163.94,84.98,95.35,112.0,stretch,1,0,uneven_stretch,0.4
+training_4,92,adult,slim,angled,Back Extension,174.17,179.2,90.14,92.06,131.71,stretch,1,0,overstretching,0.7
+training_4,93,adult,slim,side,Back Extension,178.19,173.11,110.54,95.93,134.44,stretch,0,1,none,1.0
+training_4,94,adult,slim,angled,Back Extension,176.73,168.16,115.16,91.7,132.67,stretch,1,0,breath_holding,0.7
+training_4,95,adult,heavy,side,Back Extension,170.68,179.58,119.19,64.03,119.66,stretch,1,0,overstretching,1.0
+training_4,96,adult,slim,angled,Back Extension,177.77,175.73,177.33,72.56,131.44,release,1,0,bouncing,0.7
+training_4,97,young,medium,front,Back Extension,175.47,169.19,179.28,80.43,112.82,release,0,1,none,0.4
+training_4,98,adult,medium,angled,Back Extension,176.64,179.53,170.09,77.18,111.38,release,1,0,overstretching,0.7
+training_4,99,older,heavy,angled,Back Extension,178.04,169.94,172.53,80.32,119.38,release,0,1,none,0.7
+training_5,100,adult,heavy,front,Spinal Twist,170.06,143.28,176.19,122.23,124.22,entry,1,0,overstretching,0.4
+training_5,101,older,slim,front,Spinal Twist,170.13,140.04,173.37,132.67,127.57,entry,1,0,overstretching,0.4
+training_5,102,young,medium,angled,Spinal Twist,168.69,144.41,170.81,91.83,98.41,entry,1,0,breath_holding,0.7
+training_5,103,young,slim,angled,Spinal Twist,171.09,167.65,173.25,113.79,117.63,entry,0,1,none,0.7
+training_5,104,older,heavy,front,Spinal Twist,178.61,169.03,168.94,132.64,136.9,entry,1,0,uneven_stretch,0.4
+training_5,105,young,medium,angled,Spinal Twist,175.45,161.45,160.44,109.92,98.26,entry,0,1,none,0.7
+training_5,106,young,medium,angled,Spinal Twist,167.34,143.68,103.95,83.29,96.98,stretch,0,1,none,0.7
+training_5,107,young,heavy,front,Spinal Twist,168.03,142.94,122.16,86.43,81.95,stretch,0,1,none,0.4
+training_5,108,older,medium,angled,Spinal Twist,175.86,164.93,104.87,80.22,87.23,stretch,0,1,none,0.7
+training_5,109,adult,heavy,front,Spinal Twist,174.1,147.38,111.53,80.89,134.56,stretch,1,0,uneven_stretch,0.4
+training_5,110,adult,slim,front,Spinal Twist,172.15,168.06,111.66,115.15,111.88,stretch,1,0,overstretching,0.4
+training_5,111,older,slim,side,Spinal Twist,179.34,149.21,121.01,81.68,86.81,stretch,1,0,breath_holding,1.0
+training_5,112,adult,medium,side,Spinal Twist,162.16,158.8,118.89,91.05,104.47,stretch,1,0,uneven_stretch,1.0
+training_5,113,adult,slim,side,Spinal Twist,176.28,162.34,118.88,98.15,115.31,stretch,1,0,bouncing,1.0
+training_5,114,adult,medium,front,Spinal Twist,172.88,167.77,119.79,82.89,102.43,stretch,1,0,bouncing,0.4
+training_5,115,adult,heavy,front,Spinal Twist,166.32,155.76,138.69,123.51,86.94,stretch,1,0,breath_holding,0.4
+training_5,116,young,slim,front,Spinal Twist,178.03,163.04,179.67,82.72,120.16,release,0,1,none,0.4
+training_5,117,adult,slim,side,Spinal Twist,162.8,168.3,179.54,110.93,119.57,release,0,1,none,1.0
+training_5,118,older,heavy,front,Spinal Twist,169.61,169.29,162.81,87.08,91.72,release,1,0,breath_holding,0.4
+training_5,119,adult,slim,front,Spinal Twist,172.11,162.91,171.11,89.86,103.17,release,1,0,uneven_stretch,0.4
+training_6,120,older,slim,side,Calf Stretch,166.19,175.66,174.83,74.48,122.54,entry,1,0,uneven_stretch,1.0
+training_6,121,young,slim,side,Calf Stretch,163.65,163.16,173.41,59.96,128.82,entry,1,0,improper_alignment,1.0
+training_6,122,older,medium,front,Calf Stretch,162.27,161.01,171.11,65.96,157.95,entry,1,0,improper_alignment,0.4
+training_6,123,young,heavy,front,Calf Stretch,167.31,177.63,176.64,75.61,123.93,entry,1,0,bouncing,0.4
+training_6,124,older,slim,angled,Calf Stretch,168.64,161.41,178.72,59.6,150.97,entry,1,0,breath_holding,0.7
+training_6,125,young,medium,front,Calf Stretch,172.76,173.54,176.52,61.15,148.95,entry,1,0,improper_alignment,0.4
+training_6,126,young,slim,front,Calf Stretch,178.46,170.32,171.74,55.25,159.51,stretch,0,1,none,0.4
+training_6,127,young,slim,side,Calf Stretch,176.14,172.84,170.2,48.77,144.0,stretch,1,0,overstretching,1.0
+training_6,128,adult,medium,front,Calf Stretch,176.86,176.55,174.44,68.15,156.61,stretch,1,0,bouncing,0.4
+training_6,129,adult,slim,front,Calf Stretch,177.26,168.53,170.57,63.11,156.25,stretch,1,0,improper_alignment,0.4
+training_6,130,adult,medium,side,Calf Stretch,172.41,160.15,177.01,53.55,125.39,stretch,1,0,overstretching,1.0
+training_6,131,young,slim,side,Calf Stretch,166.15,170.51,173.83,44.16,156.52,stretch,0,1,none,1.0
+training_6,132,older,slim,front,Calf Stretch,164.07,168.25,176.04,66.13,135.94,stretch,0,1,none,0.4
+training_6,133,young,slim,side,Calf Stretch,170.24,179.76,171.99,76.49,139.48,stretch,0,1,none,1.0
+training_6,134,adult,medium,front,Calf Stretch,160.44,165.98,175.7,63.8,141.7,stretch,1,0,overstretching,0.4
+training_6,135,young,heavy,angled,Calf Stretch,164.98,160.67,173.04,45.41,129.91,stretch,1,0,bouncing,0.7
+training_6,136,older,medium,front,Calf Stretch,169.64,172.43,171.35,51.75,123.69,release,0,1,none,0.4
+training_6,137,older,slim,side,Calf Stretch,175.15,179.38,171.79,65.87,158.26,release,1,0,breath_holding,1.0
+training_6,138,older,heavy,side,Calf Stretch,170.41,160.46,177.6,72.48,128.97,release,1,0,bouncing,1.0
+training_6,139,older,heavy,side,Calf Stretch,179.92,162.95,176.3,42.01,144.26,release,1,0,breath_holding,1.0
+training_7,140,older,slim,front,Hip Flexor Stretch,179.75,146.0,179.7,64.79,138.06,entry,1,0,uneven_stretch,0.4
+training_7,141,young,medium,front,Hip Flexor Stretch,160.78,157.69,175.6,53.17,131.18,entry,1,0,bouncing,0.4
+training_7,142,adult,medium,side,Hip Flexor Stretch,160.59,148.34,169.54,49.81,111.86,entry,1,0,bouncing,1.0
+training_7,143,older,medium,side,Hip Flexor Stretch,165.87,143.42,167.31,68.07,104.04,entry,1,0,bouncing,1.0
+training_7,144,adult,slim,front,Hip Flexor Stretch,166.68,146.75,166.19,44.9,107.93,entry,0,1,none,0.4
+training_7,145,adult,slim,angled,Hip Flexor Stretch,161.52,154.99,177.83,43.11,133.41,entry,1,0,overstretching,0.7
+training_7,146,older,medium,angled,Hip Flexor Stretch,107.42,140.35,166.46,67.26,125.78,stretch,1,0,uneven_stretch,0.7
+training_7,147,adult,heavy,side,Hip Flexor Stretch,114.08,153.32,177.67,40.05,111.1,stretch,1,0,improper_alignment,1.0
+training_7,148,older,heavy,front,Hip Flexor Stretch,124.01,160.85,167.0,64.0,105.6,stretch,1,0,improper_alignment,0.4
+training_7,149,adult,medium,front,Hip Flexor Stretch,123.59,155.41,168.16,58.79,126.92,stretch,1,0,improper_alignment,0.4
+training_7,150,young,medium,angled,Hip Flexor Stretch,110.32,146.37,165.85,76.92,109.47,stretch,1,0,bouncing,0.7
+training_7,151,adult,heavy,angled,Hip Flexor Stretch,101.16,159.15,167.35,48.67,133.22,stretch,0,1,none,0.7
+training_7,152,young,medium,side,Hip Flexor Stretch,100.63,156.32,176.78,71.89,133.86,stretch,1,0,improper_alignment,1.0
+training_7,153,adult,heavy,front,Hip Flexor Stretch,101.18,152.69,165.2,54.53,139.45,stretch,1,0,overstretching,0.4
+training_7,154,young,slim,side,Hip Flexor Stretch,102.54,164.42,179.07,69.15,120.9,stretch,1,0,improper_alignment,1.0
+training_7,155,young,slim,angled,Hip Flexor Stretch,104.38,166.64,169.69,76.24,122.36,stretch,1,0,breath_holding,0.7
+training_7,156,older,medium,angled,Hip Flexor Stretch,160.01,150.63,178.64,71.32,111.12,release,0,1,none,0.7
+training_7,157,adult,medium,front,Hip Flexor Stretch,160.26,142.74,163.1,65.49,135.42,release,1,0,breath_holding,0.4
+training_7,158,older,heavy,side,Hip Flexor Stretch,178.27,159.01,163.89,73.81,120.01,release,0,1,none,1.0
+training_7,159,adult,heavy,front,Hip Flexor Stretch,171.29,151.25,179.52,79.05,119.77,release,0,1,none,0.4
+training_8,160,adult,heavy,side,Tricep Stretch,177.92,176.51,170.85,137.85,136.22,entry,1,0,bouncing,1.0
+training_8,161,older,slim,angled,Tricep Stretch,177.79,179.29,170.21,130.88,121.51,entry,1,0,improper_alignment,0.7
+training_8,162,older,medium,angled,Tricep Stretch,173.35,179.64,173.21,151.69,124.88,entry,1,0,breath_holding,0.7
+training_8,163,adult,heavy,front,Tricep Stretch,176.22,172.95,172.16,134.38,140.79,entry,1,0,improper_alignment,0.4
+training_8,164,young,medium,angled,Tricep Stretch,179.38,170.68,177.49,123.16,158.77,entry,0,1,none,0.7
+training_8,165,adult,heavy,side,Tricep Stretch,176.65,171.44,179.26,151.33,147.43,entry,1,0,uneven_stretch,1.0
+training_8,166,older,medium,angled,Tricep Stretch,176.43,178.66,179.57,122.8,76.19,stretch,1,0,bouncing,0.7
+training_8,167,older,slim,angled,Tricep Stretch,175.46,179.64,176.65,149.43,42.87,stretch,1,0,overstretching,0.7
+training_8,168,adult,slim,angled,Tricep Stretch,179.08,171.8,171.12,125.73,52.44,stretch,1,0,bouncing,0.7
+training_8,169,adult,medium,side,Tricep Stretch,176.35,170.9,178.29,139.42,52.79,stretch,1,0,improper_alignment,1.0
+training_8,170,adult,slim,front,Tricep Stretch,178.76,173.92,173.85,122.52,42.49,stretch,1,0,bouncing,0.4
+training_8,171,older,heavy,angled,Tricep Stretch,173.56,171.94,175.72,129.27,87.84,stretch,1,0,uneven_stretch,0.7
+training_8,172,young,slim,angled,Tricep Stretch,174.37,179.67,173.68,144.24,64.16,stretch,1,0,overstretching,0.7
+training_8,173,older,medium,front,Tricep Stretch,171.43,177.71,179.38,134.24,56.7,stretch,1,0,overstretching,0.4
+training_8,174,older,medium,angled,Tricep Stretch,170.64,170.6,178.53,141.98,70.01,stretch,0,1,none,0.7
+training_8,175,older,heavy,side,Tricep Stretch,173.22,177.2,177.02,153.85,42.93,stretch,1,0,improper_alignment,1.0
+training_8,176,young,medium,angled,Tricep Stretch,172.04,172.28,172.57,140.77,126.09,release,1,0,bouncing,0.7
+training_8,177,older,medium,front,Tricep Stretch,174.22,179.68,175.35,142.83,148.58,release,1,0,overstretching,0.4
+training_8,178,older,slim,front,Tricep Stretch,171.47,179.38,172.52,130.89,141.05,release,1,0,overstretching,0.4
+training_8,179,adult,heavy,side,Tricep Stretch,171.97,176.92,179.06,142.24,152.58,release,1,0,breath_holding,1.0
+training_9,180,young,heavy,front,Neck Stretch,177.32,178.56,165.31,44.38,143.6,entry,0,1,none,0.4
+training_9,181,adult,heavy,front,Neck Stretch,176.88,176.97,170.04,42.24,152.87,entry,1,0,uneven_stretch,0.4
+training_9,182,adult,heavy,front,Neck Stretch,170.44,170.79,166.46,84.33,159.28,entry,1,0,overstretching,0.4
+training_9,183,adult,medium,front,Neck Stretch,174.72,175.86,151.8,63.45,133.76,entry,1,0,improper_alignment,0.4
+training_9,184,older,heavy,angled,Neck Stretch,172.05,177.59,166.77,43.55,156.25,entry,1,0,uneven_stretch,0.7
+training_9,185,young,slim,angled,Neck Stretch,179.06,176.25,178.77,82.23,128.81,entry,1,0,improper_alignment,0.7
+training_9,186,adult,medium,side,Neck Stretch,174.3,173.29,166.06,88.84,120.32,stretch,0,1,none,1.0
+training_9,187,older,heavy,angled,Neck Stretch,172.82,173.72,158.26,75.14,151.74,stretch,1,0,uneven_stretch,0.7
+training_9,188,older,slim,angled,Neck Stretch,177.46,172.48,169.33,36.8,151.44,stretch,1,0,breath_holding,0.7
+training_9,189,adult,slim,angled,Neck Stretch,171.75,172.2,165.41,97.54,149.44,stretch,1,0,bouncing,0.7
+training_9,190,adult,slim,front,Neck Stretch,179.32,176.64,150.13,70.46,123.26,stretch,1,0,overstretching,0.4
+training_9,191,older,slim,angled,Neck Stretch,178.58,175.79,176.26,99.89,141.4,stretch,1,0,breath_holding,0.7
+training_9,192,young,slim,side,Neck Stretch,171.05,174.42,175.18,70.69,148.57,stretch,0,1,none,1.0
+training_9,193,older,slim,angled,Neck Stretch,177.52,173.39,150.63,38.44,132.44,stretch,1,0,overstretching,0.7
+training_9,194,young,medium,front,Neck Stretch,173.09,172.62,160.95,39.2,158.9,stretch,1,0,bouncing,0.4
+training_9,195,adult,slim,angled,Neck Stretch,176.71,177.47,158.81,77.61,157.16,stretch,1,0,bouncing,0.7
+training_9,196,young,medium,side,Neck Stretch,178.05,170.08,175.11,42.81,126.27,release,0,1,none,1.0
+training_9,197,adult,slim,side,Neck Stretch,173.59,179.34,166.21,99.13,122.59,release,1,0,overstretching,1.0
+training_9,198,young,slim,front,Neck Stretch,176.19,179.68,160.94,35.21,139.06,release,1,0,bouncing,0.4
+training_9,199,older,slim,angled,Neck Stretch,173.2,174.95,154.28,60.85,126.85,release,1,0,bouncing,0.7
+training_10,200,young,heavy,front,Glute Stretch,161.62,101.75,156.72,64.58,117.51,entry,1,0,improper_alignment,0.4
+training_10,201,older,slim,front,Glute Stretch,170.28,123.09,154.58,84.12,101.7,entry,1,0,bouncing,0.4
+training_10,202,young,slim,side,Glute Stretch,160.0,133.18,159.63,89.45,108.67,entry,1,0,bouncing,1.0
+training_10,203,older,slim,angled,Glute Stretch,171.95,111.44,151.94,80.44,128.05,entry,1,0,overstretching,0.7
+training_10,204,older,medium,side,Glute Stretch,141.77,116.71,146.78,96.26,117.95,entry,1,0,improper_alignment,1.0
+training_10,205,adult,medium,front,Glute Stretch,176.47,128.36,146.06,91.29,113.13,entry,1,0,bouncing,0.4
+training_10,206,older,heavy,front,Glute Stretch,88.78,108.39,140.86,83.17,114.73,stretch,1,0,breath_holding,0.4
+training_10,207,young,medium,front,Glute Stretch,84.69,110.34,167.17,51.76,124.46,stretch,0,1,none,0.4
+training_10,208,older,medium,angled,Glute Stretch,88.36,122.31,160.57,70.32,132.14,stretch,1,0,breath_holding,0.7
+training_10,209,adult,heavy,angled,Glute Stretch,83.64,106.98,144.9,91.38,111.26,stretch,1,0,overstretching,0.7
+training_10,210,young,medium,front,Glute Stretch,72.95,119.36,167.69,82.56,136.97,stretch,1,0,uneven_stretch,0.4
+training_10,211,young,heavy,side,Glute Stretch,95.75,107.12,159.23,87.77,131.22,stretch,1,0,overstretching,1.0
+training_10,212,young,heavy,front,Glute Stretch,67.67,108.99,144.62,99.73,100.34,stretch,0,1,none,0.4
+training_10,213,adult,medium,side,Glute Stretch,67.01,110.43,142.85,53.08,139.45,stretch,1,0,uneven_stretch,1.0
+training_10,214,adult,heavy,angled,Glute Stretch,85.26,105.6,158.63,96.45,131.69,stretch,1,0,improper_alignment,0.7
+training_10,215,adult,heavy,front,Glute Stretch,88.19,110.16,168.62,84.82,130.95,stretch,1,0,bouncing,0.4
+training_10,216,young,medium,front,Glute Stretch,153.97,107.31,153.17,55.38,104.34,release,1,0,breath_holding,0.4
+training_10,217,adult,slim,side,Glute Stretch,179.09,111.06,157.72,41.1,109.85,release,1,0,overstretching,1.0
+training_10,218,older,heavy,side,Glute Stretch,144.45,107.69,140.46,47.0,107.27,release,1,0,bouncing,1.0
+training_10,219,young,heavy,front,Glute Stretch,141.69,130.43,161.12,44.86,133.06,release,1,0,bouncing,0.4
+training_11,220,young,slim,front,Lat Stretch,179.64,162.99,152.14,147.77,176.09,entry,1,0,overstretching,0.4
+training_11,221,young,medium,front,Lat Stretch,177.11,165.51,142.22,157.19,161.85,entry,0,1,none,0.4
+training_11,222,older,slim,side,Lat Stretch,170.83,168.83,144.85,164.75,178.94,entry,1,0,breath_holding,1.0
+training_11,223,adult,slim,side,Lat Stretch,170.45,161.08,155.44,160.82,178.16,entry,1,0,uneven_stretch,1.0
+training_11,224,adult,heavy,front,Lat Stretch,172.77,163.85,135.22,141.86,173.66,entry,1,0,overstretching,0.4
+training_11,225,young,medium,angled,Lat Stretch,172.24,178.25,146.78,149.76,179.25,entry,0,1,none,0.7
+training_11,226,young,medium,side,Lat Stretch,173.98,165.38,150.09,142.71,179.84,stretch,1,0,improper_alignment,1.0
+training_11,227,older,medium,front,Lat Stretch,173.53,163.81,137.83,165.08,172.5,stretch,1,0,improper_alignment,0.4
+training_11,228,adult,slim,side,Lat Stretch,179.43,160.12,135.43,158.1,166.35,stretch,1,0,bouncing,1.0
+training_11,229,older,slim,angled,Lat Stretch,176.06,170.34,153.52,159.47,167.36,stretch,1,0,bouncing,0.7
+training_11,230,adult,heavy,side,Lat Stretch,179.31,170.96,155.68,167.32,164.06,stretch,1,0,breath_holding,1.0
+training_11,231,adult,slim,side,Lat Stretch,176.38,175.69,145.95,167.87,174.45,stretch,1,0,improper_alignment,1.0
+training_11,232,young,slim,front,Lat Stretch,171.09,179.17,133.49,143.94,177.5,stretch,1,0,overstretching,0.4
+training_11,233,young,medium,angled,Lat Stretch,175.3,173.61,147.64,154.66,174.92,stretch,1,0,breath_holding,0.7
+training_11,234,adult,heavy,angled,Lat Stretch,178.32,162.86,144.04,159.18,174.49,stretch,1,0,uneven_stretch,0.7
+training_11,235,young,slim,front,Lat Stretch,171.39,167.86,155.47,167.4,166.24,stretch,1,0,improper_alignment,0.4
+training_11,236,young,heavy,side,Lat Stretch,179.43,161.61,154.73,158.09,161.83,release,1,0,improper_alignment,1.0
+training_11,237,adult,slim,side,Lat Stretch,170.84,165.86,130.65,146.29,171.1,release,1,0,uneven_stretch,1.0
+training_11,238,adult,heavy,angled,Lat Stretch,177.19,166.48,155.21,161.96,171.89,release,1,0,improper_alignment,0.7
+training_11,239,young,medium,front,Lat Stretch,176.12,168.6,156.23,166.11,177.09,release,1,0,improper_alignment,0.4
+core_training_0,0,young,slim,angled,Resistance Band Chest Press,173.01,173.56,175.04,92.16,135.29,setup,1,0,neck_strain,0.7
+core_training_0,1,adult,heavy,side,Resistance Band Chest Press,175.68,178.04,179.68,102.39,127.63,setup,1,0,uneven_shoulders,1.0
+core_training_0,2,adult,heavy,front,Resistance Band Chest Press,173.41,175.65,172.44,82.82,136.31,setup,1,0,neck_strain,0.4
+core_training_0,3,adult,slim,front,Resistance Band Chest Press,178.16,179.08,172.49,77.84,133.5,setup,1,0,sagging_hips,0.4
+core_training_0,4,older,medium,side,Resistance Band Chest Press,176.43,173.22,171.82,85.5,117.59,setup,1,0,poor_core_engagement,1.0
+core_training_0,5,young,heavy,front,Resistance Band Chest Press,179.96,179.12,176.8,79.96,130.35,execution,1,0,excessive_arch,0.4
+core_training_0,6,adult,slim,side,Resistance Band Chest Press,170.6,179.85,175.35,99.13,151.88,execution,1,0,sagging_hips,1.0
+core_training_0,7,older,heavy,front,Resistance Band Chest Press,175.91,175.58,171.12,75.66,123.88,execution,1,0,uneven_shoulders,0.4
+core_training_0,8,adult,medium,front,Resistance Band Chest Press,170.07,173.87,173.63,99.0,108.63,execution,1,0,excessive_rounding,0.4
+core_training_0,9,young,medium,angled,Resistance Band Chest Press,171.5,175.93,171.69,91.17,105.22,execution,0,1,none,0.7
+core_training_0,10,adult,heavy,side,Resistance Band Chest Press,171.45,173.43,176.89,86.07,126.18,hold,1,0,uneven_shoulders,1.0
+core_training_0,11,adult,heavy,front,Resistance Band Chest Press,173.9,179.2,171.25,87.4,120.87,hold,1,0,excessive_rounding,0.4
+core_training_0,12,young,heavy,angled,Resistance Band Chest Press,178.82,179.46,177.14,106.93,136.7,hold,1,0,neck_strain,0.7
+core_training_0,13,adult,medium,side,Resistance Band Chest Press,170.05,179.6,177.3,113.04,127.22,hold,1,0,excessive_rounding,1.0
+core_training_0,14,adult,heavy,side,Resistance Band Chest Press,170.72,172.31,171.09,92.51,123.15,hold,1,0,neck_strain,1.0
+core_training_0,15,older,medium,side,Resistance Band Chest Press,175.39,178.79,176.86,89.09,100.13,release,1,0,neck_strain,1.0
+core_training_0,16,adult,medium,angled,Resistance Band Chest Press,179.08,173.85,170.92,105.19,100.24,release,1,0,sagging_hips,0.7
+core_training_0,17,adult,slim,side,Resistance Band Chest Press,174.52,173.14,171.32,91.99,144.08,release,1,0,excessive_rounding,1.0
+core_training_0,18,young,heavy,front,Resistance Band Chest Press,179.69,174.41,172.01,88.91,131.64,release,1,0,excessive_arch,0.4
+core_training_0,19,young,heavy,angled,Resistance Band Chest Press,174.71,179.57,174.18,85.65,137.45,release,1,0,excessive_rounding,0.7
+core_training_1,20,adult,medium,angled,Resistance Band Rows,171.63,179.15,168.2,96.53,152.01,setup,1,0,sagging_hips,0.7
+core_training_1,21,older,heavy,side,Resistance Band Rows,179.37,174.58,163.22,134.52,150.98,setup,1,0,excessive_arch,1.0
+core_training_1,22,adult,medium,side,Resistance Band Rows,175.04,176.07,172.27,128.81,134.46,setup,1,0,excessive_arch,1.0
+core_training_1,23,adult,medium,front,Resistance Band Rows,177.24,179.42,169.63,79.43,141.41,setup,1,0,excessive_rounding,0.4
+core_training_1,24,older,heavy,angled,Resistance Band Rows,170.57,173.09,170.78,96.46,147.64,setup,1,0,poor_core_engagement,0.7
+core_training_1,25,older,medium,angled,Resistance Band Rows,173.91,172.55,175.22,130.85,128.96,execution,1,0,neck_strain,0.7
+core_training_1,26,adult,heavy,side,Resistance Band Rows,172.44,174.1,174.81,108.78,148.8,execution,1,0,neck_strain,1.0
+core_training_1,27,adult,medium,side,Resistance Band Rows,179.22,170.32,178.47,80.75,147.87,execution,1,0,excessive_arch,1.0
+core_training_1,28,adult,heavy,angled,Resistance Band Rows,175.69,174.24,174.14,73.59,113.1,execution,1,0,poor_core_engagement,0.7
+core_training_1,29,older,heavy,side,Resistance Band Rows,175.64,174.41,163.38,79.65,153.03,execution,0,1,none,1.0
+core_training_1,30,older,slim,side,Resistance Band Rows,174.22,176.29,166.05,114.1,64.56,hold,1,0,sagging_hips,1.0
+core_training_1,31,older,slim,front,Resistance Band Rows,178.02,179.23,160.81,80.09,60.11,hold,1,0,excessive_rounding,0.4
+core_training_1,32,adult,heavy,front,Resistance Band Rows,177.36,171.44,174.89,106.66,66.41,hold,1,0,sagging_hips,0.4
+core_training_1,33,adult,heavy,side,Resistance Band Rows,170.81,174.13,168.7,129.72,59.24,hold,0,1,none,1.0
+core_training_1,34,adult,slim,angled,Resistance Band Rows,174.56,178.83,163.17,130.65,66.8,hold,1,0,excessive_arch,0.7
+core_training_1,35,adult,medium,side,Resistance Band Rows,172.53,179.67,164.73,66.2,132.37,release,1,0,excessive_arch,1.0
+core_training_1,36,adult,slim,angled,Resistance Band Rows,176.73,174.04,170.5,109.39,150.97,release,1,0,excessive_arch,0.7
+core_training_1,37,adult,medium,side,Resistance Band Rows,177.19,174.34,179.49,119.42,141.48,release,1,0,uneven_shoulders,1.0
+core_training_1,38,older,slim,side,Resistance Band Rows,173.56,177.66,176.9,81.04,143.09,release,1,0,neck_strain,1.0
+core_training_1,39,older,heavy,side,Resistance Band Rows,176.78,170.51,165.08,96.51,122.73,release,1,0,neck_strain,1.0
+core_training_2,40,older,medium,side,Planks,177.06,174.81,176.31,142.66,82.91,setup,1,0,neck_strain,1.0
+core_training_2,41,older,heavy,angled,Planks,178.88,178.51,173.04,140.74,85.74,setup,1,0,neck_strain,0.7
+core_training_2,42,older,medium,angled,Planks,179.4,173.49,171.38,157.99,90.33,setup,1,0,excessive_arch,0.7
+core_training_2,43,young,slim,angled,Planks,174.33,173.75,176.14,153.39,88.56,setup,1,0,poor_core_engagement,0.7
+core_training_2,44,older,heavy,side,Planks,178.69,179.16,179.28,148.03,86.78,setup,1,0,neck_strain,1.0
+core_training_2,45,young,slim,front,Planks,172.0,176.83,171.12,141.71,81.33,execution,1,0,uneven_shoulders,0.4
+core_training_2,46,older,heavy,angled,Planks,172.48,172.83,178.4,143.21,97.32,execution,0,1,none,0.7
+core_training_2,47,young,heavy,side,Planks,176.78,176.49,175.61,142.94,84.58,execution,1,0,sagging_hips,1.0
+core_training_2,48,adult,medium,front,Planks,176.7,173.9,178.28,157.33,89.52,execution,1,0,uneven_shoulders,0.4
+core_training_2,49,adult,slim,angled,Planks,172.52,179.49,174.92,143.63,81.61,execution,1,0,excessive_arch,0.7
+core_training_2,50,older,heavy,front,Planks,179.82,178.55,175.49,149.66,85.33,hold,1,0,poor_core_engagement,0.4
+core_training_2,51,young,medium,front,Planks,171.84,170.01,166.92,154.35,87.61,hold,1,0,excessive_arch,0.4
+core_training_2,52,adult,slim,side,Planks,176.05,171.85,179.19,141.67,86.4,hold,1,0,excessive_rounding,1.0
+core_training_2,53,young,heavy,angled,Planks,179.82,175.86,176.26,155.59,88.07,hold,1,0,uneven_shoulders,0.7
+core_training_2,54,older,slim,angled,Planks,171.43,174.73,168.71,155.83,91.28,hold,1,0,neck_strain,0.7
+core_training_2,55,adult,slim,side,Planks,178.21,176.69,171.76,144.77,83.71,release,1,0,excessive_arch,1.0
+core_training_2,56,older,slim,side,Planks,170.39,178.83,171.29,155.21,80.64,release,1,0,excessive_arch,1.0
+core_training_2,57,young,medium,front,Planks,170.31,177.8,175.13,153.49,98.82,release,0,1,none,0.4
+core_training_2,58,adult,medium,angled,Planks,171.29,173.34,170.89,150.98,89.07,release,1,0,poor_core_engagement,0.7
+core_training_2,59,adult,heavy,side,Planks,171.28,170.77,170.47,148.38,83.38,release,1,0,excessive_arch,1.0
+core_training_3,60,adult,slim,front,Side Planks,170.97,179.58,172.66,147.96,91.19,setup,1,0,poor_core_engagement,0.4
+core_training_3,61,young,slim,side,Side Planks,170.35,174.57,175.58,144.91,81.67,setup,1,0,neck_strain,1.0
+core_training_3,62,older,medium,side,Side Planks,174.42,177.11,171.41,159.7,93.5,setup,1,0,excessive_arch,1.0
+core_training_3,63,adult,heavy,side,Side Planks,179.9,174.33,170.1,152.92,81.35,setup,0,1,none,1.0
+core_training_3,64,adult,slim,side,Side Planks,178.25,179.19,173.2,144.22,97.31,setup,0,1,none,1.0
+core_training_3,65,young,heavy,angled,Side Planks,174.26,174.74,167.52,140.8,89.96,execution,1,0,sagging_hips,0.7
+core_training_3,66,young,medium,angled,Side Planks,177.99,179.4,179.78,149.12,86.21,execution,1,0,neck_strain,0.7
+core_training_3,67,adult,medium,front,Side Planks,174.7,174.21,169.66,154.87,80.15,execution,1,0,excessive_arch,0.4
+core_training_3,68,older,heavy,side,Side Planks,175.08,176.85,165.54,140.87,94.5,execution,1,0,uneven_shoulders,1.0
+core_training_3,69,adult,heavy,front,Side Planks,172.25,178.37,171.51,154.28,93.14,execution,1,0,neck_strain,0.4
+core_training_3,70,adult,medium,angled,Side Planks,178.19,172.94,169.15,141.75,98.53,hold,1,0,poor_core_engagement,0.7
+core_training_3,71,adult,slim,angled,Side Planks,176.68,176.24,167.65,159.26,96.58,hold,1,0,excessive_arch,0.7
+core_training_3,72,young,medium,side,Side Planks,177.23,170.29,169.56,143.78,89.55,hold,1,0,excessive_arch,1.0
+core_training_3,73,adult,medium,angled,Side Planks,174.1,179.91,171.3,147.03,85.13,hold,1,0,poor_core_engagement,0.7
+core_training_3,74,young,medium,side,Side Planks,175.99,171.16,177.3,155.82,94.01,hold,1,0,poor_core_engagement,1.0
+core_training_3,75,older,medium,side,Side Planks,175.25,171.38,178.98,150.34,95.18,release,1,0,uneven_shoulders,1.0
+core_training_3,76,adult,slim,angled,Side Planks,170.4,176.2,179.94,142.57,98.89,release,1,0,sagging_hips,0.7
+core_training_3,77,young,medium,side,Side Planks,174.53,174.45,175.6,149.03,85.7,release,1,0,neck_strain,1.0
+core_training_3,78,older,heavy,side,Side Planks,171.88,174.86,178.08,153.33,80.82,release,1,0,excessive_rounding,1.0
+core_training_3,79,adult,slim,front,Side Planks,176.91,170.47,174.84,155.06,81.82,release,1,0,excessive_arch,0.4
+core_training_4,80,older,heavy,angled,Russian Twists,69.59,127.31,159.64,133.48,80.8,setup,1,0,excessive_arch,0.7
+core_training_4,81,adult,heavy,front,Russian Twists,81.68,126.95,152.88,100.99,126.01,setup,1,0,excessive_rounding,0.4
+core_training_4,82,older,slim,side,Russian Twists,84.65,115.91,159.59,128.24,85.17,setup,1,0,uneven_shoulders,1.0
+core_training_4,83,older,slim,front,Russian Twists,79.2,103.72,154.02,100.55,117.84,setup,0,1,none,0.4
+core_training_4,84,young,slim,front,Russian Twists,93.3,108.96,159.02,97.17,84.34,setup,1,0,excessive_rounding,0.4
+core_training_4,85,older,slim,front,Russian Twists,81.6,116.02,128.78,139.52,90.54,execution,1,0,excessive_arch,0.4
+core_training_4,86,young,heavy,side,Russian Twists,99.44,118.5,103.03,91.64,131.9,execution,1,0,sagging_hips,1.0
+core_training_4,87,young,heavy,angled,Russian Twists,67.79,126.95,101.85,116.51,91.53,execution,1,0,neck_strain,0.7
+core_training_4,88,adult,heavy,side,Russian Twists,73.53,115.58,138.04,107.24,88.47,execution,1,0,neck_strain,1.0
+core_training_4,89,older,heavy,side,Russian Twists,82.94,113.91,106.18,81.47,91.5,execution,1,0,neck_strain,1.0
+core_training_4,90,adult,heavy,angled,Russian Twists,87.01,119.81,159.79,105.63,110.51,hold,0,1,none,0.7
+core_training_4,91,older,heavy,front,Russian Twists,97.6,122.08,156.53,111.08,138.09,hold,1,0,sagging_hips,0.4
+core_training_4,92,young,slim,front,Russian Twists,64.33,127.2,163.11,86.06,102.43,hold,1,0,excessive_arch,0.4
+core_training_4,93,young,heavy,side,Russian Twists,70.42,113.61,159.53,98.5,83.11,hold,1,0,neck_strain,1.0
+core_training_4,94,adult,slim,side,Russian Twists,77.56,100.87,158.24,121.39,128.45,hold,1,0,neck_strain,1.0
+core_training_4,95,young,slim,angled,Russian Twists,60.08,108.94,156.89,90.43,102.92,release,0,1,none,0.7
+core_training_4,96,adult,heavy,front,Russian Twists,85.89,120.9,150.96,85.94,121.2,release,1,0,sagging_hips,0.4
+core_training_4,97,older,medium,angled,Russian Twists,97.6,106.7,152.05,103.38,80.48,release,1,0,uneven_shoulders,0.7
+core_training_4,98,older,heavy,side,Russian Twists,73.67,118.17,169.18,104.19,110.78,release,1,0,excessive_rounding,1.0
+core_training_4,99,older,heavy,front,Russian Twists,69.68,127.68,157.01,122.59,131.97,release,1,0,sagging_hips,0.4
+core_training_5,100,young,slim,front,Bicycle Crunches,152.3,112.27,133.71,97.46,114.87,setup,1,0,sagging_hips,0.4
+core_training_5,101,young,medium,angled,Bicycle Crunches,155.42,132.85,128.34,83.22,95.6,setup,1,0,uneven_shoulders,0.7
+core_training_5,102,older,slim,angled,Bicycle Crunches,146.11,112.51,110.2,80.44,91.79,setup,1,0,sagging_hips,0.7
+core_training_5,103,older,medium,angled,Bicycle Crunches,178.47,138.43,142.92,101.68,83.02,setup,1,0,poor_core_engagement,0.7
+core_training_5,104,young,medium,angled,Bicycle Crunches,169.53,106.83,112.04,90.25,123.24,setup,1,0,excessive_arch,0.7
+core_training_5,105,adult,medium,front,Bicycle Crunches,92.19,102.85,133.12,83.41,97.95,execution,1,0,poor_core_engagement,0.4
+core_training_5,106,young,slim,side,Bicycle Crunches,85.5,106.22,152.76,73.35,108.83,execution,1,0,sagging_hips,1.0
+core_training_5,107,adult,medium,angled,Bicycle Crunches,82.51,133.64,119.53,110.67,106.26,execution,1,0,excessive_rounding,0.7
+core_training_5,108,adult,slim,front,Bicycle Crunches,97.22,119.97,149.05,92.73,138.53,execution,1,0,neck_strain,0.4
+core_training_5,109,adult,heavy,side,Bicycle Crunches,96.72,124.97,100.43,103.52,122.37,execution,1,0,neck_strain,1.0
+core_training_5,110,young,slim,side,Bicycle Crunches,157.34,134.08,120.9,88.35,91.8,hold,0,1,none,1.0
+core_training_5,111,adult,medium,angled,Bicycle Crunches,154.2,138.33,106.25,66.64,86.21,hold,0,1,none,0.7
+core_training_5,112,young,slim,angled,Bicycle Crunches,140.01,103.52,152.82,113.87,100.53,hold,1,0,sagging_hips,0.7
+core_training_5,113,adult,heavy,angled,Bicycle Crunches,155.45,117.39,132.0,111.87,118.68,hold,0,1,none,0.7
+core_training_5,114,young,medium,front,Bicycle Crunches,148.35,110.78,159.09,67.96,137.07,hold,1,0,uneven_shoulders,0.4
+core_training_5,115,adult,slim,angled,Bicycle Crunches,157.28,110.13,113.19,84.58,81.35,release,1,0,neck_strain,0.7
+core_training_5,116,adult,slim,side,Bicycle Crunches,148.65,105.27,101.59,85.59,99.28,release,0,1,none,1.0
+core_training_5,117,young,heavy,angled,Bicycle Crunches,153.77,127.77,147.06,91.49,121.45,release,1,0,uneven_shoulders,0.7
+core_training_5,118,adult,slim,front,Bicycle Crunches,154.4,104.95,150.12,109.45,129.53,release,0,1,none,0.4
+core_training_5,119,adult,medium,angled,Bicycle Crunches,153.38,139.52,155.78,111.97,104.69,release,1,0,sagging_hips,0.7
+core_training_6,120,young,medium,angled,Dead Bug,126.52,144.8,163.78,107.49,140.63,setup,1,0,excessive_arch,0.7
+core_training_6,121,adult,slim,front,Dead Bug,126.37,153.53,177.07,129.98,82.44,setup,0,1,none,0.4
+core_training_6,122,older,heavy,side,Dead Bug,157.18,133.72,164.98,142.16,132.23,setup,1,0,sagging_hips,1.0
+core_training_6,123,adult,medium,angled,Dead Bug,143.58,151.97,166.37,146.64,130.49,setup,0,1,none,0.7
+core_training_6,124,adult,medium,front,Dead Bug,125.72,125.18,160.99,82.25,114.3,setup,1,0,excessive_arch,0.4
+core_training_6,125,older,medium,front,Dead Bug,97.3,113.68,164.0,125.81,144.42,execution,1,0,neck_strain,0.4
+core_training_6,126,older,heavy,front,Dead Bug,119.33,97.26,160.28,111.17,144.54,execution,0,1,none,0.4
+core_training_6,127,older,heavy,side,Dead Bug,81.5,88.1,164.97,121.39,121.45,execution,1,0,sagging_hips,1.0
+core_training_6,128,adult,slim,front,Dead Bug,106.51,105.65,166.28,95.47,120.51,execution,1,0,poor_core_engagement,0.4
+core_training_6,129,adult,heavy,side,Dead Bug,90.66,84.42,160.11,114.92,85.12,execution,1,0,excessive_rounding,1.0
+core_training_6,130,adult,medium,side,Dead Bug,134.84,153.97,175.89,137.34,105.05,hold,1,0,poor_core_engagement,1.0
+core_training_6,131,older,slim,front,Dead Bug,149.15,146.06,173.36,80.35,115.6,hold,1,0,poor_core_engagement,0.4
+core_training_6,132,adult,heavy,side,Dead Bug,113.04,123.69,170.84,144.31,149.4,hold,1,0,neck_strain,1.0
+core_training_6,133,young,heavy,angled,Dead Bug,116.88,134.66,168.74,143.6,96.15,hold,1,0,neck_strain,0.7
+core_training_6,134,adult,slim,front,Dead Bug,148.97,144.62,169.66,107.45,159.75,hold,1,0,excessive_rounding,0.4
+core_training_6,135,older,heavy,side,Dead Bug,100.78,153.98,173.03,145.87,108.35,release,1,0,poor_core_engagement,1.0
+core_training_6,136,older,slim,angled,Dead Bug,120.87,157.48,168.4,134.88,94.2,release,0,1,none,0.7
+core_training_6,137,older,heavy,side,Dead Bug,140.09,140.28,165.0,121.24,87.5,release,1,0,uneven_shoulders,1.0
+core_training_6,138,older,slim,side,Dead Bug,105.51,133.05,168.53,81.25,135.87,release,1,0,excessive_arch,1.0
+core_training_6,139,young,slim,front,Dead Bug,149.94,135.71,170.37,112.06,139.61,release,1,0,neck_strain,0.4
+core_training_7,140,young,heavy,front,Bird Dog,133.25,145.8,170.26,149.14,89.01,setup,1,0,excessive_rounding,0.4
+core_training_7,141,adult,heavy,side,Bird Dog,153.87,142.93,173.83,141.08,89.03,setup,0,1,none,1.0
+core_training_7,142,young,medium,side,Bird Dog,103.76,161.75,178.8,158.15,115.06,setup,1,0,sagging_hips,1.0
+core_training_7,143,young,slim,front,Bird Dog,138.76,170.19,177.12,141.88,102.61,setup,1,0,excessive_rounding,0.4
+core_training_7,144,adult,heavy,angled,Bird Dog,154.03,103.75,178.73,158.07,107.54,setup,1,0,uneven_shoulders,0.7
+core_training_7,145,adult,slim,side,Bird Dog,164.98,173.5,171.0,140.67,81.64,execution,0,1,none,1.0
+core_training_7,146,adult,heavy,angled,Bird Dog,177.84,177.83,175.86,144.32,107.92,execution,1,0,excessive_arch,0.7
+core_training_7,147,adult,medium,angled,Bird Dog,161.58,163.76,173.54,159.65,106.63,execution,1,0,sagging_hips,0.7
+core_training_7,148,older,slim,angled,Bird Dog,160.34,171.6,174.96,156.35,95.21,execution,1,0,sagging_hips,0.7
+core_training_7,149,adult,heavy,front,Bird Dog,170.89,169.69,173.46,140.36,97.73,execution,1,0,excessive_rounding,0.4
+core_training_7,150,older,medium,side,Bird Dog,173.44,172.35,173.55,147.39,118.1,hold,0,1,none,1.0
+core_training_7,151,young,medium,angled,Bird Dog,164.49,173.03,171.28,147.96,87.71,hold,1,0,uneven_shoulders,0.7
+core_training_7,152,adult,slim,angled,Bird Dog,179.85,170.83,173.39,149.37,98.53,hold,1,0,neck_strain,0.7
+core_training_7,153,young,heavy,front,Bird Dog,170.05,160.76,173.15,158.5,115.49,hold,0,1,none,0.4
+core_training_7,154,older,heavy,front,Bird Dog,161.05,172.87,170.92,148.76,85.88,hold,1,0,excessive_arch,0.4
+core_training_7,155,adult,heavy,front,Bird Dog,139.9,128.21,177.43,142.26,90.64,release,1,0,uneven_shoulders,0.4
+core_training_7,156,older,heavy,angled,Bird Dog,146.25,137.36,175.23,148.84,111.16,release,1,0,excessive_rounding,0.7
+core_training_7,157,adult,medium,front,Bird Dog,165.69,178.67,173.87,156.28,99.54,release,1,0,neck_strain,0.4
+core_training_7,158,adult,heavy,front,Bird Dog,116.57,120.45,172.2,145.47,100.65,release,1,0,neck_strain,0.4
+core_training_7,159,young,medium,angled,Bird Dog,119.03,157.56,170.98,140.39,90.06,release,1,0,uneven_shoulders,0.7
+core_training_8,160,older,medium,side,Pallof Press,163.68,171.36,171.69,135.85,132.25,setup,1,0,sagging_hips,1.0
+core_training_8,161,older,slim,front,Pallof Press,158.81,178.03,177.84,102.66,111.08,setup,1,0,uneven_shoulders,0.4
+core_training_8,162,young,heavy,angled,Pallof Press,151.28,171.06,171.64,122.62,106.21,setup,1,0,poor_core_engagement,0.7
+core_training_8,163,young,slim,angled,Pallof Press,156.08,178.75,177.51,102.98,101.36,setup,1,0,poor_core_engagement,0.7
+core_training_8,164,older,medium,front,Pallof Press,172.36,177.63,176.79,126.63,80.86,setup,1,0,neck_strain,0.4
+core_training_8,165,older,heavy,front,Pallof Press,179.66,173.07,174.12,110.35,120.81,execution,1,0,neck_strain,0.4
+core_training_8,166,older,heavy,side,Pallof Press,162.75,175.24,179.65,134.9,93.55,execution,0,1,none,1.0
+core_training_8,167,adult,heavy,front,Pallof Press,179.29,170.02,171.1,133.52,106.62,execution,0,1,none,0.4
+core_training_8,168,older,heavy,angled,Pallof Press,170.8,179.24,178.37,146.37,90.71,execution,1,0,neck_strain,0.7
+core_training_8,169,older,medium,front,Pallof Press,177.72,171.92,178.32,113.81,100.08,execution,1,0,neck_strain,0.4
+core_training_8,170,young,heavy,side,Pallof Press,150.2,179.1,171.17,110.45,85.65,hold,1,0,neck_strain,1.0
+core_training_8,171,older,heavy,angled,Pallof Press,162.61,178.15,171.36,121.9,156.19,hold,0,1,none,0.7
+core_training_8,172,adult,heavy,front,Pallof Press,160.27,179.77,171.92,146.84,97.95,hold,1,0,excessive_arch,0.4
+core_training_8,173,adult,slim,front,Pallof Press,173.8,178.96,176.45,102.06,84.96,hold,1,0,uneven_shoulders,0.4
+core_training_8,174,older,slim,front,Pallof Press,178.53,175.71,178.85,134.86,81.93,hold,1,0,uneven_shoulders,0.4
+core_training_8,175,older,medium,angled,Pallof Press,176.5,179.58,179.79,121.72,140.61,release,1,0,poor_core_engagement,0.7
+core_training_8,176,older,slim,front,Pallof Press,154.8,175.3,174.96,117.47,86.03,release,1,0,sagging_hips,0.4
+core_training_8,177,young,medium,angled,Pallof Press,164.89,174.83,172.14,126.87,145.4,release,1,0,excessive_rounding,0.7
+core_training_8,178,adult,slim,angled,Pallof Press,171.45,173.86,175.91,140.38,97.6,release,1,0,neck_strain,0.7
+core_training_8,179,young,slim,front,Pallof Press,177.54,178.16,170.26,100.47,130.23,release,1,0,sagging_hips,0.4
+core_training_9,180,young,medium,front,Ab Wheel Rollouts,176.94,164.89,159.71,171.95,145.46,setup,1,0,excessive_arch,0.4
+core_training_9,181,adult,medium,side,Ab Wheel Rollouts,172.43,170.59,174.71,149.65,178.97,setup,1,0,sagging_hips,1.0
+core_training_9,182,adult,medium,side,Ab Wheel Rollouts,179.04,167.45,172.16,169.26,144.01,setup,1,0,excessive_rounding,1.0
+core_training_9,183,adult,slim,angled,Ab Wheel Rollouts,172.22,171.75,173.05,174.62,176.57,setup,1,0,uneven_shoulders,0.7
+core_training_9,184,young,slim,angled,Ab Wheel Rollouts,179.78,161.4,167.36,171.4,129.94,setup,0,1,none,0.7
+core_training_9,185,adult,medium,front,Ab Wheel Rollouts,170.05,168.01,89.3,169.41,124.84,execution,1,0,excessive_arch,0.4
+core_training_9,186,older,slim,angled,Ab Wheel Rollouts,173.79,164.13,122.7,157.07,153.43,execution,1,0,neck_strain,0.7
+core_training_9,187,older,medium,side,Ab Wheel Rollouts,170.09,167.94,148.83,143.83,125.68,execution,1,0,sagging_hips,1.0
+core_training_9,188,young,medium,front,Ab Wheel Rollouts,171.03,174.41,91.24,165.19,163.37,execution,1,0,excessive_rounding,0.4
+core_training_9,189,older,medium,angled,Ab Wheel Rollouts,177.47,166.35,124.99,161.82,176.28,execution,1,0,poor_core_engagement,0.7
+core_training_9,190,adult,medium,angled,Ab Wheel Rollouts,174.52,178.65,178.16,146.89,145.92,hold,1,0,sagging_hips,0.7
+core_training_9,191,adult,medium,angled,Ab Wheel Rollouts,175.04,172.96,174.9,154.08,153.16,hold,0,1,none,0.7
+core_training_9,192,adult,heavy,side,Ab Wheel Rollouts,175.86,160.26,159.62,167.68,174.04,hold,0,1,none,1.0
+core_training_9,193,young,slim,angled,Ab Wheel Rollouts,174.09,179.44,150.18,143.67,128.82,hold,1,0,uneven_shoulders,0.7
+core_training_9,194,older,medium,front,Ab Wheel Rollouts,179.69,171.77,174.24,159.24,126.79,hold,1,0,neck_strain,0.4
+core_training_9,195,adult,medium,angled,Ab Wheel Rollouts,175.05,177.89,159.43,160.1,154.24,release,1,0,poor_core_engagement,0.7
+core_training_9,196,older,slim,front,Ab Wheel Rollouts,179.86,169.33,175.44,155.26,149.94,release,1,0,uneven_shoulders,0.4
+core_training_9,197,adult,heavy,side,Ab Wheel Rollouts,170.15,168.33,164.14,140.99,146.56,release,1,0,excessive_arch,1.0
+core_training_9,198,older,slim,side,Ab Wheel Rollouts,172.21,168.39,178.19,157.35,166.91,release,1,0,poor_core_engagement,1.0
+core_training_9,199,adult,medium,front,Ab Wheel Rollouts,171.66,178.2,176.25,146.15,141.09,release,1,0,poor_core_engagement,0.4
+core_training_10,200,young,heavy,side,Leg Raises,165.37,173.55,172.22,106.93,137.07,setup,1,0,uneven_shoulders,1.0
+core_training_10,201,older,medium,front,Leg Raises,162.58,163.19,177.99,117.01,150.93,setup,1,0,uneven_shoulders,0.4
+core_training_10,202,adult,heavy,front,Leg Raises,160.88,163.05,178.37,120.38,159.22,setup,1,0,excessive_arch,0.4
+core_training_10,203,older,slim,front,Leg Raises,179.07,171.55,171.7,113.27,131.3,setup,1,0,poor_core_engagement,0.4
+core_training_10,204,adult,heavy,side,Leg Raises,170.38,173.32,172.88,138.29,152.9,setup,1,0,neck_strain,1.0
+core_training_10,205,young,heavy,front,Leg Raises,177.46,103.07,174.46,92.28,131.08,execution,1,0,excessive_rounding,0.4
+core_training_10,206,adult,medium,front,Leg Raises,174.81,154.06,179.73,114.41,147.88,execution,0,1,none,0.4
+core_training_10,207,adult,medium,side,Leg Raises,166.44,105.01,170.5,115.98,142.0,execution,0,1,none,1.0
+core_training_10,208,young,medium,angled,Leg Raises,165.81,158.81,171.16,123.47,150.54,execution,0,1,none,0.7
+core_training_10,209,adult,heavy,angled,Leg Raises,168.62,130.29,171.07,84.8,141.11,execution,1,0,uneven_shoulders,0.7
+core_training_10,210,adult,medium,angled,Leg Raises,178.63,166.62,171.27,112.47,150.2,hold,1,0,poor_core_engagement,0.7
+core_training_10,211,young,heavy,angled,Leg Raises,178.79,171.46,173.22,108.1,156.66,hold,1,0,sagging_hips,0.7
+core_training_10,212,older,medium,side,Leg Raises,172.67,164.85,177.52,125.02,144.96,hold,1,0,excessive_arch,1.0
+core_training_10,213,older,slim,angled,Leg Raises,178.21,165.23,176.13,108.31,121.67,hold,1,0,excessive_rounding,0.7
+core_training_10,214,young,heavy,angled,Leg Raises,169.79,176.24,171.22,80.53,139.56,hold,1,0,neck_strain,0.7
+core_training_10,215,adult,heavy,side,Leg Raises,163.67,162.41,171.12,95.21,134.04,release,1,0,neck_strain,1.0
+core_training_10,216,older,medium,side,Leg Raises,163.74,178.1,171.2,97.81,145.32,release,1,0,excessive_arch,1.0
+core_training_10,217,young,heavy,angled,Leg Raises,163.47,171.19,173.88,137.85,127.2,release,1,0,uneven_shoulders,0.7
+core_training_10,218,older,medium,front,Leg Raises,179.31,172.34,174.2,88.49,120.43,release,1,0,poor_core_engagement,0.4
+core_training_10,219,young,heavy,front,Leg Raises,162.84,172.15,177.16,84.66,145.03,release,0,1,none,0.4
+core_training_11,220,young,heavy,side,Mountain Climbers,93.66,158.45,91.03,93.27,178.48,setup,1,0,excessive_arch,1.0
+core_training_11,221,young,heavy,side,Mountain Climbers,108.81,154.44,83.2,136.77,163.61,setup,0,1,none,1.0
+core_training_11,222,young,medium,angled,Mountain Climbers,119.13,136.7,71.44,124.14,178.33,setup,1,0,uneven_shoulders,0.7
+core_training_11,223,older,heavy,angled,Mountain Climbers,79.25,100.61,89.91,95.27,175.3,setup,1,0,excessive_rounding,0.7
+core_training_11,224,older,medium,angled,Mountain Climbers,95.55,103.18,76.33,94.69,160.12,setup,1,0,poor_core_engagement,0.7
+core_training_11,225,adult,slim,angled,Mountain Climbers,116.65,108.81,71.47,98.4,166.26,execution,1,0,excessive_arch,0.7
+core_training_11,226,older,medium,angled,Mountain Climbers,111.55,152.84,86.1,104.7,177.83,execution,0,1,none,0.7
+core_training_11,227,adult,medium,angled,Mountain Climbers,66.95,129.95,98.11,107.45,163.05,execution,1,0,sagging_hips,0.7
+core_training_11,228,adult,medium,angled,Mountain Climbers,78.89,137.4,85.01,89.33,168.29,execution,1,0,sagging_hips,0.7
+core_training_11,229,young,heavy,angled,Mountain Climbers,68.35,106.65,77.09,112.37,172.21,execution,1,0,sagging_hips,0.7
+core_training_11,230,older,slim,angled,Mountain Climbers,75.15,140.13,96.03,135.97,176.66,hold,1,0,neck_strain,0.7
+core_training_11,231,young,slim,side,Mountain Climbers,87.58,105.97,85.79,137.0,171.1,hold,1,0,sagging_hips,1.0
+core_training_11,232,older,heavy,angled,Mountain Climbers,99.55,139.1,91.31,109.14,169.87,hold,1,0,sagging_hips,0.7
+core_training_11,233,adult,medium,angled,Mountain Climbers,94.42,131.0,89.03,81.22,173.84,hold,1,0,sagging_hips,0.7
+core_training_11,234,young,heavy,angled,Mountain Climbers,90.33,129.14,92.85,88.9,168.9,hold,1,0,excessive_arch,0.7
+core_training_11,235,young,medium,angled,Mountain Climbers,89.07,130.66,93.25,91.02,164.48,release,1,0,excessive_arch,0.7
+core_training_11,236,adult,slim,angled,Mountain Climbers,79.12,135.99,78.33,115.42,169.08,release,1,0,poor_core_engagement,0.7
+core_training_11,237,adult,slim,front,Mountain Climbers,85.3,119.08,90.38,131.69,167.81,release,1,0,poor_core_engagement,0.4
+core_training_11,238,young,slim,side,Mountain Climbers,67.06,152.29,92.67,116.52,163.68,release,1,0,uneven_shoulders,1.0
+core_training_11,239,older,heavy,angled,Mountain Climbers,104.11,129.71,87.04,109.85,163.27,release,1,0,excessive_rounding,0.7
+core_training_12,240,older,medium,angled,Hollow Body Hold,167.78,166.55,141.45,139.12,142.65,setup,1,0,excessive_rounding,0.7
+core_training_12,241,older,heavy,side,Hollow Body Hold,169.55,160.56,149.9,123.68,171.22,setup,1,0,sagging_hips,1.0
+core_training_12,242,young,medium,front,Hollow Body Hold,178.77,165.6,146.7,130.37,155.74,setup,1,0,poor_core_engagement,0.4
+core_training_12,243,young,slim,front,Hollow Body Hold,173.18,163.6,159.44,144.88,164.87,setup,1,0,excessive_arch,0.4
+core_training_12,244,young,slim,side,Hollow Body Hold,174.46,165.92,157.89,154.71,167.25,setup,1,0,sagging_hips,1.0
+core_training_12,245,young,slim,front,Hollow Body Hold,179.51,164.57,156.52,123.4,166.87,execution,1,0,excessive_rounding,0.4
+core_training_12,246,adult,medium,side,Hollow Body Hold,161.64,166.3,149.18,151.48,141.94,execution,1,0,sagging_hips,1.0
+core_training_12,247,adult,heavy,angled,Hollow Body Hold,179.87,168.06,152.51,126.08,159.95,execution,0,1,none,0.7
+core_training_12,248,older,slim,angled,Hollow Body Hold,165.58,168.41,152.09,141.76,143.85,execution,0,1,none,0.7
+core_training_12,249,young,slim,side,Hollow Body Hold,177.5,160.48,154.13,131.58,143.82,execution,1,0,poor_core_engagement,1.0
+core_training_12,250,young,heavy,side,Hollow Body Hold,167.91,167.17,150.26,158.36,153.14,hold,0,1,none,1.0
+core_training_12,251,young,slim,front,Hollow Body Hold,173.87,161.81,158.21,159.1,160.41,hold,1,0,uneven_shoulders,0.4
+core_training_12,252,young,slim,angled,Hollow Body Hold,171.83,163.11,145.48,142.07,153.21,hold,1,0,neck_strain,0.7
+core_training_12,253,older,medium,angled,Hollow Body Hold,178.35,163.08,144.09,130.72,143.04,hold,1,0,sagging_hips,0.7
+core_training_12,254,young,heavy,angled,Hollow Body Hold,174.04,166.39,158.16,151.09,164.88,hold,1,0,excessive_rounding,0.7
+core_training_12,255,adult,slim,side,Hollow Body Hold,171.23,167.37,158.77,140.89,152.15,release,1,0,sagging_hips,1.0
+core_training_12,256,young,medium,angled,Hollow Body Hold,165.93,163.65,148.83,154.68,156.99,release,1,0,neck_strain,0.7
+core_training_12,257,young,medium,angled,Hollow Body Hold,176.48,160.24,155.5,143.27,155.58,release,1,0,neck_strain,0.7
+core_training_12,258,adult,slim,front,Hollow Body Hold,164.48,160.36,145.18,149.06,173.17,release,0,1,none,0.4
+core_training_12,259,young,slim,angled,Hollow Body Hold,169.88,162.64,157.77,156.82,176.85,release,1,0,neck_strain,0.7
+core_training_13,260,older,heavy,front,Superman Hold,178.96,167.49,170.77,149.79,122.78,setup,1,0,uneven_shoulders,0.4
+core_training_13,261,older,heavy,front,Superman Hold,170.58,170.85,171.65,124.51,123.42,setup,1,0,excessive_rounding,0.4
+core_training_13,262,older,heavy,side,Superman Hold,179.47,172.34,167.78,152.34,122.4,setup,1,0,excessive_rounding,1.0
+core_training_13,263,adult,medium,front,Superman Hold,175.57,167.07,171.86,123.39,141.6,setup,1,0,poor_core_engagement,0.4
+core_training_13,264,adult,medium,angled,Superman Hold,173.84,171.52,165.63,136.24,143.36,setup,1,0,sagging_hips,0.7
+core_training_13,265,older,heavy,angled,Superman Hold,175.18,171.83,154.9,159.43,132.18,execution,1,0,excessive_arch,0.7
+core_training_13,266,young,heavy,angled,Superman Hold,178.8,178.39,164.37,120.48,121.79,execution,0,1,none,0.7
+core_training_13,267,young,heavy,front,Superman Hold,172.43,162.07,153.0,152.26,129.9,execution,1,0,excessive_arch,0.4
+core_training_13,268,adult,slim,angled,Superman Hold,178.44,166.72,150.94,139.82,139.24,execution,1,0,neck_strain,0.7
+core_training_13,269,young,heavy,angled,Superman Hold,177.0,161.33,151.22,141.55,139.31,execution,1,0,excessive_rounding,0.7
+core_training_13,270,young,medium,angled,Superman Hold,170.6,162.65,154.28,135.82,136.94,hold,1,0,neck_strain,0.7
+core_training_13,271,young,medium,side,Superman Hold,175.85,174.46,159.83,141.73,137.89,hold,1,0,sagging_hips,1.0
+core_training_13,272,older,slim,angled,Superman Hold,172.03,168.89,158.6,124.97,144.32,hold,0,1,none,0.7
+core_training_13,273,adult,medium,angled,Superman Hold,170.73,173.42,156.7,148.12,148.05,hold,1,0,neck_strain,0.7
+core_training_13,274,older,slim,angled,Superman Hold,179.81,172.3,169.64,140.01,136.5,hold,1,0,sagging_hips,0.7
+core_training_13,275,adult,medium,angled,Superman Hold,178.2,173.23,178.64,150.64,142.97,release,1,0,sagging_hips,0.7
+core_training_13,276,older,heavy,angled,Superman Hold,171.89,170.36,173.48,158.94,146.08,release,1,0,excessive_arch,0.7
+core_training_13,277,young,slim,angled,Superman Hold,178.13,174.23,170.65,152.63,131.36,release,1,0,excessive_arch,0.7
+core_training_13,278,young,heavy,front,Superman Hold,178.84,165.68,172.68,134.0,141.13,release,1,0,uneven_shoulders,0.4
+core_training_13,279,young,slim,front,Superman Hold,175.78,163.51,177.67,131.88,120.45,release,1,0,neck_strain,0.4
