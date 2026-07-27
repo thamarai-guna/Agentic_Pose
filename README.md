@@ -129,3 +129,8 @@ Optional direct camera mode:
 - Session and decision logs are saved in `logs/session_*.jsonl`.
 - First run on a new laptop requires internet access to install dependencies.
 - If `offline_wheels` exists, installer works without internet.
+
+Author
+Thamaraiselvi G
+Co-author
+Tagorepriyan S P
